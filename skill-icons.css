@@ -38,6 +38,8 @@
 
 .skill-stat-mana {
     color: white;
+    paint-order: stroke fill;
+    -webkit-text-stroke: 0.018em #161311;
 }
 
 .skill-extra-tags {

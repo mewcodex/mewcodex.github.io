@@ -1053,6 +1053,7 @@
             const icon = renderSkillIcon(entry.type, entry.frame, label, {
                 type: entry.type_icon,
                 tags: entry.tags_rendered,
+                skillClass: entry.skill_class,
             });
             return `
                 <a href="${link}" class="${linkClass} achievement-skill-link" title="${title}" aria-label="${title}">
@@ -1074,6 +1075,7 @@
                     frame: ability.frame_number,
                     type_icon: ability.type_icon,
                     tags_rendered: ability.tags_rendered,
+                    skill_class: ability.ability_class,
                     unlocks: ability.unlock_requirements || []
                 };
                 entries.push(entry);
@@ -1088,6 +1090,7 @@
                     name_texts: passive.passive_name_texts,
                     name: passive.passive_name,
                     frame: passive.frame_number,
+                    skill_class: passive.passive_class,
                     unlocks: passive.unlock_requirements || []
                 };
                 entries.push(entry);

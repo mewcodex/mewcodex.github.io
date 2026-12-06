@@ -2,6 +2,7 @@
     const typeIcons = new Set(['melee', 'movement', 'defense', 'misc', 'heal', 'ranged', 'debuff', 'buff', 'spawn', 'magic', 'unknown']);
     const tagIcons = new Set(['electric', 'fire', 'water', 'grass', 'ice', 'earth', 'wind', 'holy', 'shadow', 'explosion', 'gravity', 'music']);
     const damageIcons = new Set(['physical', 'heal', 'contextual', 'magic', 'combo', 'contextualspell']);
+    const frameClasses = new Set(['butcher', 'colorless', 'druid', 'fighter', 'hunter', 'jester', 'mage', 'medic', 'monk', 'necromancer', 'psychic', 'tank', 'thief', 'tinkerer']);
 
     function layer(path, className) {
         const loading = className === 'skill-art' ? ' loading="lazy" decoding="async"' : '';
@@ -46,7 +47,7 @@
         return `<span class="skill-stat skill-stat-${key}" title="${escapeHtml(text)}">${escapeHtml(short)}</span>`;
     }
 
-    function renderSkillIcon(kind, frame, label, { type, tags, stats } = {}) {
+    function renderSkillIcon(kind, frame, label, { type, tags, stats, skillClass } = {}) {
         const framed = Number.isSafeInteger(Number(frame)) && Number(frame) > 0;
         const typeLayer = kind === 'ability' ? layer(`types/${normalizeSkillType(type)}.png`, 'skill-type-layer') : '';
         const damage = stats?.damage;
@@ -54,10 +55,12 @@
         const damageIcon = damageIcons.has(damage?.type) ? damage.type : 'physical';
         const tagKeys = kind === 'ability' ? normalizeSkillTags(tags) : [];
         const caption = [label, ...tagKeys].filter(Boolean).join(' · ');
+        const palette = String(skillClass || '').toLowerCase();
+        const front = frameClasses.has(palette) ? `fronts/${kind}/${palette}.png` : `${kind}-front.png`;
         return `<span class="native-skill skill-${kind}" role="img" aria-label="${escapeHtml(caption)}">
             ${layer(`${kind}-back.png`, 'skill-shell-back')}
             ${framed ? layer(`${kind}/${Number(frame)}.png`, 'skill-art') : ''}
-            ${layer(`${kind}-front.png`, 'skill-shell-front')}
+            ${layer(front, 'skill-shell-front')}
             ${typeLayer}
             ${damage ? layer(`damage/${damageIcon}.png`, 'skill-damage-layer') + showStat(damage.value, 'damage') : ''}
             ${mana !== null && mana !== undefined ? layer('ability-mana.png', 'skill-mana-layer') + showStat(mana, 'mana') : ''}

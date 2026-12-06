@@ -540,67 +540,6 @@
             min-width: 160px;
         }
 
-        .class-fighter {
-            background: #de9494;
-        }
-
-        .class-thief {
-            background: #fffbb5;
-            color: #000;
-        }
-
-        .class-tank {
-            background: #857348;
-        }
-
-        .class-mage {
-            background: #a6a6c9;
-        }
-
-        .class-medic {
-            background: #e2e2e2;
-            color: #000;
-        }
-
-        .class-hunter {
-            background: #425d3d;
-        }
-
-        .class-necromancer {
-            background: #131313;
-        }
-
-        .class-butcher {
-            background: #ac4457;
-        }
-
-        .class-monk {
-            background: #787878;
-        }
-
-        .class-druid {
-            background: #5b4237;
-        }
-
-        .class-psychic {
-            background: #645379;
-        }
-
-        .class-tinkerer {
-            background: #6bdfbe;
-            color: #000;
-        }
-
-        .class-jester {
-            background: linear-gradient(135deg, #a66d6d 0%, #93bec6 50%, #a2c476 100%);
-            color: #333;
-        }
-
-        .class-colorless {
-            background: #c1c1c1;
-            color: #000;
-        }
-
         .class-other {
             background: #ffffff;
         }
@@ -1456,6 +1395,7 @@
         }
     </style>
     <link rel="stylesheet" href="game-fonts.css">
+    <link rel="stylesheet" href="skill-icons/palette.css">
     <link rel="stylesheet" href="skill-icons.css">
     <link rel="stylesheet" href="skill-icons/geometry.css">
 </head>
@@ -2939,7 +2879,7 @@
                     <div class="icon-column${upgraded ? ' upgraded' : ''}">
                         <div class="icon-row">
                             <button type="button" class="skill-icon-button" title="${escapeHtml(nameTitle)}">
-                                ${renderSkillIcon('ability', ability.frame_number, displayName, { type, tags, stats })}
+                                ${renderSkillIcon('ability', ability.frame_number, displayName, { type, tags, stats, skillClass: ability.ability_class })}
                             </button>
                             <div class="stats-stack">${html}</div>
                         </div>
