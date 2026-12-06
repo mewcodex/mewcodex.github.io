@@ -570,6 +570,16 @@
             </div>
         </div>
 
+        <div class="achievement-section" id="butch-jobs" hidden>
+            <h2 id="butchJobsTitle">Butch Jobs Rewards</h2>
+            <div class="achievement-table-wrapper">
+                <table>
+                    <thead><tr><th id="butchJobsCondition">Requirement</th><th id="butchJobsReward">Reward</th></tr></thead>
+                    <tbody id="butchJobsTable"></tbody>
+                </table>
+            </div>
+        </div>
+
         <div class="achievement-section">
             <h2 id="boxTableTitle">Boxes Achievements</h2>
             <div class="achievement-table-wrapper">
@@ -771,6 +781,10 @@
                 difficultyHeader: 'Difficulty',
                 unlocksHeader: 'Unlocks (Hard/Crazy/Impossible)',
                 completeChecklistRow: 'All areas',
+                butchChecklistRow: 'All Butch Jobs areas ({difficulty})',
+                butchJobsTitle: 'Butch Jobs Rewards',
+                butchJobsCondition: 'Requirement',
+                butchJobsReward: 'Reward',
                 boxTableTitle: 'Boxes Achievements',
                 allChaptersEveryClass: 'All chapters with every class',
                 chapterLabelFallback: 'Chapter',
@@ -804,6 +818,10 @@
                 difficultyHeader: '难度',
                 unlocksHeader: '解锁（困难/疯狂/不可能）',
                 completeChecklistRow: '所有区域',
+                butchChecklistRow: 'Butch Jobs 的所有区域（{difficulty}）',
+                butchJobsTitle: 'Butch Jobs 奖励',
+                butchJobsCondition: '解锁条件',
+                butchJobsReward: '奖励',
                 boxTableTitle: '盒子成就',
                 allChaptersEveryClass: '所有章节（每个职业）',
                 chapterLabelFallback: '章节',
@@ -920,6 +938,9 @@
             document.getElementById('langButtonEn').textContent = t('languageEnglish');
             document.getElementById('langButtonZh').textContent = t('languageChinese');
             document.getElementById('classTableTitle').textContent = t('classTableTitle');
+            for (const id of ['butchJobsTitle', 'butchJobsCondition', 'butchJobsReward']) {
+                document.getElementById(id).textContent = t(id);
+            }
             document.getElementById('boxTableTitle').textContent = t('boxTableTitle');
             document.getElementById('bossTableTitle').textContent = t('bossTableTitle');
             document.getElementById('beaniesQuestTitle').innerHTML = t('beaniesQuestTitle');
@@ -1224,8 +1245,12 @@
                             return;
                         }
                         classKeys.add(classKey);
-                        const rowKey = 'checklist';
-                        const row = ensureRow(rowKey, t('completeChecklistRow'), 9999);
+                        const isButch = req.checklist_prefix === 'butch_';
+                        const difficulty = req.required_difficulty ?? 0;
+                        const row = isButch
+                            ? ensureRow(`checklist:butch:${difficulty}`, t('butchChecklistRow')
+                                .replace('{difficulty}', getDifficultyLabel(difficulty)), 10000 + difficulty)
+                            : ensureRow('checklist', t('completeChecklistRow'), 9999);
                         addEntry(row, classKey, entry);
                     }
                 });
@@ -1553,11 +1578,36 @@
             `;
         }
 
+        function renderButchJobs() {
+            const rows = [];
+            for (const entry of itemEntriesByCode.values()) {
+                for (const requirement of entry.unlocks) {
+                    const label = formatButchJobRequirement(requirement, getChapterName(requirement),
+                        getDifficultyLabel(requirement.required_difficulty));
+                    if (!label) continue;
+                    let order = 200 + (requirement.required_difficulty ?? 0);
+                    if (requirement.type === 'butch_job_chapter') {
+                        order = CHAPTER_ORDER_MAP[requirement.chapter.replace(/^butch_/, '')] ?? 99;
+                    } else if (requirement.type === 'butch_job_streak') {
+                        order = 100 + 10 * requirement.act + requirement.streak;
+                    }
+                    rows.push({ entry, label, order });
+                }
+            }
+            rows.sort((a, b) => a.order - b.order || a.label.localeCompare(b.label));
+            document.getElementById('butch-jobs').hidden = rows.length === 0;
+            document.getElementById('butchJobsTable').innerHTML = rows.map(({ entry, label }) => `
+                <tr><td class="achievement-label">${escapeHtml(label)}</td>
+                    <td><div class="achievement-icons">${buildEntryIcon(entry)}</div></td></tr>
+            `).join('');
+        }
+
         function renderAchievements() {
             if (!dataReady) {
                 return;
             }
             renderClassTable();
+            renderButchJobs();
             renderBoxTable();
             renderBossTable();
             renderOtherMainQuestTable();

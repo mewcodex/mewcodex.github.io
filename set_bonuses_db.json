@@ -1,6 +1,6 @@
 {
   "generated_from": "data2/item_setbonuses.gon",
-  "count": 101,
+  "count": 103,
   "set_bonuses": [
     {
       "set_code": "Scrap",
@@ -498,7 +498,7 @@
       },
       "desc_texts": {
         "en": "+10% Dodge Chance.\nBruise units that contact you.",
-        "zh": "闪避几率+10%。\n单位接触你时会获得【瘀伤】。"
+        "zh": "闪避几率+10%。\n单位接触你时，会获得【瘀伤】。"
       },
       "name_mod": null,
       "stats": {},
@@ -523,7 +523,7 @@
       },
       "desc_texts": {
         "en": "+1 Brace. Spawn a pet rock familiar whenever you lose [img:shield].",
-        "zh": "【招架】+1。你每次失去[img:shield]时，生成1个宠物石头跟班。"
+        "zh": "【招架】+1。你每次失去 [img:shield]时，生成1个宠物石头跟班。"
       },
       "name_mod": null,
       "stats": {},
@@ -623,7 +623,7 @@
       },
       "desc_texts": {
         "en": "Gain +1 Random Stat Up whenever you take damage.",
-        "zh": "你每次受到伤害时，就随机1项属性+1。"
+        "zh": "你每次受到伤害时，就随机有1项属性+1。"
       },
       "name_mod": null,
       "stats": {},
@@ -647,7 +647,7 @@
       },
       "desc_texts": {
         "en": "Your movement action becomes an infinite range Teleport.\nBionic Set Pieces are no longer Fragile.",
-        "zh": "你的移动行动变成无限距离传送。\n仿生套装物品不再易损。"
+        "zh": "你的移动行动变成无限范围传送。\n仿生套装物品不再易损。"
       },
       "name_mod": null,
       "stats": {},
@@ -843,9 +843,10 @@
       "name_mod": null,
       "stats": {},
       "passives": [
-        "PassiveAtHealthThreshold"
+        "PassiveAtHealthThreshold",
+        "DeathRattleRevive"
       ],
-      "code": "Cleric {\n    name \"SETBONUS_CLERIC_NAME\"\n    desc \"SETBONUS_CLERIC_DESC\"\n    pieces_required 3\n    \n    passives {\n        PassiveAtHealthThreshold {\n            threshold 1\n            mode greater\n            \n            passives {\n                DeathRattleRevive DoNothing\n            }\n        }\n    }\n}"
+      "code": "Cleric {\n    name \"SETBONUS_CLERIC_NAME\"\n    desc \"SETBONUS_CLERIC_DESC\"\n    pieces_required 3\n    \n    passives {\n        PassiveAtHealthThreshold {\n            threshold 1\n            mode greater\n            \n            passives {\n                DeathRattleRevive {\n                    ability DoNothing\n                    even_if_stunned true\n                }\n            }\n        }\n    }\n}"
     },
     {
       "set_code": "Tank",
@@ -1120,7 +1121,7 @@
       },
       "desc_texts": {
         "en": "+1 Damage.\nGain +1 Damage when you get a kill.\nAfter three kills, gains +2 [img:con], +4 Health Regen and Madness for the rest of the battle.",
-        "zh": "伤害+1。\n你击杀单位时，伤害加成+1。\n击杀3个单位之后，本场战斗期间[img:con]+2、生命自然恢复+4，同时获得【癫狂】。"
+        "zh": "伤害+1。\n你击杀单位时，伤害加成+1。\n击杀3个单位之后，本场战斗期间 [img:con]+2、生命自然恢复+4，同时获得【癫狂】。"
       },
       "name_mod": null,
       "stats": {},
@@ -1267,7 +1268,7 @@
       },
       "desc_texts": {
         "en": "+50% Crit Chance on humanoid enemies.\nWhen downed, inflict Fear 2 on all enemies.",
-        "zh": "对人形敌人的暴击几率+50%。\n你倒地时，对所有敌人施加2层【害怕】。"
+        "zh": "对类人敌人的暴击几率+50%。\n你倒地时，对所有敌人施加2层【害怕】。"
       },
       "name_mod": null,
       "stats": {},
@@ -1318,7 +1319,7 @@
       },
       "desc_texts": {
         "en": "If you end your turn with unused movement actions, gain +1 [img:divineshield].",
-        "zh": "你的回合结束时，如果移动行动还有次数，那么[img:divineshield]+1。"
+        "zh": "你的回合结束时，如果移动行动还有次数，那么 [img:divineshield]+1。"
       },
       "name_mod": null,
       "stats": {
@@ -1344,7 +1345,7 @@
       },
       "desc_texts": {
         "en": "Find a pill at the end of each battle.\nWhenever you eat a pill, gain a random stat and lose another random stat, permanently.",
-        "zh": "每场战斗结束时，获得一粒药。\n你每次吃药时，随机1项属性永久提升，同时随机1项属性永久降低。"
+        "zh": "每场战斗结束时，获得一粒药。\n你每次吃药时，随机1项属性永久+1，同时随机另1项属性永久-1。"
       },
       "name_mod": null,
       "stats": {},
@@ -1369,7 +1370,7 @@
       },
       "desc_texts": {
         "en": "Spawn a pet rock familiar whenever you lose [img:shield].\nBroken Rocky equipment pieces have a 75% chance of being recovered at the end of the battle.",
-        "zh": "你每次失去[img:shield]时，就生成1个宠物石头跟班。\n战斗结束时，损坏的岩石套装物品有75%的几率找回。"
+        "zh": "你每次失去 [img:shield]时，就生成1个宠物石头跟班。\n战斗结束时，损坏的岩石套装物品有75%的几率找回。"
       },
       "name_mod": null,
       "stats": {},
@@ -1465,7 +1466,7 @@
       },
       "desc_texts": {
         "en": "Find a bone club at the end of each battle.",
-        "zh": "每场战斗结束时，获得一根骨棒。"
+        "zh": "每场战斗结束时，获得一根骨头棒。"
       },
       "name_mod": null,
       "stats": {},
@@ -1489,7 +1490,7 @@
       },
       "desc_texts": {
         "en": "Fire immunity.",
-        "zh": "免疫火烧。"
+        "zh": "免疫火焰。"
       },
       "name_mod": null,
       "stats": {},
@@ -1581,7 +1582,7 @@
       },
       "desc_texts": {
         "en": "All allies gain +1 [img:int] and +1 [img:lck].",
-        "zh": "所有友方[img:int]+1、[img:lck]+1。"
+        "zh": "所有友方 [img:int]+1、[img:lck]+1。"
       },
       "name_mod": null,
       "stats": {
@@ -1607,7 +1608,7 @@
       },
       "desc_texts": {
         "en": "If you end your turn without using your basic attack, movement action, or casting a spell, gain All Stats Up.",
-        "zh": "如果你一个回合没有用过普通攻击、移动行动、也没施放法术，那么所有属性提升。"
+        "zh": "如果你一个回合没有用过普通攻击、移动行动、也没施放法术，那么在回合结束时，所有属性提升。"
       },
       "name_mod": null,
       "stats": {},
@@ -1701,7 +1702,7 @@
       },
       "desc_texts": {
         "en": "Trample 9.",
-        "zh": "9层横冲直撞。"
+        "zh": "9点横冲直撞。"
       },
       "name_mod": null,
       "stats": {
@@ -1842,7 +1843,7 @@
       },
       "desc_texts": {
         "en": "At the end of each battle, lose a random stat permanently and gain a random mutation.",
-        "zh": "每场战斗结束时，随机1项属性永久损失，同时随机获得1项突变。"
+        "zh": "每场战斗结束时，随机1项属性永久-1，同时随机获得1项突变。"
       },
       "name_mod": null,
       "stats": {},
@@ -1936,7 +1937,7 @@
       },
       "desc_texts": {
         "en": "Gain 3 random stat ups at the end of your turn.",
-        "zh": "你的回合结束时，属性随机提升3次。"
+        "zh": "你的回合结束时，属性随机提升3次，每次有1项+1。"
       },
       "name_mod": null,
       "stats": {},
@@ -2009,7 +2010,7 @@
       },
       "desc_texts": {
         "en": "Bruise 1. Poison 1. Bleed 1.\nThe first spell you cast each turn is cast twice.",
-        "zh": "1层【瘀伤】、1层【中毒】、1层【出血】。\n你每个回合第一次施放的法术会施放两次。"
+        "zh": "1层【瘀伤】、1层【中毒】、1层【出血】。\n你每个回合第一次施放的法术会施放2次。"
       },
       "name_mod": null,
       "stats": {},
@@ -2074,7 +2075,7 @@
       },
       "desc_texts": {
         "en": "When you end your turn, if you cast exactly 5 spells, double cast your next spell.",
-        "zh": "你的回合结束时，如果这个回合施放了刚好5个法术，那么下1个法术会施放两次。"
+        "zh": "你的回合结束时，如果这个回合施放了刚好5个法术，那么下1个法术会施放2次。"
       },
       "name_mod": null,
       "stats": {},
@@ -2191,7 +2192,7 @@
       },
       "desc_texts": {
         "en": "If your [img:int] is 1 or less, gain Brace 5.",
-        "zh": "如果你的[img:int]不大于1，那么【招架】+5。"
+        "zh": "如果你的 [img:int]不大于1，那么【招架】+5。"
       },
       "name_mod": null,
       "stats": {
@@ -2218,7 +2219,7 @@
       },
       "desc_texts": {
         "en": "Allies gain +5 [img:shield] at the start of each battle.",
-        "zh": "每场战斗开始时，友方[img:shield]+5。"
+        "zh": "每场战斗开始时，友方 [img:shield]+5。"
       },
       "name_mod": null,
       "stats": {},
@@ -2266,7 +2267,7 @@
       },
       "desc_texts": {
         "en": "Flying. You can move an extra time each turn.",
-        "zh": "飞行。你每个回合获得1次奖励移动。"
+        "zh": "飞行。你每个回合可以额外移动1次。"
       },
       "name_mod": null,
       "stats": {},
@@ -2334,7 +2335,7 @@
       },
       "desc_texts": {
         "en": "Find a consumable item at the end of each battle.\r\nWhen you use up a consumable or trinket, equip a new consumable from your inventory if you have any.",
-        "zh": "每场战斗结束时，获得1个消耗品。\n你用光一个消耗品或小玩意儿时，如果背包里还有消耗品，就自动再装备一个。"
+        "zh": "每场战斗结束时，获得1个消耗品。\n你用光一个消耗品或小玩意儿时，如果背包还有消耗品，就自动再装备一个。"
       },
       "name_mod": null,
       "stats": {},
@@ -2387,6 +2388,52 @@
       "stats": {},
       "passives": [],
       "code": "Steven {//change the cats name to \"Steven\"\n    name \"SETBONUS_STEVEN_NAME\"\n    desc \"SETBONUS_STEVEN_DESC\"\n    pieces_required 3\n\n    name_mod \"CAT_NAME_MOD_STEVEN\"\n    \n    passives {\n    }\n}"
+    },
+    {
+      "set_code": "Butch",
+      "pieces_required": 3,
+      "name_key": "SETBONUS_BUTCH_NAME",
+      "desc_key": "SETBONUS_BUTCH_DESC",
+      "name_texts": {
+        "en": "Butch",
+        "zh": "布奇"
+      },
+      "tag_name_texts": {
+        "en": "Butch",
+        "zh": "布奇"
+      },
+      "desc_texts": {
+        "en": "Your basic attack inflicts Bruise 1.",
+        "zh": "你的普通攻击会施加1层【瘀伤】。"
+      },
+      "name_mod": null,
+      "stats": {},
+      "passives": [
+        "AddStatusToBasicAttack"
+      ],
+      "code": "Butch {\n    name \"SETBONUS_BUTCH_NAME\"\n    desc \"SETBONUS_BUTCH_DESC\"\n    pieces_required 3\n    \n    passives {\n\t\tAddStatusToBasicAttack {\n\t\t\tBruise 1\n\t\t}\n    }\n}"
+    },
+    {
+      "set_code": "Guppy",
+      "pieces_required": 3,
+      "name_key": "SETBONUS_GUPPY_NAME",
+      "desc_key": "SETBONUS_GUPPY_DESC",
+      "name_texts": {
+        "en": "Guppy",
+        "zh": "嗝屁猫"
+      },
+      "tag_name_texts": {
+        "en": "Guppy",
+        "zh": "嗝屁猫"
+      },
+      "desc_texts": {
+        "en": "You will live forever...",
+        "zh": "你将长生不死……"
+      },
+      "name_mod": null,
+      "stats": {},
+      "passives": [],
+      "code": "Guppy {\n    name \"SETBONUS_GUPPY_NAME\"\n    desc \"SETBONUS_GUPPY_DESC\"\n    pieces_required 3\n    \n    passives {\n        ChanceToRevive 100\n    }\n}"
     }
   ]
 }

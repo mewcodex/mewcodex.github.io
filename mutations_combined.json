@@ -4,7 +4,7 @@
     "text_dir": "data2/text"
   },
   "summary": {
-    "total": 760,
+    "total": 761,
     "birth_defects": 53,
     "with_descriptions": 272
   },
@@ -2633,7 +2633,7 @@
       },
       "description_texts": {
         "en": "If you're wet, gain +1 Charge and +1 [img:shield] at the end of your turn.",
-        "zh": "\u6f6e\u6e7f\u7684\u65f6\u5019\uff0c\u4f60\u5728\u56de\u5408\u7ed3\u675f\u65f6\u3010\u84c4\u80fd\u3011\u548c[img:shield]\u5404+1\u3002"
+        "zh": "\u6f6e\u6e7f\u7684\u65f6\u5019\uff0c\u4f60\u5728\u56de\u5408\u7ed3\u675f\u65f6\u3010\u84c4\u80fd\u3011\u548c [img:shield]\u5404+1\u3002"
       },
       "desc_key": "MUTATION_EARS_325_DESC",
       "stats": {},
@@ -2764,7 +2764,7 @@
       },
       "description_texts": {
         "en": "Thorns 1. 10% chance to inflict Immobile on units that contact you.",
-        "zh": "1\u5c42\u3010\u5c16\u523a\u3011\u3002\u5355\u4f4d\u63a5\u89e6\u5230\u4f60\u65f6\uff0c\u670910%\u7684\u51e0\u7387\u79fb\u52a8\u53d7\u9650\u3002"
+        "zh": "1\u5c42\u3010\u5c16\u523a\u3011\u3002\u5355\u4f4d\u63a5\u89e6\u5230\u4f60\u65f6\uff0c\u670910%\u7684\u51e0\u7387\u3010\u79fb\u52a8\u53d7\u9650\u3011\u3002"
       },
       "desc_key": "MUTATION_EARS_330_DESC",
       "stats": {},
@@ -2863,7 +2863,7 @@
       },
       "description_texts": {
         "en": "Spawn 1-3 more coins/scrap around the map on random tiles at the start of each battle.",
-        "zh": "\u6bcf\u573a\u6218\u6597\u5f00\u59cb\u65f6\uff0c\u573a\u666f\u5185\u968f\u673a\u591a\u4ea7\u751f1-3\u4e2a\u786c\u5e01/\u8fb9\u89d2\u6599\u3002"
+        "zh": "\u6bcf\u573a\u6218\u6597\u5f00\u59cb\u65f6\uff0c\u573a\u4e0a\u591a\u4ea7\u751f1-3\u4e2a\u786c\u5e01/\u8fb9\u89d2\u6599\uff0c\u4f4d\u7f6e\u968f\u673a\u3002"
       },
       "desc_key": "MUTATION_EARS_334_DESC",
       "stats": {},
@@ -2963,7 +2963,7 @@
       },
       "description_texts": {
         "en": "Your basic attack has a 15% chance to inflict Freeze.",
-        "zh": "\u4f60\u7684\u666e\u901a\u653b\u51fb\u670915%\u7684\u51e0\u7387\u65bd\u52a0\u3010\u51bb\u4f4f\u3011\u3002"
+        "zh": "\u4f60\u7684\u666e\u901a\u653b\u51fb\u670915%\u7684\u51e0\u7387\u3010\u51bb\u4f4f\u3011\u76ee\u6807\u3002"
       },
       "desc_key": "MUTATION_EARS_338_DESC",
       "stats": {},
@@ -4830,7 +4830,7 @@
       },
       "description_texts": {
         "en": "+1 Mana Regeneration. +1 Health Regeneration.",
-        "zh": "\u9b54\u80fd\u81ea\u52a8\u6062\u590d+1\uff0c\u751f\u547d\u81ea\u7136\u6062\u590d+1\u3002"
+        "zh": "\u9b54\u80fd\u81ea\u7136\u6062\u590d+1\uff0c\u751f\u547d\u81ea\u7136\u6062\u590d+1\u3002"
       },
       "desc_key": "MUTATION_EYEBROWS_307_DESC",
       "stats": {},
@@ -6722,7 +6722,7 @@
       },
       "description_texts": {
         "en": "Gain a random stat up at the end of each turn.",
-        "zh": "\u6bcf\u4e2a\u56de\u5408\u7ed3\u675f\u65f6\uff0c\u968f\u673a\u67091\u9879\u5c5e\u6027\u63d0\u5347\u3002"
+        "zh": "\u6bcf\u4e2a\u56de\u5408\u7ed3\u675f\u65f6\uff0c\u968f\u673a\u67091\u9879\u5c5e\u6027+1\u3002"
       },
       "desc_key": "MUTATION_EYES_317_DESC",
       "stats": {},
@@ -9012,7 +9012,7 @@
       },
       "description_texts": {
         "en": "Start each battle with a random stat up.",
-        "zh": "\u6bcf\u573a\u6218\u6597\u5f00\u59cb\u65f6\uff0c\u968f\u673a1\u9879\u5c5e\u6027\u63d0\u5347\u3002"
+        "zh": "\u6bcf\u573a\u6218\u6597\u5f00\u59cb\u65f6\uff0c\u968f\u673a1\u9879\u5c5e\u6027+1\u3002"
       },
       "desc_key": "MUTATION_TEXTURE_303_DESC",
       "stats": {},
@@ -10954,7 +10954,7 @@
       },
       "description_texts": {
         "en": "When you take damage from an attack, gain a random buff.",
-        "zh": "\u4f60\u53d7\u5230\u653b\u51fb\u6240\u9020\u6210\u7684\u4f24\u5bb3\u65f6\uff0c\u968f\u673a\u83b7\u5f971\u4e2a\u589e\u76ca\u3002"
+        "zh": "\u56e0\u653b\u51fb\u53d7\u5230\u4f24\u5bb3\u65f6\uff0c\u968f\u673a\u83b7\u5f971\u4e2a\u589e\u76ca\u3002"
       },
       "desc_key": "MUTATION_HEAD_316_DESC",
       "stats": {},
@@ -12437,7 +12437,7 @@
       },
       "description_texts": {
         "en": "You are immune to ice.",
-        "zh": "\u4f60\u514d\u75ab\u51b0\u51bb\u3002"
+        "zh": "\u4f60\u514d\u75ab\u51b0\u971c\u3002"
       },
       "desc_key": "MUTATION_HEAD_753_DESC",
       "stats": {},
@@ -12922,7 +12922,7 @@
       },
       "description_texts": {
         "en": "Ice immunity.",
-        "zh": "\u514d\u75ab\u51b0\u51bb\u3002"
+        "zh": "\u514d\u75ab\u51b0\u971c\u3002"
       },
       "desc_key": "MUTATION_LEGS_315_DESC",
       "stats": {},
@@ -13046,7 +13046,7 @@
       },
       "description_texts": {
         "en": "Moving through water tiles costs 0 movement.",
-        "zh": "\u8d70\u6c34\u65b9\u683c\u4e0d\u8017\u8d39\u79fb\u52a8\u6b21\u6570\u3002"
+        "zh": "\u8d70\u6c34\u65b9\u683c\u4e0d\u8017\u8d39\u79fb\u52a8\u70b9\u6570\u3002"
       },
       "desc_key": "MUTATION_LEGS_321_DESC",
       "stats": {},
@@ -13198,7 +13198,7 @@
       },
       "description_texts": {
         "en": "Gain 2 random stat ups and 1 random stat down at the end of each turn.",
-        "zh": "\u6bcf\u4e2a\u56de\u5408\u7ed3\u675f\u65f6\uff0c\u968f\u673a\u67092\u9879\u5c5e\u6027\u63d0\u5347\u30011\u9879\u5c5e\u6027\u964d\u4f4e\u3002"
+        "zh": "\u6bcf\u4e2a\u56de\u5408\u7ed3\u675f\u65f6\uff0c\u5c5e\u6027\u968f\u673a\u63d0\u53472\u6b21\uff0c\u6bcf\u6b21\u67091\u9879+1\uff1b\u540c\u65f6\u968f\u673a1\u9879\u5c5e\u6027-1\u3002"
       },
       "desc_key": "MUTATION_LEGS_327_DESC",
       "stats": {},
@@ -15160,7 +15160,7 @@
       "is_birth_defect": true,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 577,
+      "start_line": 580,
       "raw_comment": "no mouth (frame 702)"
     },
     {
@@ -15824,7 +15824,31 @@
     {
       "mutation_id": 328,
       "part": "mouth",
-      "display_name": "Mouth 328: Bandage Mouth",
+      "display_name": "Mouth 328: Sideways Lips",
+      "part_label_texts": {
+        "en": "Mouth Mutation",
+        "zh": "\u5634\u5df4\u7a81\u53d8"
+      },
+      "birth_defect_label_texts": {
+        "en": "Mouth Birth Defect",
+        "zh": "\u5634\u5df4\u5148\u5929\u7f3a\u9677"
+      },
+      "description_texts": {},
+      "desc_key": null,
+      "stats": {
+        "cha": 2
+      },
+      "tags": [],
+      "is_birth_defect": false,
+      "refs": [],
+      "source_file": "data2/mutations/mouth.gon",
+      "start_line": 244,
+      "raw_comment": "Sideways Lips"
+    },
+    {
+      "mutation_id": 329,
+      "part": "mouth",
+      "display_name": "Mouth 329: Bandage Mouth",
       "part_label_texts": {
         "en": "Mouth Mutation",
         "zh": "\u5634\u5df4\u7a81\u53d8"
@@ -15843,7 +15867,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 244,
+      "start_line": 247,
       "raw_comment": "Bandage Mouth"
     },
     {
@@ -15870,7 +15894,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 355,
+      "start_line": 358,
       "raw_comment": null
     },
     {
@@ -15897,7 +15921,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 360,
+      "start_line": 363,
       "raw_comment": null
     },
     {
@@ -15924,7 +15948,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 365,
+      "start_line": 368,
       "raw_comment": null
     },
     {
@@ -15951,7 +15975,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 370,
+      "start_line": 373,
       "raw_comment": null
     },
     {
@@ -15978,7 +16002,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 375,
+      "start_line": 378,
       "raw_comment": null
     },
     {
@@ -16005,7 +16029,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 380,
+      "start_line": 383,
       "raw_comment": null
     },
     {
@@ -16032,7 +16056,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 385,
+      "start_line": 388,
       "raw_comment": null
     },
     {
@@ -16059,7 +16083,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 390,
+      "start_line": 393,
       "raw_comment": null
     },
     {
@@ -16086,7 +16110,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 395,
+      "start_line": 398,
       "raw_comment": null
     },
     {
@@ -16113,7 +16137,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 400,
+      "start_line": 403,
       "raw_comment": null
     },
     {
@@ -16140,7 +16164,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 405,
+      "start_line": 408,
       "raw_comment": null
     },
     {
@@ -16167,7 +16191,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 410,
+      "start_line": 413,
       "raw_comment": null
     },
     {
@@ -16194,7 +16218,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 415,
+      "start_line": 418,
       "raw_comment": null
     },
     {
@@ -16221,7 +16245,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 420,
+      "start_line": 423,
       "raw_comment": null
     },
     {
@@ -16248,7 +16272,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 425,
+      "start_line": 428,
       "raw_comment": null
     },
     {
@@ -16275,7 +16299,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 430,
+      "start_line": 433,
       "raw_comment": null
     },
     {
@@ -16302,7 +16326,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 435,
+      "start_line": 438,
       "raw_comment": null
     },
     {
@@ -16329,7 +16353,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 440,
+      "start_line": 443,
       "raw_comment": null
     },
     {
@@ -16356,7 +16380,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 445,
+      "start_line": 448,
       "raw_comment": null
     },
     {
@@ -16383,7 +16407,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 450,
+      "start_line": 453,
       "raw_comment": null
     },
     {
@@ -16410,7 +16434,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 455,
+      "start_line": 458,
       "raw_comment": null
     },
     {
@@ -16437,7 +16461,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 460,
+      "start_line": 463,
       "raw_comment": null
     },
     {
@@ -16464,7 +16488,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 465,
+      "start_line": 468,
       "raw_comment": null
     },
     {
@@ -16491,7 +16515,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 470,
+      "start_line": 473,
       "raw_comment": null
     },
     {
@@ -16518,7 +16542,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 475,
+      "start_line": 478,
       "raw_comment": null
     },
     {
@@ -16545,7 +16569,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 480,
+      "start_line": 483,
       "raw_comment": null
     },
     {
@@ -16572,7 +16596,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 485,
+      "start_line": 488,
       "raw_comment": null
     },
     {
@@ -16599,7 +16623,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 490,
+      "start_line": 493,
       "raw_comment": null
     },
     {
@@ -16626,7 +16650,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 495,
+      "start_line": 498,
       "raw_comment": null
     },
     {
@@ -16653,7 +16677,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 500,
+      "start_line": 503,
       "raw_comment": null
     },
     {
@@ -16680,7 +16704,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 505,
+      "start_line": 508,
       "raw_comment": null
     },
     {
@@ -16707,7 +16731,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 510,
+      "start_line": 513,
       "raw_comment": null
     },
     {
@@ -16734,7 +16758,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 515,
+      "start_line": 518,
       "raw_comment": null
     },
     {
@@ -16761,7 +16785,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 520,
+      "start_line": 523,
       "raw_comment": null
     },
     {
@@ -16788,7 +16812,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 525,
+      "start_line": 528,
       "raw_comment": null
     },
     {
@@ -16815,7 +16839,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 530,
+      "start_line": 533,
       "raw_comment": null
     },
     {
@@ -16842,7 +16866,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 535,
+      "start_line": 538,
       "raw_comment": null
     },
     {
@@ -16869,7 +16893,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 540,
+      "start_line": 543,
       "raw_comment": null
     },
     {
@@ -16896,7 +16920,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 545,
+      "start_line": 548,
       "raw_comment": null
     },
     {
@@ -16923,7 +16947,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 550,
+      "start_line": 553,
       "raw_comment": null
     },
     {
@@ -16950,7 +16974,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 555,
+      "start_line": 558,
       "raw_comment": null
     },
     {
@@ -16977,7 +17001,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 560,
+      "start_line": 563,
       "raw_comment": null
     },
     {
@@ -17001,7 +17025,7 @@
       "is_birth_defect": true,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 568,
+      "start_line": 571,
       "raw_comment": "cleft pallet"
     },
     {
@@ -17026,7 +17050,7 @@
       "is_birth_defect": true,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 572,
+      "start_line": 575,
       "raw_comment": "anodontia"
     },
     {
@@ -17051,7 +17075,7 @@
       "is_birth_defect": true,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 590,
+      "start_line": 593,
       "raw_comment": "underbite"
     },
     {
@@ -17076,7 +17100,7 @@
       "is_birth_defect": true,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 595,
+      "start_line": 598,
       "raw_comment": "overbite"
     },
     {
@@ -17093,7 +17117,7 @@
       },
       "description_texts": {
         "en": "Your basic attack can be used two extra times each turn but is replaced with a 1-damage spit attack.",
-        "zh": "\u4f60\u7684\u666e\u901a\u653b\u51fb\u6bcf\u4e2a\u56de\u5408\u53ef\u4ee5\u989d\u5916\u75282\u6b21\uff0c\u4f46\u4f1a\u6362\u62101\u70b9\u4f24\u5bb3\u7684\u5410\u53e3\u6c34\u653b\u51fb\u3002"
+        "zh": "\u4f60\u7684\u666e\u901a\u653b\u51fb\u6362\u62101\u70b9\u4f24\u5bb3\u7684\u5410\u53e3\u6c34\u653b\u51fb\uff0c\u6bcf\u4e2a\u56de\u5408\u53ef\u4ee5\u989d\u5916\u75282\u6b21\u3002"
       },
       "desc_key": "MUTATION_MOUTH_705_DESC",
       "stats": {},
@@ -17101,7 +17125,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 601,
+      "start_line": 604,
       "raw_comment": "Fetus Mouth"
     },
     {
@@ -17118,7 +17142,7 @@
       },
       "description_texts": {
         "en": "Your basic attack destroys inanimate objects and turns tiles into dirt.",
-        "zh": "\u4f60\u7684\u666e\u901a\u653b\u51fb\u4f1a\u6467\u6bc1\u7269\u4f53\uff0c\u8fd8\u4f1a\u628a\u65b9\u683c\u53d8\u6210\u6ce5\u571f\u3002"
+        "zh": "\u4f60\u7684\u666e\u901a\u653b\u51fb\u4f1a\u6467\u6bc1\u65e0\u751f\u547d\u7684\u7269\u4f53\uff0c\u8fd8\u4f1a\u628a\u65b9\u683c\u53d8\u6210\u6ce5\u571f\u3002"
       },
       "desc_key": "MUTATION_MOUTH_750_DESC",
       "stats": {},
@@ -17126,7 +17150,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 258,
+      "start_line": 261,
       "raw_comment": "beaver teeth"
     },
     {
@@ -17150,7 +17174,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 268,
+      "start_line": 271,
       "raw_comment": "pig snout"
     },
     {
@@ -17175,7 +17199,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 272,
+      "start_line": 275,
       "raw_comment": "Dog tongue"
     },
     {
@@ -17200,7 +17224,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 282,
+      "start_line": 285,
       "raw_comment": "Isaacs mouth"
     },
     {
@@ -17217,7 +17241,7 @@
       },
       "description_texts": {
         "en": "Ice Immunity.",
-        "zh": "\u514d\u75ab\u51b0\u51bb\u3002"
+        "zh": "\u514d\u75ab\u51b0\u971c\u3002"
       },
       "desc_key": "MUTATION_MOUTH_755_DESC",
       "stats": {},
@@ -17225,7 +17249,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 289,
+      "start_line": 292,
       "raw_comment": "Edmund beard"
     },
     {
@@ -17249,7 +17273,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 296,
+      "start_line": 299,
       "raw_comment": "Tylers beard"
     },
     {
@@ -17274,7 +17298,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 300,
+      "start_line": 303,
       "raw_comment": "Mermaid mouth"
     },
     {
@@ -17299,7 +17323,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 309,
+      "start_line": 312,
       "raw_comment": "bigfoot mouth"
     },
     {
@@ -17324,7 +17348,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 320,
+      "start_line": 323,
       "raw_comment": "Slender"
     },
     {
@@ -17351,7 +17375,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 342,
+      "start_line": 345,
       "raw_comment": "spider mouth"
     },
     {
@@ -17378,7 +17402,7 @@
       "is_birth_defect": false,
       "refs": [],
       "source_file": "data2/mutations/mouth.gon",
-      "start_line": 331,
+      "start_line": 334,
       "raw_comment": "rat mouth"
     },
     {
@@ -17976,7 +18000,7 @@
       },
       "description_texts": {
         "en": "Gain +1 [img:spd] each turn.",
-        "zh": "\u6bcf\u4e2a\u56de\u5408[img:spd]+1\u3002"
+        "zh": "\u6bcf\u4e2a\u56de\u5408 [img:spd]+1\u3002"
       },
       "desc_key": "MUTATION_TAIL_322_DESC",
       "stats": {},

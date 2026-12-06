@@ -1605,7 +1605,7 @@
             return rows;
         }
 
-        function readCsvEntries(text, preferredLang) {
+        function readCsvEntries(text) {
             const rows = parseCsvRows(text || '');
             if (!rows.length) {
                 return;
@@ -1613,7 +1613,8 @@
             const header = rows[0].map(value => value.trim());
             const keyIndex = header.indexOf('KEY');
             const enIndex = header.indexOf('en');
-            const langIndex = preferredLang ? header.indexOf(preferredLang) : -1;
+            const simplifiedChinese = header.indexOf('zh-cn');
+            const langIndex = simplifiedChinese >= 0 ? simplifiedChinese : header.indexOf('zh');
             if (keyIndex < 0 || enIndex < 0) {
                 return;
             }
@@ -1625,15 +1626,8 @@
                 }
                 const entry = eventTextByKey.get(key) || { en: '', zh: '' };
                 const enValue = row[enIndex] || '';
-                if (enValue && !entry.en) {
-                    entry.en = enValue;
-                }
-                if (langIndex >= 0) {
-                    const localizedValue = row[langIndex] || '';
-                    if (localizedValue) {
-                        entry[preferredLang] = localizedValue;
-                    }
-                }
+                entry.en = enValue || entry.en;
+                entry.zh = (langIndex >= 0 && row[langIndex]) || entry.zh;
                 eventTextByKey.set(key, entry);
             }
         }
@@ -1654,16 +1648,8 @@
 
         async function loadEventTextCsv() {
             try {
-                const [baseText, zhText] = await Promise.all([
-                    fetchCsvText(['text/events.csv', '../text/events.csv']),
-                    fetchCsvText(['text/events_zh.csv']),
-                ]);
-                if (baseText) {
-                    readCsvEntries(baseText, '');
-                }
-                if (zhText) {
-                    readCsvEntries(zhText, 'zh');
-                }
+                const text = await fetchCsvText(['text/events.csv', '../text/events.csv']);
+                readCsvEntries(text);
             } catch (error) {
                 console.warn('Failed to load events.csv:', error);
             }

@@ -1215,6 +1215,7 @@
                 rewardCommon: 'Common',
                 rewardRare: 'Rare',
                 completeChecklistWithClass: 'Complete all checkmarks as {className}',
+                completeButchChecklistWithClass: 'Complete all Butch Jobs checkmarks as {className}',
                 allChaptersEveryClass: 'All chapters with every class',
                 beatHouseBoss: 'Beat house boss {bossName}',
                 beatChapterBoss: 'Beat chapter boss {bossName}',
@@ -1276,6 +1277,7 @@
                 rewardCommon: '普通',
                 rewardRare: '稀有',
                 completeChecklistWithClass: '以 {className} 通关所有勾选章',
+                completeButchChecklistWithClass: '用{className}完成 Butch Jobs 的所有勾选章',
                 allChaptersEveryClass: '所有章节（每个职业）',
                 beatHouseBoss: '击败宅邸 Boss {bossName}',
                 beatChapterBoss: '击败章节 Boss {bossName}',
@@ -2907,7 +2909,16 @@
                         }
                     } else if (reqType === 'complete_checklist_with_class') {
                         const classLabel = getClassLabel(requirement.class || '');
-                        line = t('completeChecklistWithClass').replace('{className}', classLabel || requirement.class || '');
+                        const label = requirement.checklist_prefix === 'butch_'
+                            ? 'completeButchChecklistWithClass' : 'completeChecklistWithClass';
+                        line = t(label).replace('{className}', classLabel || requirement.class || '');
+                    } else if (reqType?.startsWith('butch_job_')) {
+                        line = formatButchJobRequirement(
+                            requirement,
+                            getLocalizedChapterName(requirement),
+                            getDifficultyLabel(requirement.required_difficulty)
+                        );
+                        appendDifficulty = false;
                     } else if (reqType === 'all_chapters_every_class') {
                         line = t('allChaptersEveryClass');
                     } else if (reqType === 'beat_house_boss') {

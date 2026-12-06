@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-05T01:18:48Z",
+  "generated_at": "2026-12-06T22:33:21Z",
   "inputs": {
     "abilities": "data/readable_abilities/abilities_db.json",
     "passives": "data/readable_abilities/passives_db.json",
@@ -9,14 +9,14 @@
     "characters": "data/readable_abilities/characters_db.json"
   },
   "summary": {
-    "total": 6409,
+    "total": 6521,
     "by_type": {
-      "ability": 2199,
-      "character": 719,
-      "event": 214,
-      "item": 1139,
-      "item_pool": 54,
-      "mutation": 760,
+      "ability": 2221,
+      "character": 728,
+      "event": 215,
+      "item": 1186,
+      "item_pool": 55,
+      "mutation": 761,
       "passive": 511
     }
   },
@@ -363,7 +363,7 @@
       ],
       "text": {
         "en": "Ancestral Recall",
-        "zh": "先祖回忆"
+        "zh": "先人的召还"
       }
     },
     {
@@ -558,7 +558,7 @@
       ],
       "text": {
         "en": "Ass Blast",
-        "zh": "屁股冲击"
+        "zh": "放屁冲击"
       }
     },
     {
@@ -1620,7 +1620,7 @@
       ],
       "text": {
         "en": "Spit Lava",
-        "zh": "吐熔岩"
+        "zh": "吐岩浆"
       }
     },
     {
@@ -2764,7 +2764,7 @@
       ],
       "text": {
         "en": "Build Turret",
-        "zh": "搭建炮塔"
+        "zh": "搭建炮台"
       }
     },
     {
@@ -3037,7 +3037,7 @@
       ],
       "text": {
         "en": "Purge",
-        "zh": "催吐"
+        "zh": "驱散"
       }
     },
     {
@@ -7373,7 +7373,7 @@
       ],
       "text": {
         "en": "Lasagnefloppen",
-        "zh": "拉扎涅弗洛彭"
+        "zh": "千层面扑砸"
       }
     },
     {
@@ -16921,7 +16921,7 @@
       ],
       "text": {
         "en": "Russian Shorthair Roulette",
-        "zh": "俄罗斯短尾轮盘"
+        "zh": "俄罗斯短毛轮盘"
       }
     },
     {
@@ -20763,7 +20763,7 @@
       ],
       "text": {
         "en": "Proliferate",
-        "zh": "倍增"
+        "zh": "增殖"
       }
     },
     {
@@ -23265,6 +23265,19 @@
     {
       "ref": {
         "type": "ability",
+        "code": "WindUp2"
+      },
+      "sources": [
+        "abilities"
+      ],
+      "text": {
+        "en": "Wind Up",
+        "zh": "蓄势"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
         "code": "WindyStep"
       },
       "sources": [
@@ -24731,6 +24744,19 @@
     {
       "ref": {
         "type": "ability",
+        "code": "cm_Steven2_chain"
+      },
+      "sources": [
+        "abilities"
+      ],
+      "text": {
+        "en": "cm_Steven2_chain",
+        "zh": "cm_Steven2_chain"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
         "code": "cm_StrBuff"
       },
       "sources": [
@@ -25004,7 +25030,14 @@
         "code": "head_Pestilence"
       },
       "sources": [
-        "abilities"
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "CrownOfPestilence"
+        }
       ],
       "text": {
         "en": "Pestilence",
@@ -26490,6 +26523,26 @@
     {
       "ref": {
         "type": "ability",
+        "code": "tk_StrayPaw"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "StrayPaw"
+        }
+      ],
+      "text": {
+        "en": "tk_StrayPaw",
+        "zh": "tk_StrayPaw"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
         "code": "tk_SuckStone"
       },
       "sources": [
@@ -27549,6 +27602,26 @@
     {
       "ref": {
         "type": "ability",
+        "code": "wp_BuddyUp"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "ClericsPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_BuddyUp",
+        "zh": "wp_BuddyUp"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
         "code": "wp_BungaClub"
       },
       "sources": [
@@ -27604,6 +27677,46 @@
       "text": {
         "en": "wp_ButchersCleaver",
         "zh": "wp_ButchersCleaver"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
+        "code": "wp_ButchsBlade"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "ButchsBlade"
+        }
+      ],
+      "text": {
+        "en": "wp_ButchsBlade",
+        "zh": "wp_ButchsBlade"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
+        "code": "wp_ButchsKitten"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "ButchsKitten"
+        }
+      ],
+      "text": {
+        "en": "wp_ButchsKitten",
+        "zh": "wp_ButchsKitten"
       }
     },
     {
@@ -27773,6 +27886,46 @@
     {
       "ref": {
         "type": "ability",
+        "code": "wp_Cough"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "ButchersPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_Cough",
+        "zh": "wp_Cough"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
+        "code": "wp_CraftArrow"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "HuntersPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_CraftArrow",
+        "zh": "wp_CraftArrow"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
         "code": "wp_CreepyPhoto"
       },
       "sources": [
@@ -27928,6 +28081,26 @@
       "text": {
         "en": "wp_DryIce",
         "zh": "wp_DryIce"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
+        "code": "wp_EagleEye"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "ThiefsPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_EagleEye",
+        "zh": "wp_EagleEye"
       }
     },
     {
@@ -28554,6 +28727,26 @@
     {
       "ref": {
         "type": "ability",
+        "code": "wp_Interchange"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "BlankPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_Interchange",
+        "zh": "wp_Interchange"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
         "code": "wp_IrradiatedObject"
       },
       "sources": [
@@ -28809,6 +29002,26 @@
       "text": {
         "en": "wp_Lugar",
         "zh": "wp_Lugar"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
+        "code": "wp_MageWarp"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "MagesPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_MageWarp",
+        "zh": "wp_MageWarp"
       }
     },
     {
@@ -29596,6 +29809,26 @@
     {
       "ref": {
         "type": "ability",
+        "code": "wp_Pogo"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "MonksPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_Pogo",
+        "zh": "wp_Pogo"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
         "code": "wp_PogoStick"
       },
       "sources": [
@@ -29696,6 +29929,26 @@
     {
       "ref": {
         "type": "ability",
+        "code": "wp_PullToSafety"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "DruidsPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_PullToSafety",
+        "zh": "wp_PullToSafety"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
         "code": "wp_PurpleMushroom"
       },
       "sources": [
@@ -29731,6 +29984,26 @@
       "text": {
         "en": "wp_PuzzleBox",
         "zh": "wp_PuzzleBox"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
+        "code": "wp_RNGCannon"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "JestersPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_RNGCannon",
+        "zh": "wp_RNGCannon"
       }
     },
     {
@@ -30345,6 +30618,26 @@
     {
       "ref": {
         "type": "ability",
+        "code": "wp_SoulSuck"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "NecromancersPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_SoulSuck",
+        "zh": "wp_SoulSuck"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
         "code": "wp_SpawnCultist"
       },
       "sources": [
@@ -30646,6 +30939,46 @@
     {
       "ref": {
         "type": "ability",
+        "code": "wp_StrayBladder"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "StrayBladder"
+        }
+      ],
+      "text": {
+        "en": "wp_StrayBladder",
+        "zh": "wp_StrayBladder"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
+        "code": "wp_StrayHead"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "StrayHead"
+        }
+      ],
+      "text": {
+        "en": "wp_StrayHead",
+        "zh": "wp_StrayHead"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
         "code": "wp_StrongMagnet"
       },
       "sources": [
@@ -30686,6 +31019,26 @@
     {
       "ref": {
         "type": "ability",
+        "code": "wp_SummonGuppy"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "Stray"
+        }
+      ],
+      "text": {
+        "en": "wp_SummonGuppy",
+        "zh": "wp_SummonGuppy"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
         "code": "wp_Taser"
       },
       "sources": [
@@ -30701,6 +31054,26 @@
       "text": {
         "en": "wp_Taser",
         "zh": "wp_Taser"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
+        "code": "wp_Telekinesis"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "PsychicsPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_Telekinesis",
+        "zh": "wp_Telekinesis"
       }
     },
     {
@@ -30819,6 +31192,26 @@
     {
       "ref": {
         "type": "ability",
+        "code": "wp_ThinkTooHard"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "FightersPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_ThinkTooHard",
+        "zh": "wp_ThinkTooHard"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
         "code": "wp_ThrobbingGristle"
       },
       "sources": [
@@ -30834,6 +31227,26 @@
       "text": {
         "en": "wp_ThrobbingGristle",
         "zh": "wp_ThrobbingGristle"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
+        "code": "wp_Toss"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "TanksPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_Toss",
+        "zh": "wp_Toss"
       }
     },
     {
@@ -30954,6 +31367,26 @@
       "text": {
         "en": "wp_UnderworldStaff",
         "zh": "wp_UnderworldStaff"
+      }
+    },
+    {
+      "ref": {
+        "type": "ability",
+        "code": "wp_Upgrade"
+      },
+      "sources": [
+        "abilities",
+        "items"
+      ],
+      "backrefs": [
+        {
+          "type": "item",
+          "code": "TinkerersPoppet"
+        }
+      ],
+      "text": {
+        "en": "wp_Upgrade",
+        "zh": "wp_Upgrade"
       }
     },
     {
@@ -32044,6 +32477,97 @@
     {
       "ref": {
         "type": "character",
+        "code": "ButchFamiliar"
+      },
+      "sources": [
+        "characters"
+      ],
+      "text": {
+        "en": "Cultist",
+        "zh": "教徒"
+      }
+    },
+    {
+      "ref": {
+        "type": "character",
+        "code": "ButchFamiliar:Bishop"
+      },
+      "sources": [
+        "characters"
+      ],
+      "text": {
+        "en": "Butch",
+        "zh": "布奇"
+      }
+    },
+    {
+      "ref": {
+        "type": "character",
+        "code": "ButchFamiliar:BombZealot"
+      },
+      "sources": [
+        "characters"
+      ],
+      "text": {
+        "en": "Butch",
+        "zh": "布奇"
+      }
+    },
+    {
+      "ref": {
+        "type": "character",
+        "code": "ButchFamiliar:Cultist"
+      },
+      "sources": [
+        "characters"
+      ],
+      "text": {
+        "en": "Butch",
+        "zh": "布奇"
+      }
+    },
+    {
+      "ref": {
+        "type": "character",
+        "code": "ButchFamiliar:Mutant"
+      },
+      "sources": [
+        "characters"
+      ],
+      "text": {
+        "en": "Butch",
+        "zh": "布奇"
+      }
+    },
+    {
+      "ref": {
+        "type": "character",
+        "code": "ButchFamiliar:Washer"
+      },
+      "sources": [
+        "characters"
+      ],
+      "text": {
+        "en": "Butch",
+        "zh": "布奇"
+      }
+    },
+    {
+      "ref": {
+        "type": "character",
+        "code": "ButchFamiliar:Zealot"
+      },
+      "sources": [
+        "characters"
+      ],
+      "text": {
+        "en": "Butch",
+        "zh": "布奇"
+      }
+    },
+    {
+      "ref": {
+        "type": "character",
         "code": "ButchTinkBoris"
       },
       "sources": [
@@ -32195,6 +32719,19 @@
       "text": {
         "en": "Carnibulb",
         "zh": "食肉绿魔"
+      }
+    },
+    {
+      "ref": {
+        "type": "character",
+        "code": "CatBomb"
+      },
+      "sources": [
+        "characters"
+      ],
+      "text": {
+        "en": "Cat Bomb",
+        "zh": "猫咪炸弹"
       }
     },
     {
@@ -33351,7 +33888,7 @@
       ],
       "text": {
         "en": "White Rabbit",
-        "zh": "白兔"
+        "zh": "白兔子"
       }
     },
     {
@@ -34846,7 +35383,7 @@
       ],
       "text": {
         "en": "Poop",
-        "zh": "便便"
+        "zh": "㞎㞎"
       }
     },
     {
@@ -35353,7 +35890,7 @@
       ],
       "text": {
         "en": "Spear",
-        "zh": "标枪"
+        "zh": "长矛"
       }
     },
     {
@@ -35445,6 +35982,19 @@
       "text": {
         "en": "Bounty Hunter",
         "zh": "赏金猎手"
+      }
+    },
+    {
+      "ref": {
+        "type": "character",
+        "code": "GuppyFamiliar"
+      },
+      "sources": [
+        "characters"
+      ],
+      "text": {
+        "en": "Guppy",
+        "zh": "嗝屁猫"
       }
     },
     {
@@ -36926,7 +37476,7 @@
       ],
       "text": {
         "en": "{organname}",
-        "zh": "{organname}"
+        "zh": "[f:NPCFont_OrganGrinder]{organname}[/f]"
       }
     },
     {
@@ -37355,7 +37905,7 @@
       ],
       "text": {
         "en": "Poisoned Food",
-        "zh": "有毒食物"
+        "zh": "有毒的食物"
       }
     },
     {
@@ -37394,7 +37944,7 @@
       ],
       "text": {
         "en": "Poop",
-        "zh": "便便"
+        "zh": "㞎㞎"
       }
     },
     {
@@ -40163,7 +40713,7 @@
       ],
       "text": {
         "en": "White Rabbit",
-        "zh": "白兔"
+        "zh": "白兔子"
       }
     },
     {
@@ -41216,7 +41766,7 @@
       ],
       "text": {
         "en": "Frozen Humanoid",
-        "zh": "冰封的人形"
+        "zh": "冰封的类人"
       }
     },
     {
@@ -41612,6 +42162,19 @@
     {
       "ref": {
         "type": "event",
+        "code": "MonkeyPawNoLegacyVersion"
+      },
+      "sources": [
+        "events"
+      ],
+      "text": {
+        "en": "Monkey Paw",
+        "zh": "猴爪"
+      }
+    },
+    {
+      "ref": {
+        "type": "event",
         "code": "MonkeyPawWish"
       },
       "sources": [
@@ -41801,7 +42364,7 @@
       ],
       "text": {
         "en": "Mysterious Machine",
-        "zh": "神秘机器"
+        "zh": "神秘的机器"
       }
     },
     {
@@ -41814,7 +42377,7 @@
       ],
       "text": {
         "en": "Mysterious Machine is working bad",
-        "zh": "神秘机器运转异常"
+        "zh": "神秘的机器运转异常"
       }
     },
     {
@@ -41827,7 +42390,7 @@
       ],
       "text": {
         "en": "Mysterious Machine is working good",
-        "zh": "神秘机器运转正常"
+        "zh": "神秘的机器运转正常"
       }
     },
     {
@@ -43075,7 +43638,7 @@
       ],
       "text": {
         "en": "Wall of cats",
-        "zh": "猫尸墙"
+        "zh": "猫墙"
       }
     },
     {
@@ -43919,14 +44482,7 @@
         "code": "BagOfGrass"
       },
       "sources": [
-        "events",
         "items"
-      ],
-      "backrefs": [
-        {
-          "type": "event",
-          "code": "StrangeFlowers"
-        }
       ],
       "text": {
         "en": "Bag of Grass",
@@ -44659,6 +45215,19 @@
     {
       "ref": {
         "type": "item",
+        "code": "BlankPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Blank Poppet",
+        "zh": "空白魔偶"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
         "code": "BlessedAnointingOil"
       },
       "sources": [
@@ -44714,14 +45283,7 @@
         "code": "BlinkingEyeball"
       },
       "sources": [
-        "events",
         "items"
-      ],
-      "backrefs": [
-        {
-          "type": "event",
-          "code": "SeveredHead"
-        }
       ],
       "text": {
         "en": "Blinking Eyeball",
@@ -44751,7 +45313,7 @@
       ],
       "text": {
         "en": "Bloody Bag of Glass",
-        "zh": "带血的一袋玻璃"
+        "zh": "带血的一袋玻璃碴"
       }
     },
     {
@@ -45319,7 +45881,7 @@
       ],
       "text": {
         "en": "Broken Mirror",
-        "zh": "碎镜子"
+        "zh": "破镜子"
       }
     },
     {
@@ -45615,6 +46177,19 @@
     {
       "ref": {
         "type": "item",
+        "code": "ButchersAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Butcher's Amulet",
+        "zh": "屠户护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
         "code": "ButchersCleaver"
       },
       "sources": [
@@ -45623,6 +46198,123 @@
       "text": {
         "en": "Butcher's Cleaver",
         "zh": "屠刀"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ButchersPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Butcher's Poppet",
+        "zh": "屠户魔偶"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ButchsBlade"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Butch's Blade",
+        "zh": "布奇的刀"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ButchsDNA"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Butch's DNA",
+        "zh": "布奇的DNA"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ButchsDoll"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Butch's Doll",
+        "zh": "布奇的娃娃"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ButchsKitten"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Butch's Kitten",
+        "zh": "布奇的小猫"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ButchsMask"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Butch's Mask",
+        "zh": "布奇的蒙面"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ButchsMustache"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Butch's Mustache",
+        "zh": "布奇的小胡子"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ButchsTshirt"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Butch's T-Shirt",
+        "zh": "布奇的T恤"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ButchsUndies"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Butch's Undies",
+        "zh": "布奇的内内"
       }
     },
     {
@@ -46530,6 +47222,32 @@
     {
       "ref": {
         "type": "item",
+        "code": "ClericsAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Cleric's Amulet",
+        "zh": "牧师护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ClericsPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Cleric's Poppet",
+        "zh": "牧师魔偶"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
         "code": "Clover"
       },
       "sources": [
@@ -47079,6 +47797,32 @@
       "text": {
         "en": "Cunch",
         "zh": "康奇"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "CureDisorder"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Apple Cider Vinegar & Honey",
+        "zh": "苹果醋加蜂蜜"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "CureParasites"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Ivermectin",
+        "zh": "伊维菌素"
       }
     },
     {
@@ -47655,6 +48399,32 @@
     {
       "ref": {
         "type": "item",
+        "code": "DruidsAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Druid's Amulet",
+        "zh": "德鲁伊护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "DruidsPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Druid's Poppet",
+        "zh": "德鲁伊魔偶"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
         "code": "DruidsWhistle"
       },
       "sources": [
@@ -47846,7 +48616,7 @@
       ],
       "text": {
         "en": "Elite Alloy Hat",
-        "zh": "精英合金帽子"
+        "zh": "精英合金头盔"
       }
     },
     {
@@ -47859,7 +48629,7 @@
       ],
       "text": {
         "en": "Elite Alloy Mask",
-        "zh": "精英合金面具"
+        "zh": "精英合金面罩"
       }
     },
     {
@@ -47893,6 +48663,19 @@
       "text": {
         "en": "Emo Wig",
         "zh": "EMO假发"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "EmptyAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Empty Amulet",
+        "zh": "空白护符"
       }
     },
     {
@@ -48330,7 +49113,14 @@
         "code": "FaceGrub"
       },
       "sources": [
+        "events",
         "items"
+      ],
+      "backrefs": [
+        {
+          "type": "event",
+          "code": "DecayingCarcass"
+        }
       ],
       "text": {
         "en": "Face Grub",
@@ -48760,6 +49550,32 @@
     {
       "ref": {
         "type": "item",
+        "code": "FightersAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Fighter's Amulet",
+        "zh": "战士护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "FightersPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Fighter's Poppet",
+        "zh": "战士魔偶"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
         "code": "FingerBone"
       },
       "sources": [
@@ -49071,7 +49887,14 @@
         "code": "ForbiddenFruit"
       },
       "sources": [
+        "events",
         "items"
+      ],
+      "backrefs": [
+        {
+          "type": "event",
+          "code": "FruitBasket"
+        }
       ],
       "text": {
         "en": "Forbidden Fruit",
@@ -49673,6 +50496,10 @@
         {
           "type": "event",
           "code": "FruitBasket"
+        },
+        {
+          "type": "event",
+          "code": "StrangeFlowers"
         }
       ],
       "text": {
@@ -49716,7 +50543,7 @@
       ],
       "text": {
         "en": "Gnarled Claw",
-        "zh": "粗糙的爪子"
+        "zh": "扭曲的爪子"
       }
     },
     {
@@ -50105,7 +50932,14 @@
         "code": "HeadGrub"
       },
       "sources": [
+        "events",
         "items"
+      ],
+      "backrefs": [
+        {
+          "type": "event",
+          "code": "DecayingCarcass"
+        }
       ],
       "text": {
         "en": "Head Grub",
@@ -50290,6 +51124,11 @@
           "type": "character",
           "code": "Hitler",
           "note": "rare"
+        },
+        {
+          "type": "character",
+          "code": "HitlerHead",
+          "note": "rare"
         }
       ],
       "text": {
@@ -50310,6 +51149,11 @@
         {
           "type": "character",
           "code": "Hitler",
+          "note": "common"
+        },
+        {
+          "type": "character",
+          "code": "HitlerHead",
           "note": "common"
         }
       ],
@@ -50341,7 +51185,7 @@
       ],
       "text": {
         "en": "Hockey Mask",
-        "zh": "曲棍球面罩"
+        "zh": "冰球面罩"
       }
     },
     {
@@ -50665,6 +51509,19 @@
     {
       "ref": {
         "type": "item",
+        "code": "HuntersAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Hunter's Amulet",
+        "zh": "猎手护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
         "code": "HuntersFlute"
       },
       "sources": [
@@ -50699,6 +51556,19 @@
       "text": {
         "en": "HuntersPatch_Terminator",
         "zh": "HuntersPatch_Terminator"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "HuntersPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Hunter's Poppet",
+        "zh": "猎手魔偶"
       }
     },
     {
@@ -50983,8 +51853,8 @@
         "items"
       ],
       "text": {
-        "en": "Jank Alloy Hat",
-        "zh": "劣质合金帽子"
+        "en": "Jank Alloy Armor",
+        "zh": "劣质合金盔甲"
       }
     },
     {
@@ -50996,8 +51866,8 @@
         "items"
       ],
       "text": {
-        "en": "Jank Alloy Armor",
-        "zh": "劣质合金盔甲"
+        "en": "Jank Alloy Hat",
+        "zh": "劣质合金头盔"
       }
     },
     {
@@ -51010,7 +51880,7 @@
       ],
       "text": {
         "en": "Jank Alloy Mask",
-        "zh": "劣质合金面具"
+        "zh": "劣质合金面罩"
       }
     },
     {
@@ -51141,6 +52011,32 @@
       "text": {
         "en": "Jester Seal",
         "zh": "小丑符印"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "JestersAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Jester's Amulet",
+        "zh": "小丑护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "JestersPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Jester's Poppet",
+        "zh": "小丑魔偶"
       }
     },
     {
@@ -52009,6 +52905,32 @@
     {
       "ref": {
         "type": "item",
+        "code": "MagesAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Mage's Amulet",
+        "zh": "法师护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "MagesPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Mage's Poppet",
+        "zh": "法师魔偶"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
         "code": "Maggot"
       },
       "sources": [
@@ -52064,6 +52986,10 @@
         {
           "type": "event",
           "code": "FruitBasket"
+        },
+        {
+          "type": "event",
+          "code": "StrangeFlowers"
         }
       ],
       "text": {
@@ -52698,7 +53624,7 @@
       ],
       "text": {
         "en": "Missing Nipple",
-        "zh": "奶头"
+        "zh": "少了的奶头"
       }
     },
     {
@@ -52976,6 +53902,32 @@
       "text": {
         "en": "Stance Switcher",
         "zh": "架势切换"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "MonksAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Monk's Amulet",
+        "zh": "武僧护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "MonksPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Monk's Poppet",
+        "zh": "武僧魔偶"
       }
     },
     {
@@ -53365,7 +54317,14 @@
         "code": "NeckGrub"
       },
       "sources": [
+        "events",
         "items"
+      ],
+      "backrefs": [
+        {
+          "type": "event",
+          "code": "DecayingCarcass"
+        }
       ],
       "text": {
         "en": "Neck Grub",
@@ -53462,6 +54421,32 @@
       "text": {
         "en": "Necromancer Seal",
         "zh": "死灵法师符印"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "NecromancersAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Necromancer's Amulet",
+        "zh": "死灵法师的护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "NecromancersPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Necromancer's Poppet",
+        "zh": "死灵法师魔偶"
       }
     },
     {
@@ -53611,7 +54596,7 @@
       ],
       "text": {
         "en": "Nuclear Knife (Glowing)",
-        "zh": "核能小刀（发光）"
+        "zh": "核能匕首（发光）"
       }
     },
     {
@@ -54201,7 +55186,14 @@
         "code": "PetrifiedPinky"
       },
       "sources": [
+        "events",
         "items"
+      ],
+      "backrefs": [
+        {
+          "type": "event",
+          "code": "Fetus"
+        }
       ],
       "text": {
         "en": "Petrified Pinky",
@@ -54702,6 +55694,32 @@
     {
       "ref": {
         "type": "item",
+        "code": "PsychicsAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Psychic's Amulet",
+        "zh": "灵能护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "PsychicsPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Psychic's Poppet",
+        "zh": "灵能士魔偶"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
         "code": "PullTab"
       },
       "sources": [
@@ -54795,7 +55813,7 @@
       ],
       "text": {
         "en": "Puzzle Box",
-        "zh": "魔方盒子"
+        "zh": "机关魔盒"
       }
     },
     {
@@ -56781,14 +57799,7 @@
         "code": "SnaggleTooth"
       },
       "sources": [
-        "events",
         "items"
-      ],
-      "backrefs": [
-        {
-          "type": "event",
-          "code": "BonePile"
-        }
       ],
       "text": {
         "en": "Snaggle Tooth",
@@ -56852,7 +57863,7 @@
       ],
       "text": {
         "en": "Soul Claw",
-        "zh": "灵魂爪"
+        "zh": "魂爪"
       }
     },
     {
@@ -57674,7 +58685,14 @@
         "code": "Stickman"
       },
       "sources": [
+        "events",
         "items"
+      ],
+      "backrefs": [
+        {
+          "type": "event",
+          "code": "OminousSign"
+        }
       ],
       "text": {
         "en": "Stickman",
@@ -57778,18 +58796,128 @@
         "code": "StrangeMarble"
       },
       "sources": [
-        "events",
         "items"
-      ],
-      "backrefs": [
-        {
-          "type": "event",
-          "code": "StrangeFlowers"
-        }
       ],
       "text": {
         "en": "Strange Marble",
         "zh": "奇怪的弹珠"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "Stray"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Stray",
+        "zh": "流浪猫"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "StrayAnalGland"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Stray Anal Gland",
+        "zh": "流浪猫的肛门腺"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "StrayBladder"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Stray Bladder",
+        "zh": "流浪猫的膀胱"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "StrayCollar"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Stray Collar",
+        "zh": "流浪猫的项圈"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "StrayEyeball"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Stray Eyeball",
+        "zh": "流浪猫的眼球"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "StrayHairball"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Stray Hairball",
+        "zh": "流浪猫的毛球"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "StrayHead"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Stray Head",
+        "zh": "流浪猫的头"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "StrayPaw"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Stray Paw",
+        "zh": "流浪猫的爪子"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "StrayTail"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Stray Tail",
+        "zh": "流浪猫的尾巴"
       }
     },
     {
@@ -58037,6 +59165,32 @@
       "text": {
         "en": "Tank Toy",
         "zh": "坦克玩具"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "TanksAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Tank's Amulet",
+        "zh": "坦克护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "TanksPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Tank's Poppet",
+        "zh": "坦克魔偶"
       }
     },
     {
@@ -58506,6 +59660,32 @@
     {
       "ref": {
         "type": "item",
+        "code": "ThiefsAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Thief's Amulet",
+        "zh": "盗贼护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ThiefsPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Thief's Poppet",
+        "zh": "盗贼魔偶"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
         "code": "ThirdEye"
       },
       "sources": [
@@ -58826,6 +60006,32 @@
       "text": {
         "en": "Zapper",
         "zh": "电击枪"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "TinkerersAmulet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Tinkerer's Amulet",
+        "zh": "工匠护符"
+      }
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "TinkerersPoppet"
+      },
+      "sources": [
+        "items"
+      ],
+      "text": {
+        "en": "Tinkerer's Poppet",
+        "zh": "工匠魔偶"
       }
     },
     {
@@ -59751,7 +60957,7 @@
         }
       ],
       "text": {
-        "en": "Zodiacs Poncho",
+        "en": "Zodiac's Poncho",
         "zh": "黄道十二宫的斗篷"
       }
     },
@@ -59840,6 +61046,10 @@
         "events"
       ],
       "backrefs": [
+        {
+          "type": "event",
+          "code": "SeveredHead"
+        },
         {
           "type": "event",
           "code": "WatchingEyeballs"
@@ -60354,6 +61564,25 @@
     {
       "ref": {
         "type": "item_pool",
+        "code": "common_bones"
+      },
+      "sources": [
+        "events"
+      ],
+      "backrefs": [
+        {
+          "type": "event",
+          "code": "BonePile"
+        }
+      ],
+      "text": {
+        "en": "common_bones",
+        "zh": "common_bones"
+      }
+    },
+    {
+      "ref": {
+        "type": "item_pool",
         "code": "consumables"
       },
       "sources": [
@@ -60692,6 +61921,10 @@
         "events"
       ],
       "backrefs": [
+        {
+          "type": "event",
+          "code": "StrangeFlowers"
+        },
         {
           "type": "event",
           "code": "TallGrass"
@@ -61103,6 +62336,10 @@
         {
           "type": "event",
           "code": "Mushroom"
+        },
+        {
+          "type": "event",
+          "code": "RottenMeat"
         }
       ],
       "text": {
@@ -69167,8 +70404,21 @@
         "mutations"
       ],
       "text": {
-        "en": "Mouth 328: Bandage Mouth",
-        "zh": "Mouth 328: Bandage Mouth"
+        "en": "Mouth 328: Sideways Lips",
+        "zh": "Mouth 328: Sideways Lips"
+      }
+    },
+    {
+      "ref": {
+        "type": "mutation",
+        "code": "mouth:329"
+      },
+      "sources": [
+        "mutations"
+      ],
+      "text": {
+        "en": "Mouth 329: Bandage Mouth",
+        "zh": "Mouth 329: Bandage Mouth"
       }
     },
     {
@@ -72392,7 +73642,7 @@
       ],
       "text": {
         "en": "Deja Vu",
-        "zh": "既视感"
+        "zh": "似曾相识"
       }
     },
     {
@@ -74147,7 +75397,7 @@
       ],
       "text": {
         "en": "Late Bloomer",
-        "zh": "大器晚成"
+        "zh": "大花晚开"
       }
     },
     {
@@ -76552,7 +77802,7 @@
       ],
       "text": {
         "en": "Sniper",
-        "zh": "狙击手"
+        "zh": "狙击"
       }
     },
     {
@@ -77410,7 +78660,7 @@
       ],
       "text": {
         "en": "Undeath",
-        "zh": "不死"
+        "zh": "死而不僵"
       }
     },
     {
@@ -77436,7 +78686,7 @@
       ],
       "text": {
         "en": "Unstoppable!",
-        "zh": "势不可挡！"
+        "zh": "势不可当！"
       }
     },
     {
@@ -79309,24 +80559,6 @@
       },
       "reverse": true,
       "target": {
-        "type": "item",
-        "code": "SnaggleTooth"
-      },
-      "text": {
-        "en": "Bone Pile",
-        "zh": "一摞骨头"
-      },
-      "sources": [
-        "reverse"
-      ]
-    },
-    {
-      "ref": {
-        "type": "event",
-        "code": "BonePile"
-      },
-      "reverse": true,
-      "target": {
         "type": "item_pool",
         "code": "bone_armor"
       },
@@ -79365,6 +80597,24 @@
       "target": {
         "type": "item_pool",
         "code": "bone_weapons"
+      },
+      "text": {
+        "en": "Bone Pile",
+        "zh": "一摞骨头"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "event",
+        "code": "BonePile"
+      },
+      "reverse": true,
+      "target": {
+        "type": "item_pool",
+        "code": "common_bones"
       },
       "text": {
         "en": "Bone Pile",
@@ -80533,6 +81783,60 @@
       },
       "reverse": true,
       "target": {
+        "type": "item",
+        "code": "FaceGrub"
+      },
+      "text": {
+        "en": "Decaying Carcass",
+        "zh": "腐烂的尸骸"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "event",
+        "code": "DecayingCarcass"
+      },
+      "reverse": true,
+      "target": {
+        "type": "item",
+        "code": "HeadGrub"
+      },
+      "text": {
+        "en": "Decaying Carcass",
+        "zh": "腐烂的尸骸"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "event",
+        "code": "DecayingCarcass"
+      },
+      "reverse": true,
+      "target": {
+        "type": "item",
+        "code": "NeckGrub"
+      },
+      "text": {
+        "en": "Decaying Carcass",
+        "zh": "腐烂的尸骸"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "event",
+        "code": "DecayingCarcass"
+      },
+      "reverse": true,
+      "target": {
         "type": "item_pool",
         "code": "good_parasites"
       },
@@ -80695,6 +81999,24 @@
       },
       "reverse": true,
       "target": {
+        "type": "item",
+        "code": "PetrifiedPinky"
+      },
+      "text": {
+        "en": "Fetus",
+        "zh": "胎儿"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "event",
+        "code": "Fetus"
+      },
+      "reverse": true,
+      "target": {
         "type": "item_pool",
         "code": "parasites"
       },
@@ -80823,6 +82145,24 @@
       "target": {
         "type": "item",
         "code": "BagOfSeeds"
+      },
+      "text": {
+        "en": "Fruit Basket",
+        "zh": "果篮"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "event",
+        "code": "FruitBasket"
+      },
+      "reverse": true,
+      "target": {
+        "type": "item",
+        "code": "ForbiddenFruit"
       },
       "text": {
         "en": "Fruit Basket",
@@ -82104,7 +83444,7 @@
       },
       "text": {
         "en": "Mysterious Machine",
-        "zh": "神秘机器"
+        "zh": "神秘的机器"
       },
       "sources": [
         "reverse"
@@ -82335,6 +83675,24 @@
       "target": {
         "type": "item",
         "code": "CursedStickman"
+      },
+      "text": {
+        "en": "Ominous Sign",
+        "zh": "不祥之兆"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "event",
+        "code": "OminousSign"
+      },
+      "reverse": true,
+      "target": {
+        "type": "item",
+        "code": "Stickman"
       },
       "text": {
         "en": "Ominous Sign",
@@ -82599,6 +83957,24 @@
     {
       "ref": {
         "type": "event",
+        "code": "RottenMeat"
+      },
+      "reverse": true,
+      "target": {
+        "type": "item_pool",
+        "code": "rotten_armor"
+      },
+      "text": {
+        "en": "Rotten Meat",
+        "zh": "烂肉"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "event",
         "code": "Safe"
       },
       "reverse": true,
@@ -82694,24 +84070,6 @@
       "reverse": true,
       "target": {
         "type": "item",
-        "code": "BlinkingEyeball"
-      },
-      "text": {
-        "en": "Severed Head",
-        "zh": "脑袋"
-      },
-      "sources": [
-        "reverse"
-      ]
-    },
-    {
-      "ref": {
-        "type": "event",
-        "code": "SeveredHead"
-      },
-      "reverse": true,
-      "target": {
-        "type": "item",
         "code": "CursedHairball"
       },
       "text": {
@@ -82731,6 +84089,24 @@
       "target": {
         "type": "item",
         "code": "GoldenTooth"
+      },
+      "text": {
+        "en": "Severed Head",
+        "zh": "脑袋"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "event",
+        "code": "SeveredHead"
+      },
+      "reverse": true,
+      "target": {
+        "type": "item_pool",
+        "code": "Eye_items"
       },
       "text": {
         "en": "Severed Head",
@@ -83018,7 +84394,7 @@
       "reverse": true,
       "target": {
         "type": "item",
-        "code": "BagOfGrass"
+        "code": "CatnipBig"
       },
       "text": {
         "en": "Strange Flowers",
@@ -83036,7 +84412,25 @@
       "reverse": true,
       "target": {
         "type": "item",
-        "code": "CatnipBig"
+        "code": "GlowingSeed"
+      },
+      "text": {
+        "en": "Strange Flowers",
+        "zh": "怪花"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "event",
+        "code": "StrangeFlowers"
+      },
+      "reverse": true,
+      "target": {
+        "type": "item",
+        "code": "MagicSeed"
       },
       "text": {
         "en": "Strange Flowers",
@@ -83071,8 +84465,8 @@
       },
       "reverse": true,
       "target": {
-        "type": "item",
-        "code": "StrangeMarble"
+        "type": "item_pool",
+        "code": "grass_items"
       },
       "text": {
         "en": "Strange Flowers",
@@ -84534,7 +85928,7 @@
       },
       "text": {
         "en": "Wall of cats",
-        "zh": "猫尸墙"
+        "zh": "猫墙"
       },
       "sources": [
         "reverse"
@@ -84552,7 +85946,7 @@
       },
       "text": {
         "en": "Wall of cats",
-        "zh": "猫尸墙"
+        "zh": "猫墙"
       },
       "sources": [
         "reverse"
@@ -84570,7 +85964,7 @@
       },
       "text": {
         "en": "Wall of cats",
-        "zh": "猫尸墙"
+        "zh": "猫墙"
       },
       "sources": [
         "reverse"
@@ -85218,7 +86612,7 @@
       },
       "text": {
         "en": "Nuclear Knife (Glowing)",
-        "zh": "核能小刀（发光）"
+        "zh": "核能匕首（发光）"
       },
       "sources": [
         "reverse"
@@ -86262,7 +87656,7 @@
       },
       "text": {
         "en": "Missing Nipple",
-        "zh": "奶头"
+        "zh": "少了的奶头"
       },
       "sources": [
         "reverse"
@@ -86523,6 +87917,24 @@
     {
       "ref": {
         "type": "item",
+        "code": "CrownOfPestilence"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "head_Pestilence"
+      },
+      "text": {
+        "en": "Crown of Pestilence",
+        "zh": "瘟疫头冠"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
         "code": "CowSkull"
       },
       "reverse": true,
@@ -86659,6 +88071,366 @@
       "text": {
         "en": "Chub's Collar",
         "zh": "圆圆的项圈"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "StrayPaw"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "tk_StrayPaw"
+      },
+      "text": {
+        "en": "Stray Paw",
+        "zh": "流浪猫的爪子"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "MagesPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_MageWarp"
+      },
+      "text": {
+        "en": "Mage's Poppet",
+        "zh": "法师魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ThiefsPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_EagleEye"
+      },
+      "text": {
+        "en": "Thief's Poppet",
+        "zh": "盗贼魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "TanksPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_Toss"
+      },
+      "text": {
+        "en": "Tank's Poppet",
+        "zh": "坦克魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "FightersPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_ThinkTooHard"
+      },
+      "text": {
+        "en": "Fighter's Poppet",
+        "zh": "战士魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "HuntersPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_CraftArrow"
+      },
+      "text": {
+        "en": "Hunter's Poppet",
+        "zh": "猎手魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ClericsPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_BuddyUp"
+      },
+      "text": {
+        "en": "Cleric's Poppet",
+        "zh": "牧师魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ButchersPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_Cough"
+      },
+      "text": {
+        "en": "Butcher's Poppet",
+        "zh": "屠户魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "PsychicsPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_Telekinesis"
+      },
+      "text": {
+        "en": "Psychic's Poppet",
+        "zh": "灵能士魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "TinkerersPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_Upgrade"
+      },
+      "text": {
+        "en": "Tinkerer's Poppet",
+        "zh": "工匠魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "MonksPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_Pogo"
+      },
+      "text": {
+        "en": "Monk's Poppet",
+        "zh": "武僧魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "DruidsPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_PullToSafety"
+      },
+      "text": {
+        "en": "Druid's Poppet",
+        "zh": "德鲁伊魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "NecromancersPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_SoulSuck"
+      },
+      "text": {
+        "en": "Necromancer's Poppet",
+        "zh": "死灵法师魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "BlankPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_Interchange"
+      },
+      "text": {
+        "en": "Blank Poppet",
+        "zh": "空白魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "JestersPoppet"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_RNGCannon"
+      },
+      "text": {
+        "en": "Jester's Poppet",
+        "zh": "小丑魔偶"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ButchsBlade"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_ButchsBlade"
+      },
+      "text": {
+        "en": "Butch's Blade",
+        "zh": "布奇的刀"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "ButchsKitten"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_ButchsKitten"
+      },
+      "text": {
+        "en": "Butch's Kitten",
+        "zh": "布奇的小猫"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "StrayBladder"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_StrayBladder"
+      },
+      "text": {
+        "en": "Stray Bladder",
+        "zh": "流浪猫的膀胱"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "StrayHead"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_StrayHead"
+      },
+      "text": {
+        "en": "Stray Head",
+        "zh": "流浪猫的头"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "item",
+        "code": "Stray"
+      },
+      "reverse": true,
+      "target": {
+        "type": "ability",
+        "code": "wp_SummonGuppy"
+      },
+      "text": {
+        "en": "Stray",
+        "zh": "流浪猫"
       },
       "sources": [
         "reverse"
@@ -88044,7 +89816,7 @@
       },
       "text": {
         "en": "Soul Claw",
-        "zh": "灵魂爪"
+        "zh": "魂爪"
       },
       "sources": [
         "reverse"
@@ -88350,7 +90122,7 @@
       },
       "text": {
         "en": "Gnarled Claw",
-        "zh": "粗糙的爪子"
+        "zh": "扭曲的爪子"
       },
       "sources": [
         "reverse"
@@ -89988,7 +91760,7 @@
       },
       "text": {
         "en": "Puzzle Box",
-        "zh": "魔方盒子"
+        "zh": "机关魔盒"
       },
       "sources": [
         "reverse"
@@ -90798,7 +92570,7 @@
       },
       "text": {
         "en": "Bloody Bag of Glass",
-        "zh": "带血的一袋玻璃"
+        "zh": "带血的一袋玻璃碴"
       },
       "sources": [
         "reverse"
@@ -91752,7 +93524,7 @@
       },
       "text": {
         "en": "White Rabbit",
-        "zh": "白兔"
+        "zh": "白兔子"
       },
       "sources": [
         "reverse"
@@ -91978,6 +93750,42 @@
       "ref": {
         "type": "character",
         "code": "Hitler"
+      },
+      "reverse": true,
+      "target": {
+        "type": "item",
+        "code": "HitlersMustache"
+      },
+      "text": {
+        "en": "Hitler",
+        "zh": "希特勒"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "character",
+        "code": "HitlerHead"
+      },
+      "reverse": true,
+      "target": {
+        "type": "item",
+        "code": "HitlersPistol"
+      },
+      "text": {
+        "en": "Hitler",
+        "zh": "希特勒"
+      },
+      "sources": [
+        "reverse"
+      ]
+    },
+    {
+      "ref": {
+        "type": "character",
+        "code": "HitlerHead"
       },
       "reverse": true,
       "target": {
@@ -92382,7 +94190,7 @@
       },
       "text": {
         "en": "White Rabbit",
-        "zh": "白兔"
+        "zh": "白兔子"
       },
       "sources": [
         "reverse"

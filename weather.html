@@ -628,6 +628,13 @@
         let pageSize = 50;
         const ANNOUNCEMENT_SEEN_KEY = 'codexAnnouncementSeen_v1';
 
+        const WEATHER_ICON_ALIASES = {
+            VisualFlySwarm: 'FlySwarm',
+            KaijuFirestorm: 'Firestorm',
+            KaijuMeteornado: 'Meteornado',
+            KaijuMeteornadoSolo: 'Meteornado',
+        };
+
         const UI_TEXT = mergeUiText(COMMON_UI_TEXT, {
             en: {
                 pageTitle: 'Weather Viewer | Mewgenics Encyclopedia',
@@ -829,7 +836,7 @@
                     localizedName = code;
                 }
                 const localizedDesc = getLocalizedTextSafe(entry.desc_texts, entry.description || '') || '';
-                const iconKey = code === 'VisualFlySwarm' ? 'FlySwarm' : code;
+                const iconKey = WEATHER_ICON_ALIASES[code] || code;
                 const iconPath = `WeatherIcon/${iconKey}.gif`;
                 const iconHtml = `
                     <div class="weather-icon">

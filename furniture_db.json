@@ -382,6 +382,441 @@
     ]
   },
   {
+    "furniture_code": "special_litterbox",
+    "name_key": "FURNITURE_NAME_SPECIAL_LITTERBOX",
+    "desc_key": "FURNITURE_DESC_SPECIAL_LITTERBOX",
+    "furniture_name": "Litter Box",
+    "description": "A place for cats to poop.",
+    "name_texts": {
+      "en": "Litter Box",
+      "zh": "\u732b\u7802\u7bb1\u5b50"
+    },
+    "desc_texts": {
+      "en": "A place for cats to poop.",
+      "zh": "\u53ef\u4ee5\u7ed9\u732b\u54aa\u62c9\u5c4e\u7528\u3002"
+    },
+    "special": true,
+    "can_be_rare": false,
+    "removed": false,
+    "set": null,
+    "stats": {},
+    "frame": 1291,
+    "sprite_id": 4437,
+    "image_path": "FurnitureIcon/4437/1.png",
+    "image_frames": [
+      1
+    ],
+    "has_rare": false,
+    "shape_matrix": [
+      "000000000",
+      "000000000",
+      "000000000",
+      "000010000",
+      "000030000",
+      "000000000",
+      "000000000"
+    ]
+  },
+  {
+    "furniture_code": "special_stopsign",
+    "name_key": "FURNITURE_NAME_SPECIAL_STOPSIGN",
+    "desc_key": "FURNITURE_DESC_SPECIAL_STOPSIGN",
+    "furniture_name": "Stop Sign",
+    "description": "Cats will stay still.",
+    "name_texts": {
+      "en": "Stop Sign",
+      "zh": "\u505c\u8f66\u6807\u724c"
+    },
+    "desc_texts": {
+      "en": "Cats will stay still.",
+      "zh": "\u732b\u54aa\u4f1a\u5f85\u5728\u539f\u5730\u4e0d\u52a8\u3002"
+    },
+    "special": true,
+    "can_be_rare": false,
+    "removed": false,
+    "set": null,
+    "stats": {},
+    "frame": 1292,
+    "sprite_id": 4439,
+    "image_path": "FurnitureIcon/4439/1.png",
+    "image_frames": [
+      1
+    ],
+    "has_rare": false,
+    "shape_matrix": [
+      "000000000",
+      "000000000",
+      "000000000",
+      "000010000",
+      "000000000",
+      "000000000",
+      "000000000"
+    ]
+  },
+  {
+    "furniture_code": "special_birthcontrol",
+    "name_key": "FURNITURE_NAME_SPECIAL_BIRTHCONTROL",
+    "desc_key": "FURNITURE_DESC_SPECIAL_BIRTHCONTROL",
+    "furniture_name": "Birth Control",
+    "description": "Breeding won't create kittens.",
+    "name_texts": {
+      "en": "Birth Control",
+      "zh": "\u907f\u5b55"
+    },
+    "desc_texts": {
+      "en": "Breeding won't create kittens.",
+      "zh": "\u732b\u54aa\u4ea4\u914d\u4e0d\u4f1a\u751f\u51fa\u5c0f\u732b\u3002"
+    },
+    "special": true,
+    "can_be_rare": false,
+    "removed": false,
+    "set": null,
+    "stats": {},
+    "frame": 1293,
+    "sprite_id": 4441,
+    "image_path": "FurnitureIcon/4441/1.png",
+    "image_frames": [
+      1
+    ],
+    "has_rare": false,
+    "shape_matrix": [
+      "000000000",
+      "000000000",
+      "000000000",
+      "000010000",
+      "000000000",
+      "000000000",
+      "000000000"
+    ]
+  },
+  {
+    "furniture_code": "special_angryface",
+    "name_key": "FURNITURE_NAME_SPECIAL_ANGRYFACE",
+    "desc_key": "FURNITURE_DESC_SPECIAL_ANGRYFACE",
+    "furniture_name": "Angry Face",
+    "description": "House Bosses will arrive faster.",
+    "name_texts": {
+      "en": "Angry Face",
+      "zh": "\u751f\u6c14\u7684\u8138"
+    },
+    "desc_texts": {
+      "en": "House Bosses will arrive faster.",
+      "zh": "\u5bb6\u56ed\u5934\u76ee\u4f1a\u63d0\u524d\u6765\u5230\u3002"
+    },
+    "special": true,
+    "can_be_rare": false,
+    "removed": false,
+    "set": null,
+    "stats": {},
+    "frame": 1294,
+    "sprite_id": 4443,
+    "image_path": "FurnitureIcon/4443/1.png",
+    "image_frames": [
+      1
+    ],
+    "has_rare": false,
+    "shape_matrix": [
+      "000000000",
+      "000000000",
+      "000000000",
+      "000010000",
+      "000000000",
+      "000000000",
+      "000000000"
+    ]
+  },
+  {
+    "furniture_code": "special_sexed",
+    "name_key": "FURNITURE_NAME_SPECIAL_SEXED",
+    "desc_key": "FURNITURE_DESC_SPECIAL_SEXED",
+    "furniture_name": "Sex Ed Book",
+    "description": "Cats will avoid incest.",
+    "name_texts": {
+      "en": "Sex Ed Book",
+      "zh": "\u6027\u6559\u80b2\u4e66"
+    },
+    "desc_texts": {
+      "en": "Cats will avoid incest.",
+      "zh": "\u732b\u54aa\u4f1a\u907f\u514d\u4e71\u4f26\u3002"
+    },
+    "special": true,
+    "can_be_rare": false,
+    "removed": false,
+    "set": null,
+    "stats": {},
+    "frame": 1295,
+    "sprite_id": 4445,
+    "image_path": "FurnitureIcon/4445/1.png",
+    "image_frames": [
+      1
+    ],
+    "has_rare": false,
+    "shape_matrix": [
+      "000000000",
+      "000000000",
+      "000000000",
+      "000000000",
+      "000010000",
+      "000030000",
+      "000000000"
+    ]
+  },
+  {
+    "furniture_code": "special_vacancysign",
+    "name_key": "FURNITURE_NAME_SPECIAL_VACANCYSIGN",
+    "desc_key": "FURNITURE_DESC_SPECIAL_VACANCYSIGN",
+    "furniture_name": "Vacancy Sign",
+    "description": "There's a chance to get additional strays each day.",
+    "name_texts": {
+      "en": "Vacancy Sign",
+      "zh": "\u7a7a\u623f\u6807\u724c"
+    },
+    "desc_texts": {
+      "en": "There's a chance to get additional strays each day.",
+      "zh": "\u6bcf\u5929\u90fd\u6709\u51e0\u7387\u591a\u6765\u51e0\u53ea\u6d41\u6d6a\u732b\u3002"
+    },
+    "special": true,
+    "can_be_rare": false,
+    "removed": false,
+    "set": null,
+    "stats": {},
+    "frame": 1296,
+    "sprite_id": 4449,
+    "image_path": "FurnitureIcon/4449/1.png",
+    "image_frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "has_rare": true,
+    "shape_matrix": [
+      "000000000",
+      "000000000",
+      "000000000",
+      "000000000",
+      "000110000",
+      "000000000",
+      "000000000"
+    ]
+  },
+  {
+    "furniture_code": "special_superdisease",
+    "name_key": "FURNITURE_NAME_SPECIAL_SUPERDISEASE",
+    "desc_key": "FURNITURE_DESC_SPECIAL_SUPERDISEASE",
+    "furniture_name": "Super Disease",
+    "description": "Strays have a chance to have disorders.",
+    "name_texts": {
+      "en": "Super Disease",
+      "zh": "\u8d85\u7ea7\u75c5"
+    },
+    "desc_texts": {
+      "en": "Strays have a chance to have disorders.",
+      "zh": "\u6d41\u6d6a\u732b\u6709\u51e0\u7387\u81ea\u5e26\u6bdb\u75c5\u3002"
+    },
+    "special": true,
+    "can_be_rare": false,
+    "removed": false,
+    "set": null,
+    "stats": {},
+    "frame": 1297,
+    "sprite_id": 4453,
+    "image_path": "FurnitureIcon/4453/1.png",
+    "image_frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "has_rare": true,
+    "shape_matrix": [
+      "000000000",
+      "000000000",
+      "000000000",
+      "000020000",
+      "000030000",
+      "000000000",
+      "000000000"
+    ]
+  },
+  {
+    "furniture_code": "special_steven",
+    "name_key": "FURNITURE_NAME_SPECIAL_STEVEN",
+    "desc_key": "FURNITURE_DESC_SPECIAL_STEVEN",
+    "furniture_name": "Steven",
+    "description": "All cats left in this room disappear at the end of the day.",
+    "name_texts": {
+      "en": "Steven",
+      "zh": "\u53f2\u8482\u6587"
+    },
+    "desc_texts": {
+      "en": "All cats left in this room disappear at the end of the day.",
+      "zh": "\u4e00\u5929\u7ed3\u675f\u65f6\uff0c\u7559\u5728\u8fd9\u4e2a\u623f\u95f4\u7684\u732b\u90fd\u4f1a\u6d88\u5931\u3002"
+    },
+    "special": true,
+    "can_be_rare": false,
+    "removed": false,
+    "set": null,
+    "stats": {},
+    "frame": 1298,
+    "sprite_id": 4472,
+    "image_path": "FurnitureIcon/4472/1.png",
+    "image_frames": [
+      1
+    ],
+    "has_rare": false,
+    "shape_matrix": [
+      "000000000",
+      "000000000",
+      "000000000",
+      "000020000",
+      "000010000",
+      "000030000",
+      "000000000"
+    ]
+  },
+  {
+    "furniture_code": "special_weathervein",
+    "name_key": "FURNITURE_NAME_SPECIAL_WEATHERVANE",
+    "desc_key": "FURNITURE_DESC_SPECIAL_WEATHERVANE",
+    "furniture_name": "Weather Vane",
+    "description": "Increases the chance of weather occuring.",
+    "name_texts": {
+      "en": "Weather Vane",
+      "zh": "\u98ce\u5411\u6807"
+    },
+    "desc_texts": {
+      "en": "Increases the chance of weather occuring.",
+      "zh": "\u5929\u6c14\u51fa\u73b0\u7684\u51e0\u7387\u63d0\u5347\u3002"
+    },
+    "special": true,
+    "can_be_rare": false,
+    "removed": false,
+    "set": null,
+    "stats": {},
+    "frame": 1299,
+    "sprite_id": 4475,
+    "image_path": "FurnitureIcon/4475/1.png",
+    "image_frames": [
+      1,
+      2
+    ],
+    "has_rare": true,
+    "shape_matrix": [
+      "000000000",
+      "000000000",
+      "000000000",
+      "000010000",
+      "000030000",
+      "000000000",
+      "000000000"
+    ]
+  },
+  {
+    "furniture_code": "special_seahorse",
+    "name_key": "FURNITURE_NAME_SPECIAL_SEAHORSE",
+    "desc_key": "FURNITURE_DESC_SPECIAL_SEAHORSE",
+    "furniture_name": "Seahorse",
+    "description": "Gay couples can have kittens.",
+    "name_texts": {
+      "en": "Seahorse",
+      "zh": "\u6d77\u9a6c"
+    },
+    "desc_texts": {
+      "en": "Gay couples can have kittens.",
+      "zh": "\u540c\u6027\u732b\u54aa\u4e5f\u80fd\u751f\u5c0f\u732b\u3002"
+    },
+    "special": true,
+    "can_be_rare": false,
+    "removed": false,
+    "set": null,
+    "stats": {},
+    "frame": 1300,
+    "sprite_id": 4477,
+    "image_path": "FurnitureIcon/4477/1.png",
+    "image_frames": [
+      1
+    ],
+    "has_rare": false,
+    "shape_matrix": [
+      "000000000",
+      "000000000",
+      "000000000",
+      "000001000",
+      "000003000",
+      "000000000",
+      "000000000"
+    ]
+  },
+  {
+    "furniture_code": "special_bottlecap",
+    "name_key": "FURNITURE_NAME_SPECIAL_BOTTLECAP",
+    "desc_key": "FURNITURE_DESC_SPECIAL_BOTTLECAP",
+    "furniture_name": "Bottle Cap",
+    "description": "Removes the birth rate cap in this room.",
+    "name_texts": {
+      "en": "Bottle Cap",
+      "zh": "\u74f6\u76d6"
+    },
+    "desc_texts": {
+      "en": "Removes the birth rate cap in this room.",
+      "zh": "\u53d6\u6d88\u8fd9\u4e2a\u623f\u95f4\u7684\u751f\u80b2\u7387\u4e0a\u9650\u3002"
+    },
+    "special": true,
+    "can_be_rare": false,
+    "removed": false,
+    "set": null,
+    "stats": {},
+    "frame": 1301,
+    "sprite_id": 4478,
+    "image_path": "FurnitureIcon/4478/1.png",
+    "image_frames": [
+      1
+    ],
+    "has_rare": false,
+    "shape_matrix": [
+      "000000000",
+      "000000000",
+      "000000000",
+      "000001000",
+      "000003000",
+      "000000000",
+      "000000000"
+    ]
+  },
+  {
     "furniture_code": "set_spider_candelabra",
     "name_key": "FURNITURE_NAME_SET_SPIDER_CANDELABRA",
     "desc_key": "FURNITURE_DESC_SET_SPIDER_CANDELABRA",
@@ -1629,7 +2064,7 @@
     "description": "",
     "name_texts": {
       "en": "Cat Table A",
-      "zh": "\u732b\u54aa\u684c\u5b50 \u00b7\u4e00"
+      "zh": "\u732b\u54aa\u684c\u5b50\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -1809,7 +2244,7 @@
     "description": "",
     "name_texts": {
       "en": "Cat Table B",
-      "zh": "\u732b\u54aa\u684c\u5b50 \u00b7\u4e8c"
+      "zh": "\u732b\u54aa\u684c\u5b50\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -1845,7 +2280,7 @@
     "description": "",
     "name_texts": {
       "en": "Wooden Shelf A",
-      "zh": "\u6728\u5934\u7f6e\u7269\u67b6 \u00b7\u4e00"
+      "zh": "\u6728\u5934\u7f6e\u7269\u67b6\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -2178,7 +2613,7 @@
     "description": "",
     "name_texts": {
       "en": "Wooden Shelf B",
-      "zh": "\u6728\u5934\u7f6e\u7269\u67b6 \u00b7\u4e8c"
+      "zh": "\u6728\u5934\u7f6e\u7269\u67b6\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -3440,7 +3875,7 @@
     "description": "",
     "name_texts": {
       "en": "Guts Side Table A",
-      "zh": "\u5185\u810f\u8fb9\u51e0 \u00b7\u4e00"
+      "zh": "\u5185\u810f\u8fb9\u51e0\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -3516,7 +3951,7 @@
     "description": "",
     "name_texts": {
       "en": "Guts Side Table B",
-      "zh": "\u5185\u810f\u8fb9\u51e0 \u00b7\u4e8c"
+      "zh": "\u5185\u810f\u8fb9\u51e0\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -3592,7 +4027,7 @@
     "description": "",
     "name_texts": {
       "en": "Guts Lamp A",
-      "zh": "\u5185\u810f\u706f \u00b7\u4e00"
+      "zh": "\u5185\u810f\u706f\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -3630,7 +4065,7 @@
     "description": "",
     "name_texts": {
       "en": "Guts Lamp B",
-      "zh": "\u5185\u810f\u706f \u00b7\u4e8c"
+      "zh": "\u5185\u810f\u706f\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -3781,7 +4216,7 @@
     "description": "",
     "name_texts": {
       "en": "Crystal Dresser A",
-      "zh": "\u6c34\u6676\u6597\u67dc \u00b7\u4e00"
+      "zh": "\u6c34\u6676\u6597\u67dc\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -3929,7 +4364,7 @@
     "description": "",
     "name_texts": {
       "en": "Crystal Dresser B",
-      "zh": "\u6c34\u6676\u6597\u67dc \u00b7\u4e8c"
+      "zh": "\u6c34\u6676\u6597\u67dc\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -4561,7 +4996,7 @@
     "description": "",
     "name_texts": {
       "en": "Monster Table A",
-      "zh": "\u602a\u7269\u684c\u5b50 \u00b7\u4e00"
+      "zh": "\u602a\u7269\u684c\u5b50\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -4600,7 +5035,7 @@
     "description": "",
     "name_texts": {
       "en": "Suspended Monster Shelf A",
-      "zh": "\u602a\u7269\u60ac\u7a7a\u7f6e\u7269\u67b6 \u00b7\u4e00"
+      "zh": "\u602a\u7269\u60ac\u7a7a\u7f6e\u7269\u67b6\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -4678,7 +5113,7 @@
     "description": "",
     "name_texts": {
       "en": "Suspended Monster Shelf B",
-      "zh": "\u602a\u7269\u60ac\u7a7a\u7f6e\u7269\u67b6 \u00b7\u4e8c"
+      "zh": "\u602a\u7269\u60ac\u7a7a\u7f6e\u7269\u67b6\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -4756,7 +5191,7 @@
     "description": "",
     "name_texts": {
       "en": "Monster Table B",
-      "zh": "\u602a\u7269\u684c\u5b50 \u00b7\u4e8c"
+      "zh": "\u602a\u7269\u684c\u5b50\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -5107,7 +5542,7 @@
     "description": "",
     "name_texts": {
       "en": "Angelic Table A",
-      "zh": "\u5929\u4f7f\u684c\u5b50 \u00b7\u4e00"
+      "zh": "\u5929\u4f7f\u684c\u5b50\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -5146,7 +5581,7 @@
     "description": "",
     "name_texts": {
       "en": "Angelic Table B",
-      "zh": "\u5929\u4f7f\u684c\u5b50 \u00b7\u4e8c"
+      "zh": "\u5929\u4f7f\u684c\u5b50\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -5742,7 +6177,7 @@
     "description": "",
     "name_texts": {
       "en": "Elegant Dresser A",
-      "zh": "\u5178\u96c5\u6597\u67dc \u00b7\u4e00"
+      "zh": "\u5178\u96c5\u6597\u67dc\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -5778,7 +6213,7 @@
     "description": "",
     "name_texts": {
       "en": "Elegant Dresser B",
-      "zh": "\u5178\u96c5\u6597\u67dc \u00b7\u4e8c"
+      "zh": "\u5178\u96c5\u6597\u67dc\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -5814,7 +6249,7 @@
     "description": "",
     "name_texts": {
       "en": "Elegant Side Table A",
-      "zh": "\u5178\u96c5\u8fb9\u51e0 \u00b7\u4e00"
+      "zh": "\u5178\u96c5\u8fb9\u51e0\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -5850,7 +6285,7 @@
     "description": "",
     "name_texts": {
       "en": "Elegant Side Table B",
-      "zh": "\u5178\u96c5\u8fb9\u51e0 \u00b7\u4e8c"
+      "zh": "\u5178\u96c5\u8fb9\u51e0\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -7465,7 +7900,7 @@
     "description": "",
     "name_texts": {
       "en": "Mushroom Table A",
-      "zh": "\u8611\u83c7\u684c\u5b50 \u00b7\u4e00"
+      "zh": "\u8611\u83c7\u684c\u5b50\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -7502,7 +7937,7 @@
     "description": "",
     "name_texts": {
       "en": "Mushroom Stool A",
-      "zh": "\u8611\u83c7\u51f3\u5b50 \u00b7\u4e00"
+      "zh": "\u8611\u83c7\u51f3\u5b50\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -7539,7 +7974,7 @@
     "description": "",
     "name_texts": {
       "en": "Mushroom Stool B",
-      "zh": "\u8611\u83c7\u51f3\u5b50 \u00b7\u4e8c"
+      "zh": "\u8611\u83c7\u51f3\u5b50\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -7613,7 +8048,7 @@
     "description": "",
     "name_texts": {
       "en": "Mushroom Table B",
-      "zh": "\u8611\u83c7\u684c\u5b50 \u00b7\u4e8c"
+      "zh": "\u8611\u83c7\u684c\u5b50\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -7724,7 +8159,7 @@
     "description": "",
     "name_texts": {
       "en": "Suspended Mushroom Shelf A",
-      "zh": "\u8611\u83c7\u60ac\u7a7a\u7f6e\u7269\u67b6 \u00b7\u4e00"
+      "zh": "\u8611\u83c7\u60ac\u7a7a\u7f6e\u7269\u67b6\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -7761,7 +8196,7 @@
     "description": "",
     "name_texts": {
       "en": "Suspended Mushroom Shelf B",
-      "zh": "\u8611\u83c7\u60ac\u7a7a\u7f6e\u7269\u67b6 \u00b7\u4e8c"
+      "zh": "\u8611\u83c7\u60ac\u7a7a\u7f6e\u7269\u67b6\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -7798,7 +8233,7 @@
     "description": "",
     "name_texts": {
       "en": "Mushroom Stool C",
-      "zh": "\u8611\u83c7\u51f3\u5b50 \u00b7\u4e09"
+      "zh": "\u8611\u83c7\u51f3\u5b50\u00b7\u4e09"
     },
     "desc_texts": {},
     "special": false,
@@ -7871,7 +8306,7 @@
     "description": "",
     "name_texts": {
       "en": "Suspended Rustic Shelf A",
-      "zh": "\u4e61\u6751\u98ce\u60ac\u7a7a\u7f6e\u7269\u67b6 \u00b7\u4e00"
+      "zh": "\u4e61\u6751\u98ce\u60ac\u7a7a\u7f6e\u7269\u67b6\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -7907,7 +8342,7 @@
     "description": "",
     "name_texts": {
       "en": "Suspended Rustic Shelf B",
-      "zh": "\u4e61\u6751\u98ce\u60ac\u7a7a\u7f6e\u7269\u67b6 \u00b7\u4e8c"
+      "zh": "\u4e61\u6751\u98ce\u60ac\u7a7a\u7f6e\u7269\u67b6\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -8232,7 +8667,7 @@
     "description": "",
     "name_texts": {
       "en": "Cute Side Table A",
-      "zh": "\u53ef\u7231\u8fb9\u51e0 \u00b7\u4e00"
+      "zh": "\u53ef\u7231\u8fb9\u51e0\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -8528,7 +8963,7 @@
     "description": "",
     "name_texts": {
       "en": "Cute Side Table B",
-      "zh": "\u53ef\u7231\u8fb9\u51e0 \u00b7\u4e8c"
+      "zh": "\u53ef\u7231\u8fb9\u51e0\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -8790,7 +9225,7 @@
     "description": "",
     "name_texts": {
       "en": "Laughing Buddha Statue",
-      "zh": "\u5f25\u52d2\u4f5b\u50cf"
+      "zh": "\u7b11\u9762\u4f5b\u50cf"
     },
     "desc_texts": {},
     "special": false,
@@ -10961,7 +11396,7 @@
     "description": "",
     "name_texts": {
       "en": "Books A",
-      "zh": "\u51e0\u672c\u4e66 \u00b7\u4e00"
+      "zh": "\u51e0\u672c\u4e66\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -10998,7 +11433,7 @@
     "description": "",
     "name_texts": {
       "en": "Books B",
-      "zh": "\u51e0\u672c\u4e66 \u00b7\u4e8c"
+      "zh": "\u51e0\u672c\u4e66\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -11035,7 +11470,7 @@
     "description": "",
     "name_texts": {
       "en": "Books C",
-      "zh": "\u51e0\u672c\u4e66 \u00b7\u4e09"
+      "zh": "\u51e0\u672c\u4e66\u00b7\u4e09"
     },
     "desc_texts": {},
     "special": false,
@@ -11072,7 +11507,7 @@
     "description": "",
     "name_texts": {
       "en": "Books D",
-      "zh": "\u51e0\u672c\u4e66 \u00b7\u56db"
+      "zh": "\u51e0\u672c\u4e66\u00b7\u56db"
     },
     "desc_texts": {},
     "special": false,
@@ -11910,7 +12345,7 @@
     "description": "",
     "name_texts": {
       "en": "Crate",
-      "zh": "\u677f\u6761\u7bb1"
+      "zh": "\u6728\u7bb1"
     },
     "desc_texts": {},
     "special": false,
@@ -12018,7 +12453,7 @@
     "description": "",
     "name_texts": {
       "en": "Microwave A",
-      "zh": "\u5fae\u6ce2\u7089 \u00b7\u4e00"
+      "zh": "\u5fae\u6ce2\u7089\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -12054,7 +12489,7 @@
     "description": "",
     "name_texts": {
       "en": "Microwave B",
-      "zh": "\u5fae\u6ce2\u7089 \u00b7\u4e8c"
+      "zh": "\u5fae\u6ce2\u7089\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -12090,7 +12525,7 @@
     "description": "",
     "name_texts": {
       "en": "Microwave C",
-      "zh": "\u5fae\u6ce2\u7089 \u00b7\u4e09"
+      "zh": "\u5fae\u6ce2\u7089\u00b7\u4e09"
     },
     "desc_texts": {},
     "special": false,
@@ -12486,7 +12921,7 @@
     "description": "",
     "name_texts": {
       "en": "Head In Jar A",
-      "zh": "\u7f50\u4e2d\u7684\u5934 \u00b7\u4e00"
+      "zh": "\u7f50\u4e2d\u7684\u5934\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -12522,7 +12957,7 @@
     "description": "",
     "name_texts": {
       "en": "Head In Jar B",
-      "zh": "\u7f50\u4e2d\u7684\u5934 \u00b7\u4e8c"
+      "zh": "\u7f50\u4e2d\u7684\u5934\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -13981,7 +14416,7 @@
     "description": "",
     "name_texts": {
       "en": "Cat Tree A",
-      "zh": "\u732b\u722c\u67b6 \u00b7\u4e00"
+      "zh": "\u732b\u722c\u67b6\u00b7\u4e00"
     },
     "desc_texts": {},
     "special": false,
@@ -14017,7 +14452,7 @@
     "description": "",
     "name_texts": {
       "en": "Cat Tree B",
-      "zh": "\u732b\u722c\u67b6 \u00b7\u4e8c"
+      "zh": "\u732b\u722c\u67b6\u00b7\u4e8c"
     },
     "desc_texts": {},
     "special": false,
@@ -14053,7 +14488,7 @@
     "description": "",
     "name_texts": {
       "en": "Cat Tree C",
-      "zh": "\u732b\u722c\u67b6 \u00b7\u4e09"
+      "zh": "\u732b\u722c\u67b6\u00b7\u4e09"
     },
     "desc_texts": {},
     "special": false,
@@ -14639,7 +15074,7 @@
     "description": "",
     "name_texts": {
       "en": "Framed Keith Haring",
-      "zh": "\u51ef\u65af\u00b7\u54c8\u6797"
+      "zh": "\u51ef\u65af\u00b7\u54c8\u6797\u98ce\u683c\u6302\u753b"
     },
     "desc_texts": {},
     "special": false,
@@ -15415,7 +15850,7 @@
     "description": "",
     "name_texts": {
       "en": "Hockey Mask",
-      "zh": "\u66f2\u68cd\u7403\u9762\u7f69"
+      "zh": "\u51b0\u7403\u9762\u7f69"
     },
     "desc_texts": {},
     "special": false,
@@ -20927,7 +21362,7 @@
     "description": "",
     "name_texts": {
       "en": "Jar of Diseases",
-      "zh": "\u4e00\u7f50\u75be\u75c5"
+      "zh": "\u4e00\u7f50\u75c5\u83cc"
     },
     "desc_texts": {},
     "special": false,
@@ -23319,9 +23754,7 @@
       "en": "Knocker",
       "zh": "\u725b\u987f\u6446"
     },
-    "desc_texts": {
-      "zh": "\u725b\u987f\u6446"
-    },
+    "desc_texts": {},
     "special": false,
     "can_be_rare": true,
     "removed": false,

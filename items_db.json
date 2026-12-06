@@ -366,7 +366,7 @@
     "description": "Units that contact you are knocked back 2 tiles.",
     "description_texts": {
       "en": "Units that contact you are knocked back 2 tiles.",
-      "zh": "单位接触你时会被击退2格。"
+      "zh": "单位接触你时，会被击退2格。"
     },
     "kind": "head",
     "rarity": "common",
@@ -411,7 +411,7 @@
     "description": "Units that contact you are knocked back 2 tiles.",
     "description_texts": {
       "en": "Units that contact you are knocked back 2 tiles.",
-      "zh": "单位接触你时会被击退2格。"
+      "zh": "单位接触你时，会被击退2格。"
     },
     "kind": "face",
     "rarity": "common",
@@ -456,7 +456,7 @@
     "description": "Units that contact you are knocked back 2 tiles.",
     "description_texts": {
       "en": "Units that contact you are knocked back 2 tiles.",
-      "zh": "单位接触你时会被击退2格。"
+      "zh": "单位接触你时，会被击退2格。"
     },
     "kind": "neck",
     "rarity": "common",
@@ -914,7 +914,7 @@
     "description": "Breaks when [img:shield] is depleted.\nWhen it breaks, gain +1 [img:int] and +3 Health Regen for the rest of the battle.",
     "description_texts": {
       "en": "Breaks when [img:shield] is depleted.\nWhen it breaks, gain +1 [img:int] and +3 Health Regen for the rest of the battle.",
-      "zh": "[img:shield]耗尽时会损坏。\n损坏时，本场战斗期间[img:int]+1、生命自然恢复+3。"
+      "zh": "[img:shield]耗尽时，这个东西会损坏。\n损坏时，本场战斗期间 [img:int]+1、生命自然恢复+3。"
     },
     "kind": "head",
     "rarity": "common",
@@ -980,7 +980,7 @@
     "description": "Breaks when [img:shield] is depleted.\nWhen it breaks, gain +1 [img:str] and +3 Health Regen for the rest of the battle.",
     "description_texts": {
       "en": "Breaks when [img:shield] is depleted.\nWhen it breaks, gain +1 [img:str] and +3 Health Regen for the rest of the battle.",
-      "zh": "[img:shield]耗尽时会损坏。\n损坏时，本场战斗期间[img:str]+1、生命自然恢复+3。"
+      "zh": "[img:shield]耗尽时，这个东西会损坏。\n损坏时，本场战斗期间 [img:str]+1、生命自然恢复+3。"
     },
     "kind": "face",
     "rarity": "common",
@@ -1046,7 +1046,7 @@
     "description": "Breaks when [img:shield] is depleted.\nWhen it breaks, gain +1 [img:dex] and +3 Health Regen for the rest of the battle.",
     "description_texts": {
       "en": "Breaks when [img:shield] is depleted.\nWhen it breaks, gain +1 [img:dex] and +3 Health Regen for the rest of the battle.",
-      "zh": "[img:shield]耗尽时会损坏。\n损坏时，本场战斗期间[img:dex]+1、生命自然恢复+3。"
+      "zh": "[img:shield]耗尽时，这个东西会损坏。\n损坏时，本场战斗期间 [img:dex]+1、生命自然恢复+3。"
     },
     "kind": "neck",
     "rarity": "common",
@@ -2376,10 +2376,10 @@
   },
   {
     "item_code": "JankAlloyHat",
-    "item_name": "Jank Alloy Armor",
+    "item_name": "Jank Alloy Hat",
     "item_name_texts": {
-      "en": "Jank Alloy Armor",
-      "zh": "劣质合金盔甲"
+      "en": "Jank Alloy Hat",
+      "zh": "劣质合金头盔"
     },
     "description": "+1 Brace.\nBrittle.",
     "description_texts": {
@@ -2398,8 +2398,8 @@
     },
     "durability": null,
     "aux": null,
-    "name_key": "ARMOR_JANKARMOR_NAME",
-    "desc_key": "ARMOR_JANKARMOR_DESC",
+    "name_key": "ARMOR_JANKHAT_NAME",
+    "desc_key": "ARMOR_JANKHAT_DESC",
     "cursed": false,
     "source_file": "data2/items/armor_sets.gon",
     "item_pools": [
@@ -2424,7 +2424,7 @@
     "item_name": "Jank Alloy Mask",
     "item_name_texts": {
       "en": "Jank Alloy Mask",
-      "zh": "劣质合金面具"
+      "zh": "劣质合金面罩"
     },
     "description": "+1 Brace.\nBrittle.",
     "description_texts": {
@@ -2466,10 +2466,10 @@
   },
   {
     "item_code": "JankAlloyArmor",
-    "item_name": "Jank Alloy Hat",
+    "item_name": "Jank Alloy Armor",
     "item_name_texts": {
-      "en": "Jank Alloy Hat",
-      "zh": "劣质合金帽子"
+      "en": "Jank Alloy Armor",
+      "zh": "劣质合金盔甲"
     },
     "description": "+1 Brace.\nBrittle.",
     "description_texts": {
@@ -2488,8 +2488,8 @@
     },
     "durability": null,
     "aux": null,
-    "name_key": "ARMOR_JANKHAT_NAME",
-    "desc_key": "ARMOR_JANKHAT_DESC",
+    "name_key": "ARMOR_JANKARMOR_NAME",
+    "desc_key": "ARMOR_JANKARMOR_DESC",
     "cursed": false,
     "source_file": "data2/items/armor_sets.gon",
     "item_pools": [
@@ -2763,7 +2763,7 @@
     "item_name": "Elite Alloy Hat",
     "item_name_texts": {
       "en": "Elite Alloy Hat",
-      "zh": "精英合金帽子"
+      "zh": "精英合金头盔"
     },
     "description": "+2 Brace, +3 Thorns, All Stats Up 1.\nBrittle.",
     "description_texts": {
@@ -2801,7 +2801,7 @@
     "item_name": "Elite Alloy Mask",
     "item_name_texts": {
       "en": "Elite Alloy Mask",
-      "zh": "精英合金面具"
+      "zh": "精英合金面罩"
     },
     "description": "+2 Brace, +3 Thorns, All Stats Up 1.\nBrittle.",
     "description_texts": {
@@ -3827,7 +3827,7 @@
     "description": "+10% Crit Chance.",
     "description_texts": {
       "en": "+10% Crit Chance.",
-      "zh": "暴击几率+10%"
+      "zh": "暴击几率+10%。"
     },
     "kind": "neck",
     "rarity": "rare",
@@ -4085,7 +4085,7 @@
     "description": "When your [img:shield] is depleted, this transforms into a Maggot familiar.",
     "description_texts": {
       "en": "When your [img:shield] is depleted, this transforms into a Maggot familiar.",
-      "zh": "你的[img:shield]耗尽时，它会变成1个蛆跟班。"
+      "zh": "你的 [img:shield]耗尽时，它会变成1个蛆跟班。"
     },
     "kind": "face",
     "rarity": "uncommon",
@@ -4130,7 +4130,7 @@
     "description": "When your [img:shield] is depleted, this transforms into a Maggot familiar.",
     "description_texts": {
       "en": "When your [img:shield] is depleted, this transforms into a Maggot familiar.",
-      "zh": "你的[img:shield]耗尽时，它会变成1个蛆跟班。"
+      "zh": "你的 [img:shield]耗尽时，它会变成1个蛆跟班。"
     },
     "kind": "head",
     "rarity": "uncommon",
@@ -4175,7 +4175,7 @@
     "description": "When your [img:shield] is depleted, this transforms into a Maggot familiar.",
     "description_texts": {
       "en": "When your [img:shield] is depleted, this transforms into a Maggot familiar.",
-      "zh": "你的[img:shield]耗尽时，它会变成1个蛆跟班。"
+      "zh": "你的 [img:shield]耗尽时，它会变成1个蛆跟班。"
     },
     "kind": "neck",
     "rarity": "uncommon",
@@ -5237,7 +5237,7 @@
     "description": "Your basic attack has a +25% chance to inflict Fear.\nSpawn a food pickup at the start of each battle.",
     "description_texts": {
       "en": "Your basic attack has a +25% chance to inflict Fear.\nSpawn a food pickup at the start of each battle.",
-      "zh": "你的普通攻击施加【害怕】的几率+25%。\n每场战斗开始时，生成1个可以捡起的食物。"
+      "zh": "你的普通攻击施加【害怕】的几率+25%。\n每场战斗开始时，生成1份可以捡起的食物。"
     },
     "kind": "face",
     "rarity": "rare",
@@ -5290,7 +5290,7 @@
     "description": "Your crit hits inflict Fear.\nSpawn a food pickup at the start of each battle.",
     "description_texts": {
       "en": "Your crit hits inflict Fear.\nSpawn a food pickup at the start of each battle.",
-      "zh": "你的暴击会施加【害怕】。\n每场战斗开始时，生成1个可以捡起的食物。"
+      "zh": "你的暴击会施加【害怕】。\n每场战斗开始时，生成1份可以捡起的食物。"
     },
     "kind": "head",
     "rarity": "rare",
@@ -5343,7 +5343,7 @@
     "description": "Units that contact or attack you have a +25% chance to be Feared.\nSpawn a food pickup at the start of each battle.",
     "description_texts": {
       "en": "Units that contact or attack you have a +25% chance to be Feared.\nSpawn a food pickup at the start of each battle.",
-      "zh": "单位接触或攻击你时，【害怕】的几率+25%。\n每场战斗开始时，生成1个可以捡起的食物。"
+      "zh": "单位接触或攻击你时，【害怕】的几率+25%。\n每场战斗开始时，生成1份可以捡起的食物。"
     },
     "kind": "neck",
     "rarity": "rare",
@@ -5979,7 +5979,7 @@
     "description": "Your basic attack pulls units towards you.\nInflict Bruise on units who contact you.",
     "description_texts": {
       "en": "Your basic attack pulls units towards you.\nInflict Bruise on units who contact you.",
-      "zh": "你的普通攻击会把单位拉到身边。\n单位接触你时会获得【瘀伤】。"
+      "zh": "你的普通攻击会把单位拉到身边。\n单位接触你时，会获得【瘀伤】。"
     },
     "kind": "face",
     "rarity": "uncommon",
@@ -6207,7 +6207,7 @@
     "description": "+1 Thorns.\nInflict Bruise 1 on units that contact you.",
     "description_texts": {
       "en": "+1 Thorns.\nInflict Bruise 1 on units that contact you.",
-      "zh": "【尖刺】+1。\n单位接触你时会获得1层【瘀伤】。"
+      "zh": "【尖刺】+1。\n单位接触你时，会获得1层【瘀伤】。"
     },
     "kind": "face",
     "rarity": "uncommon",
@@ -6266,7 +6266,7 @@
     "description": "+1 Thorns.\nInflict Bruise 1 on units that contact you.",
     "description_texts": {
       "en": "+1 Thorns.\nInflict Bruise 1 on units that contact you.",
-      "zh": "【尖刺】+1。\n单位接触你时会获得1层【瘀伤】。"
+      "zh": "【尖刺】+1。\n单位接触你时，会获得1层【瘀伤】。"
     },
     "kind": "head",
     "rarity": "uncommon",
@@ -6325,7 +6325,7 @@
     "description": "+1 Thorns.\nInflict Bruise 1 on units that contact you.",
     "description_texts": {
       "en": "+1 Thorns.\nInflict Bruise 1 on units that contact you.",
-      "zh": "【尖刺】+1。\n单位接触你时会获得1层【瘀伤】。"
+      "zh": "【尖刺】+1。\n单位接触你时，会获得1层【瘀伤】。"
     },
     "kind": "neck",
     "rarity": "uncommon",
@@ -6456,7 +6456,7 @@
     "description": "All allies gain +2 [img:spd].",
     "description_texts": {
       "en": "All allies gain +2 [img:spd].",
-      "zh": "所有友方[img:spd]+2。"
+      "zh": "所有友方 [img:spd]+2。"
     },
     "kind": "face",
     "rarity": "rare",
@@ -6894,7 +6894,7 @@
     "description": "+1 Damage. Your basic attack knocks units into the air, lobbing them back 3 tiles.",
     "description_texts": {
       "en": "+1 Damage. Your basic attack knocks units into the air, lobbing them back 3 tiles.",
-      "zh": "伤害+1。你的普通攻击会把单位击飞，令它落到后方3格之外的位置。"
+      "zh": "伤害+1。你的普通攻击会把单位击飞，令它落到后方3格远的位置。"
     },
     "kind": "face",
     "rarity": "rare",
@@ -8406,7 +8406,7 @@
     "description": "Get downed at the start of each battle, then revive at the end of the first round with full HP and +2 [img:shield].",
     "description_texts": {
       "en": "Get downed at the start of each battle, then revive at the end of the first round with full HP and +2 [img:shield].",
-      "zh": "你会每场战斗开始时倒地，然后在第一轮结束时以满生命复活，同时[img:shield]+2。"
+      "zh": "你会每场战斗开始时倒地，然后在第一轮结束时以满生命复活，同时 [img:shield]+2。"
     },
     "kind": "face",
     "rarity": "rare",
@@ -8647,7 +8647,7 @@
     "description": "Each time you take damage, gain +3 Brace until your next turn.\n[s:.7](This counts as an empty armor slot.)[/s]",
     "description_texts": {
       "en": "Each time you take damage, gain +3 Brace until your next turn.\n[s:.7](This counts as an empty armor slot.)[/s]",
-      "zh": "每当你受到伤害时，你下个回合之前，你的招架+3。\n[s:.7]（这个栏位算作空的）[/s]"
+      "zh": "每当你受到伤害时，你下个回合之前，你的【招架】+3。\n[s:.7]（这个栏位算作空的）[/s]"
     },
     "kind": "neck",
     "rarity": "rare",
@@ -9094,7 +9094,7 @@
     "description": "All of your area abilities gain +1 area.",
     "description_texts": {
       "en": "All of your area abilities gain +1 area.",
-      "zh": "你所有区域能力的区域+1。"
+      "zh": "你所有区域能力的效果面积+1。"
     },
     "kind": "neck",
     "rarity": "rare",
@@ -9312,7 +9312,7 @@
     "description": "Triple the effects of your Head armor.",
     "description_texts": {
       "en": "Triple the effects of your Head armor.",
-      "zh": "你头部防护的效果增强2倍。"
+      "zh": "你头部防具的效果增强2倍。"
     },
     "kind": "face",
     "rarity": "very_rare",
@@ -9412,7 +9412,7 @@
     "description": "Triple the effects of your Face armor.",
     "description_texts": {
       "en": "Triple the effects of your Face armor.",
-      "zh": "你脸部防护的效果增强2倍。"
+      "zh": "你脸部防具的效果增强2倍。"
     },
     "kind": "neck",
     "rarity": "very_rare",
@@ -9686,7 +9686,7 @@
     "description": "Inflict Bruise 1 on units that contact you.",
     "description_texts": {
       "en": "Inflict Bruise 1 on units that contact you.",
-      "zh": "单位接触你时会获得1层【瘀伤】。"
+      "zh": "单位接触你时，会获得1层【瘀伤】。"
     },
     "kind": "head",
     "rarity": "common",
@@ -9725,7 +9725,7 @@
     "description": "Inflict Bruise 1 on units that contact you.",
     "description_texts": {
       "en": "Inflict Bruise 1 on units that contact you.",
-      "zh": "单位接触你时会获得1层【瘀伤】。"
+      "zh": "单位接触你时，会获得1层【瘀伤】。"
     },
     "kind": "face",
     "rarity": "common",
@@ -9764,7 +9764,7 @@
     "description": "Inflict Bruise 1 on units that contact you.",
     "description_texts": {
       "en": "Inflict Bruise 1 on units that contact you.",
-      "zh": "单位接触你时会获得1层【瘀伤】。"
+      "zh": "单位接触你时，会获得1层【瘀伤】。"
     },
     "kind": "neck",
     "rarity": "common",
@@ -9803,7 +9803,7 @@
     "description": "+15% chance to catch projectiles. Inflict Immobile 1 on units that contact you.",
     "description_texts": {
       "en": "+15% chance to catch projectiles. Inflict Immobile 1 on units that contact you.",
-      "zh": "接住投射物的几率+15%。单位接触你时会获得1层【移动受限】。"
+      "zh": "接住投射物的几率+15%。单位接触你时，会获得1层【移动受限】。"
     },
     "kind": "head",
     "rarity": "uncommon",
@@ -9841,7 +9841,7 @@
     "description": "+15% chance to catch projectiles. Inflict Immobile 1 on units that contact you.",
     "description_texts": {
       "en": "+15% chance to catch projectiles. Inflict Immobile 1 on units that contact you.",
-      "zh": "接住投射物的几率+15%。单位接触你时会获得1层【移动受限】。"
+      "zh": "接住投射物的几率+15%。单位接触你时，会获得1层【移动受限】。"
     },
     "kind": "face",
     "rarity": "uncommon",
@@ -9879,7 +9879,7 @@
     "description": "+15% chance to catch projectiles. Inflict Immobile 1 on units that contact you.",
     "description_texts": {
       "en": "+15% chance to catch projectiles. Inflict Immobile 1 on units that contact you.",
-      "zh": "接住投射物的几率+15%。单位接触你时会获得1层【移动受限】。"
+      "zh": "接住投射物的几率+15%。单位接触你时，会获得1层【移动受限】。"
     },
     "kind": "neck",
     "rarity": "uncommon",
@@ -10268,7 +10268,7 @@
     "description": "Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on units that contact you.",
     "description_texts": {
       "en": "Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on units that contact you.",
-      "zh": "每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时会获得1层【灼烧】。"
+      "zh": "每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时，会获得1层【灼烧】。"
     },
     "kind": "head",
     "rarity": "uncommon",
@@ -10304,7 +10304,7 @@
     "description": "Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on units that contact you.",
     "description_texts": {
       "en": "Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on units that contact you.",
-      "zh": "每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时会获得1层【灼烧】。"
+      "zh": "每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时，会获得1层【灼烧】。"
     },
     "kind": "face",
     "rarity": "uncommon",
@@ -10340,7 +10340,7 @@
     "description": "Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on units that contact you.",
     "description_texts": {
       "en": "Start with Burn 2. Your basic attack inflicts Burn 1. Inflict Burn 1 on units that contact you.",
-      "zh": "每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时会获得1层【灼烧】。"
+      "zh": "每场战斗开始时，自带2层【灼烧】。你的普通攻击会施加1层【灼烧】。单位接触你时，会获得1层【灼烧】。"
     },
     "kind": "neck",
     "rarity": "uncommon",
@@ -11197,7 +11197,7 @@
     "description": "Your basic attack inflicts Slow and has a +10% chance to Freeze units. Units that contact you gain Slow and have a 10% chance to become Frozen.",
     "description_texts": {
       "en": "Your basic attack inflicts Slow and has a +10% chance to Freeze units. Units that contact you gain Slow and have a 10% chance to become Frozen.",
-      "zh": "你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时会获得【迟缓】，而且有10%的几率被【冻住】。"
+      "zh": "你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时，会获得【迟缓】，而且有10%的几率被【冻住】。"
     },
     "kind": "head",
     "rarity": "common",
@@ -11235,7 +11235,7 @@
     "description": "Your basic attack inflicts Slow and has a +10% chance to Freeze units. Units that contact you gain Slow and have a 10% chance to become Frozen.",
     "description_texts": {
       "en": "Your basic attack inflicts Slow and has a +10% chance to Freeze units. Units that contact you gain Slow and have a 10% chance to become Frozen.",
-      "zh": "你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时会获得【迟缓】，而且有10%的几率被【冻住】。"
+      "zh": "你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时，会获得【迟缓】，而且有10%的几率被【冻住】。"
     },
     "kind": "face",
     "rarity": "common",
@@ -11273,7 +11273,7 @@
     "description": "Your basic attack inflicts Slow and has a +10% chance to Freeze units. Units that contact you gain Slow and have a 10% chance to become Frozen.",
     "description_texts": {
       "en": "Your basic attack inflicts Slow and has a +10% chance to Freeze units. Units that contact you gain Slow and have a 10% chance to become Frozen.",
-      "zh": "你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时会获得【迟缓】，而且有10%的几率被【冻住】。"
+      "zh": "你的普通攻击会施加【迟缓】，而且【冻住】目标的几率+10%。单位接触你时，会获得【迟缓】，而且有10%的几率被【冻住】。"
     },
     "kind": "neck",
     "rarity": "common",
@@ -11653,7 +11653,7 @@
     "description": "Allies gain +1 [img:str] at the start of each battle.",
     "description_texts": {
       "en": "Allies gain +1 [img:str] at the start of each battle.",
-      "zh": "每场战斗开始时，友方[img:str]+1。"
+      "zh": "每场战斗开始时，友方 [img:str]+1。"
     },
     "kind": "head",
     "rarity": "uncommon",
@@ -11693,7 +11693,7 @@
     "description": "Allies gain +1 [img:con] at the start of each battle.",
     "description_texts": {
       "en": "Allies gain +1 [img:con] at the start of each battle.",
-      "zh": "每场战斗开始时，友方[img:con]+1。"
+      "zh": "每场战斗开始时，友方 [img:con]+1。"
     },
     "kind": "face",
     "rarity": "uncommon",
@@ -11733,7 +11733,7 @@
     "description": "Allies gain +1 [img:spd] at the start of each battle.",
     "description_texts": {
       "en": "Allies gain +1 [img:spd] at the start of each battle.",
-      "zh": "每场战斗开始时，友方[img:spd]+1。"
+      "zh": "每场战斗开始时，友方 [img:spd]+1。"
     },
     "kind": "neck",
     "rarity": "uncommon",
@@ -13013,7 +13013,7 @@
     "description": "Use: Throw a bubble with Wind and Water Element that inflicts Confusion.",
     "description_texts": {
       "en": "Use: Throw a bubble with Wind and Water Element that inflicts Confusion.",
-      "zh": "使用：投掷一个带风系和水元素的泡泡，对目标施加【混乱】。"
+      "zh": "使用：投掷一个带风元素和水元素的泡泡，对目标施加【混乱】。"
     },
     "kind": "weapon",
     "rarity": "rare",
@@ -13069,7 +13069,7 @@
     "description": "Your [img:cha] is equal to your highest other stat.",
     "description_texts": {
       "en": "Your [img:cha] is equal to your highest other stat.",
-      "zh": "你[img:cha]的数值等于其他属性最高的那一项。"
+      "zh": "你 [img:cha]的数值等于其他属性最高的那一项。"
     },
     "kind": "face",
     "rarity": "rare",
@@ -13394,7 +13394,7 @@
     "item_name": "Nuclear Knife (Glowing)",
     "item_name_texts": {
       "en": "Nuclear Knife (Glowing)",
-      "zh": "核能小刀（发光）"
+      "zh": "核能匕首（发光）"
     },
     "description": "Side Quest Item. It's about to explode! Get a kill with this now to quench it.",
     "description_texts": {
@@ -13487,6 +13487,27 @@
     ],
     "item_pools": [
       {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
+      {
+        "tag": "butch quest/eventfood alternate0",
+        "tag_texts": {
+          "en": "butch quest/eventfood alternate0",
+          "zh": "butch quest/eventfood alternate0"
+        }
+      },
+      {
+        "tag": "butch quest/eventfood alternate1",
+        "tag_texts": {
+          "en": "butch quest/eventfood alternate1",
+          "zh": "butch quest/eventfood alternate1"
+        }
+      },
+      {
         "tag": "general/basic consumables",
         "tag_texts": {
           "en": "general/basic consumables",
@@ -13540,6 +13561,34 @@
       }
     ],
     "item_pools": [
+      {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
+      {
+        "tag": "butch quest/eventfood alternate1",
+        "tag_texts": {
+          "en": "butch quest/eventfood alternate1",
+          "zh": "butch quest/eventfood alternate1"
+        }
+      },
+      {
+        "tag": "butch quest/eventfood alternate2",
+        "tag_texts": {
+          "en": "butch quest/eventfood alternate2",
+          "zh": "butch quest/eventfood alternate2"
+        }
+      },
+      {
+        "tag": "butch quest/eventfood alternate3",
+        "tag_texts": {
+          "en": "butch quest/eventfood alternate3",
+          "zh": "butch quest/eventfood alternate3"
+        }
+      },
       {
         "tag": "general/basic consumables",
         "tag_texts": {
@@ -13599,6 +13648,34 @@
         "tag_texts": {
           "en": "bird/chicken",
           "zh": "鸟类/chicken"
+        }
+      },
+      {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
+      {
+        "tag": "butch quest/eventfood alternate2",
+        "tag_texts": {
+          "en": "butch quest/eventfood alternate2",
+          "zh": "butch quest/eventfood alternate2"
+        }
+      },
+      {
+        "tag": "butch quest/eventfood alternate3",
+        "tag_texts": {
+          "en": "butch quest/eventfood alternate3",
+          "zh": "butch quest/eventfood alternate3"
+        }
+      },
+      {
+        "tag": "butch quest/eventfood alternate4",
+        "tag_texts": {
+          "en": "butch quest/eventfood alternate4",
+          "zh": "butch quest/eventfood alternate4"
         }
       },
       {
@@ -13663,6 +13740,13 @@
     ],
     "item_pools": [
       {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
+      {
         "tag": "general/basic consumables",
         "tag_texts": {
           "en": "general/basic consumables",
@@ -13709,6 +13793,13 @@
       }
     ],
     "item_pools": [
+      {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
       {
         "tag": "event/grass_items",
         "tag_texts": {
@@ -13764,6 +13855,13 @@
     ],
     "item_pools": [
       {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
+      {
         "tag": "general/basic consumables",
         "tag_texts": {
           "en": "general/basic consumables",
@@ -13817,6 +13915,13 @@
       }
     ],
     "item_pools": [
+      {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
       {
         "tag": "general/basic consumables",
         "tag_texts": {
@@ -13872,6 +13977,13 @@
     ],
     "item_pools": [
       {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
+      {
         "tag": "general/basic consumables",
         "tag_texts": {
           "en": "general/basic consumables",
@@ -13925,6 +14037,13 @@
       }
     ],
     "item_pools": [
+      {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
       {
         "tag": "general/basic consumables",
         "tag_texts": {
@@ -13980,6 +14099,13 @@
     ],
     "item_pools": [
       {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
+      {
         "tag": "general/basic consumables",
         "tag_texts": {
           "en": "general/basic consumables",
@@ -14033,6 +14159,13 @@
       }
     ],
     "item_pools": [
+      {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
       {
         "tag": "general/basic consumables",
         "tag_texts": {
@@ -14088,6 +14221,13 @@
     ],
     "item_pools": [
       {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
+      {
         "tag": "general/basic consumables",
         "tag_texts": {
           "en": "general/basic consumables",
@@ -14141,6 +14281,13 @@
       }
     ],
     "item_pools": [
+      {
+        "tag": "butch quest/butchquest common",
+        "tag_texts": {
+          "en": "butch quest/butchquest common",
+          "zh": "butch quest/butchquest common"
+        }
+      },
       {
         "tag": "general/basic consumables",
         "tag_texts": {
@@ -15845,7 +15992,7 @@
     "description": "Use: Gain 6 random stat ups and 3 random stat downs, then gain 3 Mutations at the end of combat.",
     "description_texts": {
       "en": "Use: Gain 6 random stat ups and 3 random stat downs, then gain 3 Mutations at the end of combat.",
-      "zh": "使用：属性随机提升6次，随机降低3次，然后在战斗结束时获得3项突变。"
+      "zh": "使用：属性随机提升6次，每次有1项+1，随机降低3次，每次有1项-1，然后在战斗结束时获得3项突变。"
     },
     "kind": "trinket",
     "rarity": "rare",
@@ -15876,7 +16023,7 @@
     "description": "Use: 50% chance to get Chungus (+4 [img:con]), otherwise take 8 damage.",
     "description_texts": {
       "en": "Use: 50% chance to get Chungus (+4 [img:con]), otherwise take 8 damage.",
-      "zh": "使用：有50%的几率获得大春哥（[img:con]+4），不然就受到8点伤害。"
+      "zh": "使用：有50%的几率获得大春哥（ [img:con]+4），不然就受到8点伤害。"
     },
     "kind": "trinket",
     "rarity": "rare",
@@ -15934,7 +16081,7 @@
     "item_name": "Missing Nipple",
     "item_name_texts": {
       "en": "Missing Nipple",
-      "zh": "奶头"
+      "zh": "少了的奶头"
     },
     "description": "Use: Give an adjacent unit +1 Health Regen.",
     "description_texts": {
@@ -16235,10 +16382,10 @@
       "en": "Child's Skull",
       "zh": "孩童头骨"
     },
-    "description": "Your basic attack is a weak tear shot. You can use your basic attack an extra time each turn.",
+    "description": "Your basic attack is a weak tear shot. You can use your basic attack 3 extra times each turn.",
     "description_texts": {
-      "en": "Your basic attack is a weak tear shot. You can use your basic attack an extra time each turn.",
-      "zh": "你的普通攻击变成1滴很弱的眼泪。你每个回合可以额外使用1次普通攻击。"
+      "en": "Your basic attack is a weak tear shot. You can use your basic attack 3 extra times each turn.",
+      "zh": "你的普通攻击变成1滴很弱的眼泪。你每个回合可以额外使用3次普通攻击。"
     },
     "kind": "head",
     "rarity": null,
@@ -16248,7 +16395,7 @@
       "Bone"
     ],
     "stats": {
-      "shield": 3
+      "shield": 5
     },
     "durability": null,
     "aux": null,
@@ -16448,10 +16595,10 @@
       "en": "Cursed Hairball",
       "zh": "诅咒毛球"
     },
-    "description": "Your basic attack inflicts Poison 2. Start each battle with Poison 3.",
+    "description": "Your basic attack inflicts Poison 2. Start each battle with Poison 1.",
     "description_texts": {
-      "en": "Your basic attack inflicts Poison 2. Start each battle with Poison 3.",
-      "zh": "你的普通攻击施加2层【中毒】。每场战斗开始时，自带3层【中毒】。"
+      "en": "Your basic attack inflicts Poison 2. Start each battle with Poison 1.",
+      "zh": "你的普通攻击施加2层【中毒】。每场战斗开始时，自带1层【中毒】。"
     },
     "kind": "trinket",
     "rarity": null,
@@ -16626,7 +16773,7 @@
     "description": "+50% chance for an extra bird to spawn at the start of each battle.",
     "description_texts": {
       "en": "+50% chance for an extra bird to spawn at the start of each battle.",
-      "zh": "每场战斗开始时，额外出现1只鸟的几率+50%。"
+      "zh": "每场战斗开始时，额外出现1个鸟的几率+50%。"
     },
     "kind": "head",
     "rarity": null,
@@ -16671,7 +16818,7 @@
     "description": "Permanently gain +2 [img:shield] each time you end a battle with 1 or more [img:shield].",
     "description_texts": {
       "en": "Permanently gain +2 [img:shield] each time you end a battle with 1 or more [img:shield].",
-      "zh": "每场战斗结束时，如果你的[img:shield]不少于1，那么永久[img:shield]+2。"
+      "zh": "每场战斗结束时，如果你的 [img:shield]不少于1，那么永久 [img:shield]+2。"
     },
     "kind": "face",
     "rarity": "uncommon",
@@ -18515,7 +18662,7 @@
     "item_name": "Hockey Mask",
     "item_name_texts": {
       "en": "Hockey Mask",
-      "zh": "曲棍球面罩"
+      "zh": "冰球面罩"
     },
     "description": "While downed, you have a 25% chance to revive with 1 HP at the end of the round.",
     "description_texts": {
@@ -18975,7 +19122,7 @@
     "description": "Your abilities have 100% accuracy and +50% Crit Chance.\nYou are unable to hit any unit that isn't in a straight line directly in front of you.",
     "description_texts": {
       "en": "Your abilities have 100% accuracy and +50% Crit Chance.\nYou are unable to hit any unit that isn't in a straight line directly in front of you.",
-      "zh": "你技能的准度是100%，同时暴击几率+50%。\n你只能命中正前方的单位。"
+      "zh": "你能力的准度是100%，同时暴击几率+50%。\n你只能命中正前方的单位。"
     },
     "kind": "face",
     "rarity": "rare",
@@ -19741,7 +19888,7 @@
     "description": "Allies gain 2 [img:divineshield] when you are downed.\nYour spells cost -1 mana.",
     "description_texts": {
       "en": "Allies gain 2 [img:divineshield] when you are downed.\nYour spells cost -1 mana.",
-      "zh": "你倒地时，友方[img:divineshield]+2。\n你法术的魔能耗费-1。"
+      "zh": "你倒地时，友方 [img:divineshield]+2。\n你法术的魔能耗费-1。"
     },
     "kind": "face",
     "rarity": "very_rare",
@@ -19888,7 +20035,7 @@
     "description": "Your explosions deal +1 damage and have +1 area.",
     "description_texts": {
       "en": "Your explosions deal +1 damage and have +1 area.",
-      "zh": "你爆炸的伤害+1、区域+1。"
+      "zh": "你爆炸的伤害+1、区域面积+1。"
     },
     "kind": "face",
     "rarity": "very_rare",
@@ -19956,7 +20103,7 @@
     "description": "At the end of each battle, gain -1 to three random stats, then gain a mutation.",
     "description_texts": {
       "en": "At the end of each battle, gain -1 to three random stats, then gain a mutation.",
-      "zh": "每场战斗结束时，随机3项属性分别-1，然后获得1项突变。"
+      "zh": "每场战斗结束时，随机降低3次属性，每次有1项-1，然后获得1项突变。"
     },
     "kind": "face",
     "rarity": "rare",
@@ -19992,7 +20139,7 @@
     "description": "Brace 2. +2 Health Regen. Units that contact you are knocked back 2 tiles.\n20% chance to spawn a Charmed Ameoba at the end of the turn.",
     "description_texts": {
       "en": "Brace 2. +2 Health Regen. Units that contact you are knocked back 2 tiles.\n20% chance to spawn a Charmed Ameoba at the end of the turn.",
-      "zh": "2层【招架】，生命自然恢复+2。单位接触你时会被击退2格。\n回合结束时，有20%的几率生成1个【洗脑】的变形虫。"
+      "zh": "2层【招架】，生命自然恢复+2。单位接触你时，会被击退2格。\n回合结束时，有20%的几率生成1个【洗脑】的变形虫。"
     },
     "kind": "face",
     "rarity": "rare",
@@ -20194,7 +20341,7 @@
     "description": "At the end of your turn, inflict Poison 1 on all units. Repeat for each turn you've taken this battle.",
     "description_texts": {
       "en": "At the end of your turn, inflict Poison 1 on all units. Repeat for each turn you've taken this battle.",
-      "zh": "你的回合结束时，对所有单位施加1层【中毒】。本场战斗期间，你行动过几回合，就再施加几次。"
+      "zh": "你的回合结束时，对所有单位施加1层【中毒】。本场战斗期间，你行动过几回合，就施加几次。"
     },
     "kind": "face",
     "rarity": "very_rare",
@@ -20293,7 +20440,7 @@
     "description": "Your musical abilities are always double cast.",
     "description_texts": {
       "en": "Your musical abilities are always double cast.",
-      "zh": "你的音乐能力一定二次施放。"
+      "zh": "你的音乐能力一定施放2次。"
     },
     "kind": "face",
     "rarity": "very_rare",
@@ -20509,7 +20656,7 @@
     "description": "Fragile. Gain Psychosis when this breaks.",
     "description_texts": {
       "en": "Fragile. Gain Psychosis when this breaks.",
-      "zh": "易损。这个头盔损坏时，你获得【思觉失调】。"
+      "zh": "易损。这个头盔损坏时，你获得【精神错乱】。"
     },
     "kind": "head",
     "rarity": "rare",
@@ -20555,7 +20702,7 @@
     "description": "Units that contact you are knocked back 10 tiles.",
     "description_texts": {
       "en": "Units that contact you are knocked back 10 tiles.",
-      "zh": "单位接触你时会被击退10格。"
+      "zh": "单位接触你时，会被击退10格。"
     },
     "kind": "head",
     "rarity": "common",
@@ -20744,7 +20891,7 @@
     "description": "When you end your movement, pull all adjacent pickups towards you.\nWhen you gain coins, gain that much [img:shield].",
     "description_texts": {
       "en": "When you end your movement, pull all adjacent pickups towards you.\nWhen you gain coins, gain that much [img:shield].",
-      "zh": "你结束移动时，把前后左右相邻的可以捡起的物品吸过来。\n你获得钱时，获得等量的[img:shield]。"
+      "zh": "你结束移动时，把前后左右相邻的可以捡起的物品吸过来。\n你获得钱时，获得等量的 [img:shield]。"
     },
     "kind": "head",
     "rarity": "rare",
@@ -21002,7 +21149,7 @@
     "description": "Spawn a Spiderling for every 4 [img:lck] you have at the start of each battle.",
     "description_texts": {
       "en": "Spawn a Spiderling for every 4 [img:lck] you have at the start of each battle.",
-      "zh": "每场战斗开始时，你每有4点[img:lck]，就生成1个小蜘蛛。"
+      "zh": "每场战斗开始时，你每有4点 [img:lck]，就生成1个小蜘蛛。"
     },
     "kind": "head",
     "rarity": "uncommon",
@@ -21045,7 +21192,7 @@
     "description": "While at 5 or less health, you have +3 Damage and can move an extra time each turn.",
     "description_texts": {
       "en": "While at 5 or less health, you have +3 Damage and can move an extra time each turn.",
-      "zh": "你生命不大于5时，你的伤害+3，而且每个回合获得1次奖励移动。"
+      "zh": "你生命不大于5时，你的伤害+3，而且每个回合可以额外移动1次。"
     },
     "kind": "head",
     "rarity": "rare",
@@ -21247,7 +21394,7 @@
     "description": "When you lose [img:divineshield], emit a Sparkle for every point of damage blocked.",
     "description_texts": {
       "en": "When you lose [img:divineshield], emit a Sparkle for every point of damage blocked.",
-      "zh": "你失去[img:divineshield]时，挡住几点伤害，就放出几道【闪光】。"
+      "zh": "你失去 [img:divineshield]时，挡住几点伤害，就放出几道【闪光】。"
     },
     "kind": "head",
     "rarity": "uncommon",
@@ -21435,7 +21582,7 @@
     "description": "Inflict Poison 1 on all units at the start of the battle.\nYour basic attack inflicts Poison 1.\nInflict Poison 1 on units that contact you.",
     "description_texts": {
       "en": "Inflict Poison 1 on all units at the start of the battle.\nYour basic attack inflicts Poison 1.\nInflict Poison 1 on units that contact you.",
-      "zh": "战斗开始时，对所有单位施加1层【中毒】。\n你的普通攻击施加1层【中毒】。\n单位接触你时会获得1层【中毒】。"
+      "zh": "战斗开始时，对所有单位施加1层【中毒】。\n你的普通攻击施加1层【中毒】。\n单位接触你时，会获得1层【中毒】。"
     },
     "kind": "head",
     "rarity": "rare",
@@ -21510,7 +21657,7 @@
     "description": "Start with a bomb if you have no weapon equipped.\nYour explosions have +1 area.",
     "description_texts": {
       "en": "Start with a bomb if you have no weapon equipped.\nYour explosions have +1 area.",
-      "zh": "如果你没装备武器，那么每场战斗开始时，自带1枚炸弹。\n你的爆炸区域+1。"
+      "zh": "如果你没装备武器，那么每场战斗开始时，自带1枚炸弹。\n你爆炸的区域面积+1。"
     },
     "kind": "head",
     "rarity": "uncommon",
@@ -21668,6 +21815,12 @@
     "desc_key": "ARMOR_CROWNOFPESTILENCE_DESC",
     "cursed": false,
     "source_file": "data2/items/head_items.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "head_Pestilence"
+      }
+    ],
     "item_pools": [
       {
         "tag": "general/general",
@@ -22122,7 +22275,7 @@
     "description": "Spawn a Charmed Rattlesnek at the start of each battle.",
     "description_texts": {
       "en": "Spawn a Charmed Rattlesnek at the start of each battle.",
-      "zh": "每场战斗开始时，生成1条【洗脑】的响尾蛇。"
+      "zh": "每场战斗开始时，生成1条【洗脑】的响尾虫它。"
     },
     "kind": "head",
     "rarity": "uncommon",
@@ -22194,7 +22347,7 @@
     "description": "50% chance to gain +1 [img:divineshield] when you take damage.",
     "description_texts": {
       "en": "50% chance to gain +1 [img:divineshield] when you take damage.",
-      "zh": "你受到伤害时，有50%的几率[img:divineshield]+1。"
+      "zh": "你受到伤害时，有50%的几率 [img:divineshield]+1。"
     },
     "kind": "head",
     "rarity": "very_rare",
@@ -22474,7 +22627,7 @@
     "description": "Brace 1, +2 Health Regen, Shield 3. Units that contact you get knocked back 1.",
     "description_texts": {
       "en": "Brace 1, +2 Health Regen, Shield 3. Units that contact you get knocked back 1.",
-      "zh": "1层【招架】，生命自然恢复+2，3层护盾。单位接触你时会被击退1格。"
+      "zh": "1层【招架】，生命自然恢复+2，3层护盾。单位接触你时，会被击退1格。"
     },
     "kind": "head",
     "rarity": "rare",
@@ -23179,7 +23332,7 @@
     "description": "Each time you cast a spell, gain +1 range and +1 reach until the end of the turn.",
     "description_texts": {
       "en": "Each time you cast a spell, gain +1 range and +1 reach until the end of the turn.",
-      "zh": "你每次施放法术时，范围+1、距离+1，持续到回合结束。"
+      "zh": "你每次施放法术时，范围+1、近身距离+1，持续到回合结束。"
     },
     "kind": "head",
     "rarity": "very_rare",
@@ -23227,7 +23380,7 @@
     "description": "Take it to the Wall of Flesh in the Caves.\nAll units die when they get downed.\nUse: A melee attack that turns things it kills into Meat.",
     "description_texts": {
       "en": "Take it to the Wall of Flesh in the Caves.\nAll units die when they get downed.\nUse: A melee attack that turns things it kills into Meat.",
-      "zh": "把它带到山洞的血肉之墙。\n所有单位倒地就会死亡。\n使用：近身攻击，被它击杀的东西会变成肉。"
+      "zh": "把它带到山洞的血肉墙。\n所有单位倒地就会死亡。\n使用：近身攻击，被它击杀的东西会变成肉。"
     },
     "kind": "weapon",
     "rarity": "quest",
@@ -23350,7 +23503,7 @@
     "description": "Use: Absorb a unit with {aux} or less health to power this item up.\nTransforms after 20 absorptions.\n[s:.7](Saves its power across multiple runs.)[/s]\n[s:.7](Usable once per battle.)[/s]",
     "description_texts": {
       "en": "Use: Absorb a unit with {aux} or less health to power this item up.\nTransforms after 20 absorptions.\n[s:.7](Saves its power across multiple runs.)[/s]\n[s:.7](Usable once per battle.)[/s]",
-      "zh": "使用：吸收生命不高于{aux}的1个单位，来给这个物品【蓄能】。\n吸收20次后会变形。\n[s:.7]（它的能量不会因为冒险结束而消失）[/s]\n[s:.7]（每场战斗可以用1次）[/s]"
+      "zh": "使用：吸收生命不高于{aux}的1个单位，来给这个物品积蓄能量。\n吸收20次后会变形。\n[s:.7]（它的能量不会因为冒险结束而消失）[/s]\n[s:.7]（每场战斗可以用1次）[/s]"
     },
     "kind": "weapon",
     "rarity": "quest",
@@ -23578,7 +23731,7 @@
     "description": "Place it on a floating head inside The Rift.\nSpawn a random robot miniboss with Madness at the end of the first round.\nUse: Energize all robots and give yourself All Stats Up.",
     "description_texts": {
       "en": "Place it on a floating head inside The Rift.\nSpawn a random robot miniboss with Madness at the end of the first round.\nUse: Energize all robots and give yourself All Stats Up.",
-      "zh": "把它放到裂隙里面一个浮空的头上。\n第一轮结束时，随机生成1个【癫狂】的机器人小头目。\n使用：给所有机器人供能，同时令你所有属性提升。"
+      "zh": "把它放到裂隙里面一个浮空的头上。\n第一轮结束时，随机生成1个【癫狂】的机器人小头目。\n使用：给所有机器人充电，同时令你所有属性提升。"
     },
     "kind": "weapon",
     "rarity": "quest",
@@ -23724,7 +23877,7 @@
     "description": "Take it to The Infinite and wait for the signal from Dr. Beanies to set it off.\n+2 Brace. If this cat dies, it explodes and damages everything for 50.\nBonus Ability: Trigger the Nuke.",
     "description_texts": {
       "en": "Take it to The Infinite and wait for the signal from Dr. Beanies to set it off.\n+2 Brace. If this cat dies, it explodes and damages everything for 50.\nBonus Ability: Trigger the Nuke.",
-      "zh": "把它带到无限世界，等待比尼斯博士的信号引爆。\n【招架】+2。如果这个猫死了，那么它会爆炸，同时对全场造成50点伤害。\n奖励能力：引爆核弹。"
+      "zh": "把它带到无限世界，等待比尼斯博士的信号引爆。\n【招架】+2。如果这个猫死了，那么核弹会爆炸，对全场造成50点伤害。\n奖励能力：引爆核弹。"
     },
     "kind": "neck",
     "rarity": "quest",
@@ -23776,10 +23929,10 @@
       "en": "{str_aux_passive_name} Syringe",
       "zh": "{str_aux_passive_name}针管"
     },
-    "description": "Use to immediately teach a cat the passive ability: {str_aux_passive_name}\n\n{str_aux_passive_desc}",
+    "description": "Use to immediately teach a cat the passive ability: {str_aux_passive_name}",
     "description_texts": {
-      "en": "Use to immediately teach a cat the passive ability: {str_aux_passive_name}\n\n{str_aux_passive_desc}",
-      "zh": "可以用来立刻教会猫咪这个被动能力：{str_aux_passive_name}\n\n{str_aux_passive_desc}"
+      "en": "Use to immediately teach a cat the passive ability: {str_aux_passive_name}",
+      "zh": "可以用来立刻教会猫咪这个被动能力“{str_aux_passive_name}”"
     },
     "kind": "modifier",
     "rarity": null,
@@ -23792,7 +23945,30 @@
     "name_key": "ITEM_LEARNPASSIVE_NAME",
     "desc_key": "ITEM_LEARNPASSIVE_DESC",
     "cursed": false,
-    "source_file": "data2/items/modifiers.gon"
+    "source_file": "data2/items/modifiers.gon",
+    "item_pools": [
+      {
+        "tag": "butch quest/butchquest passive syringe",
+        "tag_texts": {
+          "en": "butch quest/butchquest passive syringe",
+          "zh": "butch quest/butchquest passive syringe"
+        }
+      },
+      {
+        "tag": "butch quest/butchquest random syringes",
+        "tag_texts": {
+          "en": "butch quest/butchquest random syringes",
+          "zh": "butch quest/butchquest random syringes"
+        }
+      },
+      {
+        "tag": "butch quest/butchquest syringes",
+        "tag_texts": {
+          "en": "butch quest/butchquest syringes",
+          "zh": "butch quest/butchquest syringes"
+        }
+      }
+    ]
   },
   {
     "item_code": "LearnDisorder",
@@ -23801,10 +23977,10 @@
       "en": "{str_aux_passive_name} Syringe",
       "zh": "{str_aux_passive_name}针管"
     },
-    "description": "Use to immediately give a cat the disorder: {str_aux_passive_name}\n\n{str_aux_passive_desc}",
+    "description": "Use to immediately give a cat the disorder: {str_aux_passive_name}",
     "description_texts": {
-      "en": "Use to immediately give a cat the disorder: {str_aux_passive_name}\n\n{str_aux_passive_desc}",
-      "zh": "可以用来让猫咪立刻获得这个毛病：{str_aux_passive_name}\n\n{str_aux_passive_desc}"
+      "en": "Use to immediately give a cat the disorder: {str_aux_passive_name}",
+      "zh": "可以用来让猫咪立刻获得这个毛病“{str_aux_passive_name}”"
     },
     "kind": "modifier",
     "rarity": null,
@@ -23826,10 +24002,10 @@
       "en": "{str_aux_active_name} Syringe",
       "zh": "{str_aux_active_name}针管"
     },
-    "description": "Use to immediately teach a cat the active ability: {str_aux_active_name}\n\n{str_aux_active_desc}",
+    "description": "Use to immediately teach a cat the active ability: {str_aux_active_name}",
     "description_texts": {
-      "en": "Use to immediately teach a cat the active ability: {str_aux_active_name}\n\n{str_aux_active_desc}",
-      "zh": "可以用来立刻教会猫咪这个主动能力：{str_aux_active_name}\n\n{str_aux_active_desc}"
+      "en": "Use to immediately teach a cat the active ability: {str_aux_active_name}",
+      "zh": "可以用来立刻教会猫咪主动能力“{str_aux_active_name}”"
     },
     "kind": "modifier",
     "rarity": null,
@@ -23841,6 +24017,79 @@
     "aux": null,
     "name_key": "ITEM_LEARNABILITY_NAME",
     "desc_key": "ITEM_LEARNABILITY_DESC",
+    "cursed": false,
+    "source_file": "data2/items/modifiers.gon",
+    "item_pools": [
+      {
+        "tag": "butch quest/butchquest active syringe",
+        "tag_texts": {
+          "en": "butch quest/butchquest active syringe",
+          "zh": "butch quest/butchquest active syringe"
+        }
+      },
+      {
+        "tag": "butch quest/butchquest random syringes",
+        "tag_texts": {
+          "en": "butch quest/butchquest random syringes",
+          "zh": "butch quest/butchquest random syringes"
+        }
+      },
+      {
+        "tag": "butch quest/butchquest syringes",
+        "tag_texts": {
+          "en": "butch quest/butchquest syringes",
+          "zh": "butch quest/butchquest syringes"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "CureParasites",
+    "item_name": "Ivermectin",
+    "item_name_texts": {
+      "en": "Ivermectin",
+      "zh": "伊维菌素"
+    },
+    "description": "Use to immediately make all parasites attached to a cat removable.",
+    "description_texts": {
+      "en": "Use to immediately make all parasites attached to a cat removable.",
+      "zh": "猫咪用了之后，身上所有寄生虫立刻变成可以移除的状态。"
+    },
+    "kind": "modifier",
+    "rarity": "very_rare",
+    "is_consumable": true,
+    "frame": 305,
+    "sets": null,
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_CUREPARASITES_NAME",
+    "desc_key": "ITEM_CUREPARASITES_DESC",
+    "cursed": false,
+    "source_file": "data2/items/modifiers.gon"
+  },
+  {
+    "item_code": "CureDisorder",
+    "item_name": "Apple Cider Vinegar & Honey",
+    "item_name_texts": {
+      "en": "Apple Cider Vinegar & Honey",
+      "zh": "苹果醋加蜂蜜"
+    },
+    "description": "Use to immediately remove one disorder on a cat.",
+    "description_texts": {
+      "en": "Use to immediately remove one disorder on a cat.",
+      "zh": "猫咪用了之后，立刻治好一项目毛病。"
+    },
+    "kind": "modifier",
+    "rarity": "very_rare",
+    "is_consumable": true,
+    "frame": 306,
+    "sets": null,
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_CUREDISORDER_NAME",
+    "desc_key": "ITEM_CUREDISORDER_DESC",
     "cursed": false,
     "source_file": "data2/items/modifiers.gon"
   },
@@ -23894,7 +24143,7 @@
     "description": "Units that contact you are knocked back 2 tiles.",
     "description_texts": {
       "en": "Units that contact you are knocked back 2 tiles.",
-      "zh": "单位接触你时会被击退2格。"
+      "zh": "单位接触你时，会被击退2格。"
     },
     "kind": "neck",
     "rarity": "uncommon",
@@ -24047,7 +24296,7 @@
     "description": "Ice immunity.",
     "description_texts": {
       "en": "Ice immunity.",
-      "zh": "免疫冰冻。"
+      "zh": "免疫冰霜。"
     },
     "kind": "neck",
     "rarity": "common",
@@ -24278,7 +24527,7 @@
     "description": "Double cast spells that cost 1 or 2 mana.",
     "description_texts": {
       "en": "Double cast spells that cost 1 or 2 mana.",
-      "zh": "耗费1点或2点的法术会二次施放。"
+      "zh": "耗费1点或2点魔能的法术会施放2次。"
     },
     "kind": "neck",
     "rarity": "uncommon",
@@ -24394,7 +24643,7 @@
     "description": "If you end your turn without dealing damage, gain +1 [img:divineshield].",
     "description_texts": {
       "en": "If you end your turn without dealing damage, gain +1 [img:divineshield].",
-      "zh": "如果你在自己的回合没造成伤害，那么[img:divineshield]+1。"
+      "zh": "你的回合结束时，如果你在这个回合没造成伤害，那么 [img:divineshield]+1。"
     },
     "kind": "neck",
     "rarity": "uncommon",
@@ -24517,7 +24766,7 @@
     "description": "Spawn 1-2 extra pickups at the start of each battle.\nAfter you collect your 3rd pickup, you can move an extra time each turn.",
     "description_texts": {
       "en": "Spawn 1-2 extra pickups at the start of each battle.\nAfter you collect your 3rd pickup, you can move an extra time each turn.",
-      "zh": "每场战斗开始时，额外生成1-2个可以捡起的物品。\n你捡起了3个物品之后，每个回合获得1次奖励移动。"
+      "zh": "每场战斗开始时，额外生成1-2个可以捡起的物品。\n你捡起了3个物品之后，每个回合可以额外移动1次。"
     },
     "kind": "neck",
     "rarity": "common",
@@ -24630,7 +24879,7 @@
     "description": "You have +3 Health Regen as long as you have [img:shield].",
     "description_texts": {
       "en": "You have +3 Health Regen as long as you have [img:shield].",
-      "zh": "只要你还有[img:shield]，生命自然恢复+3。"
+      "zh": "只要你还有 [img:shield]，生命自然恢复+3。"
     },
     "kind": "neck",
     "rarity": "uncommon",
@@ -24667,7 +24916,7 @@
     "description": "After every fourth spell you cast, gain +2 [img:int].",
     "description_texts": {
       "en": "After every fourth spell you cast, gain +2 [img:int].",
-      "zh": "你每施法4次，就[img:int]+2。"
+      "zh": "你每施法4次，就 [img:int]+2。"
     },
     "kind": "neck",
     "rarity": "uncommon",
@@ -25747,9 +25996,9 @@
   },
   {
     "item_code": "ZodiacsPoncho",
-    "item_name": "Zodiacs Poncho",
+    "item_name": "Zodiac's Poncho",
     "item_name_texts": {
-      "en": "Zodiacs Poncho",
+      "en": "Zodiac's Poncho",
       "zh": "黄道十二宫的斗篷"
     },
     "description": "+1 Range. During your turn, one random enemy has a Bounty.",
@@ -25905,7 +26154,7 @@
     "description": "Kinetic Spikes 3. Emit 3 Sparkles when you use your basic attack.",
     "description_texts": {
       "en": "Kinetic Spikes 3. Emit 3 Sparkles when you use your basic attack.",
-      "zh": "3点【动能尖刺】。你使用普通攻击时会放出3道【闪光】。"
+      "zh": "3点【动能尖刺】。你使用普通攻击时，会放出3道【闪光】。"
     },
     "kind": "neck",
     "rarity": "very_rare",
@@ -26224,7 +26473,7 @@
     "description": "Fire Immunity.",
     "description_texts": {
       "en": "Fire Immunity.",
-      "zh": "免疫火烧。"
+      "zh": "免疫火焰。"
     },
     "kind": "neck",
     "rarity": "very_rare",
@@ -26323,7 +26572,7 @@
     "description": "Units that contact you get knocked back. Knockback you deal is increased by 10 and inflicts Bruise 1.",
     "description_texts": {
       "en": "Units that contact you get knocked back. Knockback you deal is increased by 10 and inflicts Bruise 1.",
-      "zh": "单位接触你时会被击退。你造成的击退+10，同时施加1层【瘀伤】。"
+      "zh": "单位接触你时，会被击退。你造成的击退+10，同时施加1层【瘀伤】。"
     },
     "kind": "neck",
     "rarity": "very_rare",
@@ -26536,6 +26785,2274 @@
     "desc_key": "ARMOR_AFRIENDSFOOT_DESC",
     "cursed": false,
     "source_file": "data2/items/neck_items.gon"
+  },
+  {
+    "item_code": "ButchsMask",
+    "item_name": "Butch's Mask",
+    "item_name_texts": {
+      "en": "Butch's Mask",
+      "zh": "布奇的蒙面"
+    },
+    "description": "Backstabs trigger the Poison, Bleed, and Burn effects on a unit.",
+    "description_texts": {
+      "en": "Backstabs trigger the Poison, Bleed, and Burn effects on a unit.",
+      "zh": "背刺会触发目标身上的【中毒】、【出血】和【灼烧】效果。"
+    },
+    "kind": "face",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 208,
+    "sets": [
+      "Butch"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_BUTCHSMASK_NAME",
+    "desc_key": "ITEM_BUTCHSMASK_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_face_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "butch_job_streak",
+        "act": 1,
+        "streak": 3
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ButchsMustache",
+    "item_name": "Butch's Mustache",
+    "item_name_texts": {
+      "en": "Butch's Mustache",
+      "zh": "布奇的小胡子"
+    },
+    "description": "Inflict Bruise on all enemies at the start of each battle.",
+    "description_texts": {
+      "en": "Inflict Bruise on all enemies at the start of each battle.",
+      "zh": "每场战斗开始时，对所有敌人施加【瘀伤】。"
+    },
+    "kind": "face",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 209,
+    "sets": [
+      "Butch"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_BUTCHSMUSTACHE_NAME",
+    "desc_key": "ITEM_BUTCHSMUSTACHE_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_face_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "butch_job_streak",
+        "act": 2,
+        "streak": 3
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "StrayHairball",
+    "item_name": "Stray Hairball",
+    "item_name_texts": {
+      "en": "Stray Hairball",
+      "zh": "流浪猫的毛球"
+    },
+    "description": "Each time you take damage gain Poisonous 1.",
+    "description_texts": {
+      "en": "Each time you take damage gain Poisonous 1.",
+      "zh": "每次受到伤害时，获得1层【带毒】。"
+    },
+    "kind": "face",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 207,
+    "sets": [
+      "Guppy"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_STRAYHAIRBALL_NAME",
+    "desc_key": "ITEM_STRAYHAIRBALL_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_face_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "butch_job_chapter",
+        "chapter": "butch_boneyard",
+        "chapter_name_key": "AREA_NAME_BONEYARD",
+        "chapter_name_texts": {
+          "en": "The Boneyard",
+          "zh": "墓园"
+        }
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ButchsUndies",
+    "item_name": "Butch's Undies",
+    "item_name_texts": {
+      "en": "Butch's Undies",
+      "zh": "布奇的内内"
+    },
+    "description": "This cat always levels up, and can level up even if it was downed. +3 level up Rerolls.",
+    "description_texts": {
+      "en": "This cat always levels up, and can level up even if it was downed. +3 level up Rerolls.",
+      "zh": "每次都是这个猫升级，就算倒地也能升级。升级时重掷次数+3。"
+    },
+    "kind": "head",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 227,
+    "sets": [
+      "Butch"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_BUTCHSUNDIES_NAME",
+    "desc_key": "ITEM_BUTCHSUNDIES_DESC",
+    "cursed": true,
+    "source_file": "data2/items/new_head_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "butch_job_completion",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "StrayAnalGland",
+    "item_name": "Stray Anal Gland",
+    "item_name_texts": {
+      "en": "Stray Anal Gland",
+      "zh": "流浪猫的肛门腺"
+    },
+    "description": "When you take damage, spawn a Charmed Dip.\nWhile downed, spawn a Charmed Dip at the end of each round.",
+    "description_texts": {
+      "en": "When you take damage, spawn a Charmed Dip.\nWhile downed, spawn a Charmed Dip at the end of each round.",
+      "zh": "受到伤害时，产生1个【洗脑】的小粪。\n倒地期间，每轮结束时产生1个【洗脑】的小粪。"
+    },
+    "kind": "head",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 226,
+    "sets": [
+      "Guppy"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_STRAYANALGLAND_NAME",
+    "desc_key": "ITEM_STRAYANALGLAND_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_head_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "butch_job_chapter",
+        "chapter": "butch_dimensionx",
+        "chapter_name_key": "AREA_NAME_DIMENSIONX",
+        "chapter_name_texts": {
+          "en": "The Rift",
+          "zh": "裂隙"
+        }
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ButchsTshirt",
+    "item_name": "Butch's T-Shirt",
+    "item_name_texts": {
+      "en": "Butch's T-Shirt",
+      "zh": "布奇的T恤"
+    },
+    "description": "When a unit damages you, counter-attack dealing 1 damage and inflicting Bruise.",
+    "description_texts": {
+      "en": "When a unit damages you, counter-attack dealing 1 damage and inflicting Bruise.",
+      "zh": "有单位伤害你时，反击，造成1点伤害，同时施加【瘀伤】。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 203,
+    "sets": [
+      "Butch"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_BUTCHSTSHIRT_NAME",
+    "desc_key": "ITEM_BUTCHSTSHIRT_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "butch_job_streak",
+        "act": 1,
+        "streak": 5
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "StrayTail",
+    "item_name": "Stray Tail",
+    "item_name_texts": {
+      "en": "Stray Tail",
+      "zh": "流浪猫的尾巴"
+    },
+    "description": "Start each battle with -7 [img:lck].",
+    "description_texts": {
+      "en": "Start each battle with -7 [img:lck].",
+      "zh": "每场战斗开始时，[img:lck]-7。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 201,
+    "sets": [
+      "Guppy"
+    ],
+    "stats": {
+      "lck": 7
+    },
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_STRAYTAIL_NAME",
+    "desc_key": "ITEM_STRAYTAIL_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "butch_job_chapter",
+        "chapter": "butch_caves",
+        "chapter_name_key": "AREA_NAME_CAVES",
+        "chapter_name_texts": {
+          "en": "The Caves",
+          "zh": "山洞"
+        }
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "StrayCollar",
+    "item_name": "Stray Collar",
+    "item_name_texts": {
+      "en": "Stray Collar",
+      "zh": "流浪猫的项圈"
+    },
+    "description": "While you're downed, you have a 50% chance to revive with 1 HP at the end of each round and cure a random injury.",
+    "description_texts": {
+      "en": "While you're downed, you have a 50% chance to revive with 1 HP at the end of each round and cure a random injury.",
+      "zh": "倒地期间，每轮结束都有50%的几率以1点生命复活，同时随机治好1处伤残。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 202,
+    "sets": [
+      "Guppy"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_STRAYCOLLAR_NAME",
+    "desc_key": "ITEM_STRAYCOLLAR_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "butch_job_chapter",
+        "chapter": "butch_moon",
+        "chapter_name_key": "AREA_NAME_MOON",
+        "chapter_name_texts": {
+          "en": "The Moon",
+          "zh": "月球"
+        }
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "MagesAmulet",
+    "item_name": "Mage's Amulet",
+    "item_name_texts": {
+      "en": "Mage's Amulet",
+      "zh": "法师护符"
+    },
+    "description": "When you end your turn, if you cast exactly 1 spell, double cast your next spell.",
+    "description_texts": {
+      "en": "When you end your turn, if you cast exactly 1 spell, double cast your next spell.",
+      "zh": "你的回合结束时，如果这个回合施放了刚好1个法术，那么下面1个法术会施放2次。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 204,
+    "sets": [
+      "Mage"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_MAGEAMULET_NAME",
+    "desc_key": "ITEM_MAGEAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Mage",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ThiefsAmulet",
+    "item_name": "Thief's Amulet",
+    "item_name_texts": {
+      "en": "Thief's Amulet",
+      "zh": "盗贼护符"
+    },
+    "description": "When you collect a coin pickup, refresh your movement action.\n1-2 extra coins spawn in each battle.",
+    "description_texts": {
+      "en": "When you collect a coin pickup, refresh your movement action.\n1-2 extra coins spawn in each battle.",
+      "zh": "你捡起钱时，你的移动行动刷新。\n每场战斗会额外出现1到2块钱。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 205,
+    "sets": [
+      "Thief"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_THIEFAMULET_NAME",
+    "desc_key": "ITEM_THIEFAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Thief",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "TanksAmulet",
+    "item_name": "Tank's Amulet",
+    "item_name_texts": {
+      "en": "Tank's Amulet",
+      "zh": "坦克护符"
+    },
+    "description": "Your movement action is a jump. Landing on a unit deals damage and displaces it.",
+    "description_texts": {
+      "en": "Your movement action is a jump. Landing on a unit deals damage and displaces it.",
+      "zh": "你的移动行动变成跳跃。落在单位身上会造成伤害并把它挤开。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 206,
+    "sets": [
+      "Tank"
+    ],
+    "stats": {
+      "spd": 4
+    },
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_TANKAMULET_NAME",
+    "desc_key": "ITEM_TANKAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Tank",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "FightersAmulet",
+    "item_name": "Fighter's Amulet",
+    "item_name_texts": {
+      "en": "Fighter's Amulet",
+      "zh": "战士护符"
+    },
+    "description": "Your spells cost 3 mana to cast, but each can only be cast once per turn.",
+    "description_texts": {
+      "en": "Your spells cost 3 mana to cast, but each can only be cast once per turn.",
+      "zh": "你的法术耗费3点魔能，但每个法术每个回合只能施放1次。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 207,
+    "sets": [
+      "Fighter"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_FIGHTERAMULET_NAME",
+    "desc_key": "ITEM_FIGHTERAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Fighter",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "HuntersAmulet",
+    "item_name": "Hunter's Amulet",
+    "item_name_texts": {
+      "en": "Hunter's Amulet",
+      "zh": "猎手护符"
+    },
+    "description": "The first time you kill a unit each turn, gain 5 mana.",
+    "description_texts": {
+      "en": "The first time you kill a unit each turn, gain 5 mana.",
+      "zh": "每个回合你第一次击杀单位时，获得5点魔能。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 208,
+    "sets": [
+      "Hunter"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_HUNTERAMULET_NAME",
+    "desc_key": "ITEM_HUNTERAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Hunter",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ClericsAmulet",
+    "item_name": "Cleric's Amulet",
+    "item_name_texts": {
+      "en": "Cleric's Amulet",
+      "zh": "牧师护符"
+    },
+    "description": "When you pick up a non-coin pickup, allies gain the same effects.",
+    "description_texts": {
+      "en": "When you pick up a non-coin pickup, allies gain the same effects.",
+      "zh": "如果你捡起的物品不是钱，友方就获得同样的效果。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 209,
+    "sets": [
+      "Cleric"
+    ],
+    "stats": {
+      "spd": 2
+    },
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_CLERICAMULET_NAME",
+    "desc_key": "ITEM_CLERICAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Medic",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ButchersAmulet",
+    "item_name": "Butcher's Amulet",
+    "item_name_texts": {
+      "en": "Butcher's Amulet",
+      "zh": "屠户护符"
+    },
+    "description": "You can heal over your max HP.\nExcess HP is lost between battles.",
+    "description_texts": {
+      "en": "You can heal over your max HP.\nExcess HP is lost between battles.",
+      "zh": "生命恢复可以超出上限。\n超出上限的生命会在战斗结束后消失。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 210,
+    "sets": [
+      "Butcher"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_BUTCHERAMULET_NAME",
+    "desc_key": "ITEM_BUTCHERAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Butcher",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "PsychicsAmulet",
+    "item_name": "Psychic's Amulet",
+    "item_name_texts": {
+      "en": "Psychic's Amulet",
+      "zh": "灵能护符"
+    },
+    "description": "After every sixth spell you cast, gain All Stats Up and +1 Magic Damage.",
+    "description_texts": {
+      "en": "After every sixth spell you cast, gain All Stats Up and +1 Magic Damage.",
+      "zh": "每当你施放了6次法术，所有属性提升，同时魔法伤害+1。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 211,
+    "sets": [
+      "Psychic"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_PSYCHICAMULET_NAME",
+    "desc_key": "ITEM_PSYCHICAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Psychic",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "TinkerersAmulet",
+    "item_name": "Tinkerer's Amulet",
+    "item_name_texts": {
+      "en": "Tinkerer's Amulet",
+      "zh": "工匠护符"
+    },
+    "description": "Your other equipment passive effects are doubled.",
+    "description_texts": {
+      "en": "Your other equipment passive effects are doubled.",
+      "zh": "你其他装备的被动效果翻倍。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 212,
+    "sets": [
+      "Tinkerer"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_TINKERERAMULET_NAME",
+    "desc_key": "ITEM_TINKERERAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "description_notes": "(this tooltip is slightly different from the ability its based on as it includes the word \"other\")",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Tinkerer",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "MonksAmulet",
+    "item_name": "Monk's Amulet",
+    "item_name_texts": {
+      "en": "Monk's Amulet",
+      "zh": "武僧护符"
+    },
+    "description": "When you deal damage to another unit, gain +1 [img:str] and +2 [img:dex] until the end of the turn.",
+    "description_texts": {
+      "en": "When you deal damage to another unit, gain +1 [img:str] and +2 [img:dex] until the end of the turn.",
+      "zh": "你对另一个单位造成伤害后，这个回合结束之前，[img:str]+1，[img:dex]+2。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 214,
+    "sets": [
+      "Monk"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_MONKAMULET_NAME",
+    "desc_key": "ITEM_MONKAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Monk",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "DruidsAmulet",
+    "item_name": "Druid's Amulet",
+    "item_name_texts": {
+      "en": "Druid's Amulet",
+      "zh": "德鲁伊护符"
+    },
+    "description": "Familiars you spawn attack a random enemy within their range when they are spawned.",
+    "description_texts": {
+      "en": "Familiars you spawn attack a random enemy within their range when they are spawned.",
+      "zh": "你召唤的跟班在生成时会随机攻击范围内的1个敌人。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 213,
+    "sets": [
+      "Druid"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_DRUIDAMULET_NAME",
+    "desc_key": "ITEM_DRUIDAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Druid",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "NecromancersAmulet",
+    "item_name": "Necromancer's Amulet",
+    "item_name_texts": {
+      "en": "Necromancer's Amulet",
+      "zh": "死灵法师的护符"
+    },
+    "description": "Your basic attack deals 0 damage but its status and hit effects are tripled.",
+    "description_texts": {
+      "en": "Your basic attack deals 0 damage but its status and hit effects are tripled.",
+      "zh": "你的普通攻击造成0点伤害，但它施加的状态和命中效果增强2倍。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 215,
+    "sets": [
+      "Necromancer"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_NECROMANCERAMULET_NAME",
+    "desc_key": "ITEM_NECROMANCERAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Necromancer",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "EmptyAmulet",
+    "item_name": "Empty Amulet",
+    "item_name_texts": {
+      "en": "Empty Amulet",
+      "zh": "空白护符"
+    },
+    "description": "Actions with a once per battle restriction can be cast once per turn instead.",
+    "description_texts": {
+      "en": "Actions with a once per battle restriction can be cast once per turn instead.",
+      "zh": "如果一个行动原本每场战斗可以用1次，现在改为每个回合能用1次。"
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 216,
+    "sets": [
+      "Collarless"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_COLLARLESSAMULET_NAME",
+    "desc_key": "ITEM_COLLARLESSAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Colorless",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "JestersAmulet",
+    "item_name": "Jester's Amulet",
+    "item_name_texts": {
+      "en": "Jester's Amulet",
+      "zh": "小丑护符"
+    },
+    "description": "",
+    "description_texts": {
+      "en": "",
+      "zh": ""
+    },
+    "kind": "neck",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 217,
+    "sets": [
+      "Jester"
+    ],
+    "stats": {
+      "lck": 21
+    },
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_JESTERAMULET_NAME",
+    "desc_key": "ITEM_JESTERAMULET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_neck_items.gon",
+    "description_notes": "intentional blank (ability is Super Luck which is stats only)",
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Jester",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ButchsDoll",
+    "item_name": "Butch's Doll",
+    "item_name_texts": {
+      "en": "Butch's Doll",
+      "zh": "布奇的娃娃"
+    },
+    "description": "",
+    "description_texts": {
+      "en": "",
+      "zh": ""
+    },
+    "kind": "trinket",
+    "rarity": "rare",
+    "is_consumable": false,
+    "frame": 304,
+    "sets": [
+      "Butch"
+    ],
+    "stats": {
+      "str": 2,
+      "dex": 2,
+      "int": -1,
+      "con": 2,
+      "cha": -3,
+      "spd": 2
+    },
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_BUTCHSDOLL_NAME",
+    "desc_key": "ITEM_BUTCHSDOLL_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_trinkets.gon",
+    "description_notes": "intentional blank",
+    "unlock_requirements": [
+      {
+        "type": "butch_job_completion",
+        "required_difficulty": 0
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ButchsDNA",
+    "item_name": "Butch's DNA",
+    "item_name_texts": {
+      "en": "Butch's DNA",
+      "zh": "布奇的DNA"
+    },
+    "description": "Summon a Butch at the start of each battle.",
+    "description_texts": {
+      "en": "Summon a Butch at the start of each battle.",
+      "zh": "每场战斗开始时，召唤1个布奇。"
+    },
+    "kind": "trinket",
+    "rarity": "rare",
+    "is_consumable": false,
+    "frame": 303,
+    "sets": [
+      "Butch"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_BUTCHSDNA_NAME",
+    "desc_key": "ITEM_BUTCHSDNA_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_trinkets.gon",
+    "unlock_requirements": [
+      {
+        "type": "butch_job_streak",
+        "act": 3,
+        "streak": 5
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "StrayPaw",
+    "item_name": "Stray Paw",
+    "item_name_texts": {
+      "en": "Stray Paw",
+      "zh": "流浪猫的爪子"
+    },
+    "description": "Use: Permanently lose -1 [img:con] and gain +10 [img:shield]",
+    "description_texts": {
+      "en": "Use: Permanently lose -1 [img:con] and gain +10 [img:shield]",
+      "zh": "使用：[img:con]永久-1，同时[img:shield]+10。"
+    },
+    "kind": "trinket",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 302,
+    "sets": [
+      "Guppy"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_STRAYPAW_NAME",
+    "desc_key": "ITEM_STRAYPAW_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_trinkets.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "tk_StrayPaw"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "butch_job_chapter",
+        "chapter": "butch_jurassic",
+        "chapter_name_key": "AREA_NAME_JURASSIC",
+        "chapter_name_texts": {
+          "en": "The Jurassic",
+          "zh": "侏罗纪"
+        }
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "StrayEyeball",
+    "item_name": "Stray Eyeball",
+    "item_name_texts": {
+      "en": "Stray Eyeball",
+      "zh": "流浪猫的眼球"
+    },
+    "description": "You can see EVERYTHING. Line of sight restrictions are ignored.",
+    "description_texts": {
+      "en": "You can see EVERYTHING. Line of sight restrictions are ignored.",
+      "zh": "你能看到一切，无视所有视线限制。"
+    },
+    "kind": "trinket",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 301,
+    "sets": [
+      "Guppy"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_STRAYEYEBALL_NAME",
+    "desc_key": "ITEM_STRAYEYEBALL_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_trinkets.gon",
+    "unlock_requirements": [
+      {
+        "type": "butch_job_chapter",
+        "chapter": "butch_core",
+        "chapter_name_key": "AREA_NAME_CORE",
+        "chapter_name_texts": {
+          "en": "The Core",
+          "zh": "地核"
+        }
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "MagesPoppet",
+    "item_name": "Mage's Poppet",
+    "item_name_texts": {
+      "en": "Mage's Poppet",
+      "zh": "法师魔偶"
+    },
+    "description": "Use: Teleport diagonally any distance.",
+    "description_texts": {
+      "en": "Use: Teleport diagonally any distance.",
+      "zh": "使用：沿对角线传送，距离不限。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 259,
+    "sets": [
+      "Mage"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_MAGEPOPPET_NAME",
+    "desc_key": "ITEM_MAGEPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_MageWarp"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Mage",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ThiefsPoppet",
+    "item_name": "Thief's Poppet",
+    "item_name_texts": {
+      "en": "Thief's Poppet",
+      "zh": "盗贼魔偶"
+    },
+    "description": "Use: Spawn 2-3 coins on random tiles.",
+    "description_texts": {
+      "en": "Use: Spawn 2-3 coins on random tiles.",
+      "zh": "使用：随机在方格上生成2到3块钱。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 254,
+    "sets": [
+      "Thief"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_THIEFPOPPET_NAME",
+    "desc_key": "ITEM_THIEFPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_EagleEye"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Thief",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "TanksPoppet",
+    "item_name": "Tank's Poppet",
+    "item_name_texts": {
+      "en": "Tank's Poppet",
+      "zh": "坦克魔偶"
+    },
+    "description": "Use: Throw an adjacent unit to an open tile.",
+    "description_texts": {
+      "en": "Use: Throw an adjacent unit to an open tile.",
+      "zh": "使用：把前后左右相邻的1个单位扔到空格。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 255,
+    "sets": [
+      "Tank"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_TANKPOPPET_NAME",
+    "desc_key": "ITEM_TANKPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_Toss"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Tank",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "FightersPoppet",
+    "item_name": "Fighter's Poppet",
+    "item_name_texts": {
+      "en": "Fighter's Poppet",
+      "zh": "战士魔偶"
+    },
+    "description": "Use: Take damage equal to your [img:int].\nThe next spell you cast this turn is free.",
+    "description_texts": {
+      "en": "Use: Take damage equal to your [img:int].\nThe next spell you cast this turn is free.",
+      "zh": "使用：你有多少[img:int]，就受到多少伤害。\n你这个回合下一次施放法术免费。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 256,
+    "sets": [
+      "Fighter"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_FIGHTERPOPPET_NAME",
+    "desc_key": "ITEM_FIGHTERPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_ThinkTooHard"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Fighter",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "HuntersPoppet",
+    "item_name": "Hunter's Poppet",
+    "item_name_texts": {
+      "en": "Hunter's Poppet",
+      "zh": "猎手魔偶"
+    },
+    "description": "Use: Collect an adjacent pickup and gain +1 Bonus Attack instead of its normal effects.",
+    "description_texts": {
+      "en": "Use: Collect an adjacent pickup and gain +1 Bonus Attack instead of its normal effects.",
+      "zh": "使用：捡起前后左右相邻的1件可以捡起的物品，不会触发它的原有效果，而是获得1次奖励攻击。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 258,
+    "sets": [
+      "Hunter"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_HUNTERPOPPET_NAME",
+    "desc_key": "ITEM_HUNTERPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_CraftArrow"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Hunter",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ClericsPoppet",
+    "item_name": "Cleric's Poppet",
+    "item_name_texts": {
+      "en": "Cleric's Poppet",
+      "zh": "牧师魔偶"
+    },
+    "description": "Use: Jump to an open tile next to an ally.",
+    "description_texts": {
+      "en": "Use: Jump to an open tile next to an ally.",
+      "zh": "使用：跳到友方旁边的空方格。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 257,
+    "sets": [
+      "Cleric"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_CLERICPOPPET_NAME",
+    "desc_key": "ITEM_CLERICPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_BuddyUp"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Medic",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ButchersPoppet",
+    "item_name": "Butcher's Poppet",
+    "item_name_texts": {
+      "en": "Butcher's Poppet",
+      "zh": "屠户魔偶"
+    },
+    "description": "Use: Take 2 damage.\nSummon a Rot Fly.",
+    "description_texts": {
+      "en": "Use: Take 2 damage.\nSummon a Rot Fly.",
+      "zh": "使用：受到2点伤害。\n召唤1个腐烂苍蝇。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 260,
+    "sets": [
+      "Butcher"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_BUTCHERPOPPET_NAME",
+    "desc_key": "ITEM_BUTCHERPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_Cough"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Butcher",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "PsychicsPoppet",
+    "item_name": "Psychic's Poppet",
+    "item_name_texts": {
+      "en": "Psychic's Poppet",
+      "zh": "灵能士魔偶"
+    },
+    "description": "Use: Push a unit within your line of sight away from you 10 tiles.",
+    "description_texts": {
+      "en": "Use: Push a unit within your line of sight away from you 10 tiles.",
+      "zh": "使用：把你视线内的1个单位推开10格。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 265,
+    "sets": [
+      "Psychic"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_PSYCHICPOPPET_NAME",
+    "desc_key": "ITEM_PSYCHICPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_Telekinesis"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Psychic",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "TinkerersPoppet",
+    "item_name": "Tinkerer's Poppet",
+    "item_name_texts": {
+      "en": "Tinkerer's Poppet",
+      "zh": "工匠魔偶"
+    },
+    "description": "Use: Fully heal a familiar and give it All Stats Up.",
+    "description_texts": {
+      "en": "Use: Fully heal a familiar and give it All Stats Up.",
+      "zh": "使用：令1个跟班完全恢复生命，同时令它所有属性提升。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 264,
+    "sets": [
+      "Tinkerer"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_TINKERERPOPPET_NAME",
+    "desc_key": "ITEM_TINKERERPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_Upgrade"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Tinkerer",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "MonksPoppet",
+    "item_name": "Monk's Poppet",
+    "item_name_texts": {
+      "en": "Monk's Poppet",
+      "zh": "武僧魔偶"
+    },
+    "description": "Use: Jump to a tile. Bounce off any unit you land on, damaging it.",
+    "description_texts": {
+      "en": "Use: Jump to a tile. Bounce off any unit you land on, damaging it.",
+      "zh": "使用：跳到其他方格。如果落点有单位，那么被它弹开，但对它造成伤害。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 262,
+    "sets": [
+      "Monk"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_MONKPOPPET_NAME",
+    "desc_key": "ITEM_MONKPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_Pogo"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Monk",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "DruidsPoppet",
+    "item_name": "Druid's Poppet",
+    "item_name_texts": {
+      "en": "Druid's Poppet",
+      "zh": "德鲁伊魔偶"
+    },
+    "description": "Use: Teleport an ally to you.",
+    "description_texts": {
+      "en": "Use: Teleport an ally to you.",
+      "zh": "使用：把1个友方传送到你身边。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 261,
+    "sets": [
+      "Druid"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_DRUIDPOPPET_NAME",
+    "desc_key": "ITEM_DRUIDPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_PullToSafety"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Druid",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "NecromancersPoppet",
+    "item_name": "Necromancer's Poppet",
+    "item_name_texts": {
+      "en": "Necromancer's Poppet",
+      "zh": "死灵法师魔偶"
+    },
+    "description": "Use: Destroy an adjacent body. The next spell you cast costs 0 mana.",
+    "description_texts": {
+      "en": "Use: Destroy an adjacent body. The next spell you cast costs 0 mana.",
+      "zh": "使用：摧毁前后左右相邻的1具尸体。你接下来施放的1个法术耗费0点魔能。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 263,
+    "sets": [
+      "Necromancer"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_NECROMANCERPOPPET_NAME",
+    "desc_key": "ITEM_NECROMANCERPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_SoulSuck"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Necromancer",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "BlankPoppet",
+    "item_name": "Blank Poppet",
+    "item_name_texts": {
+      "en": "Blank Poppet",
+      "zh": "空白魔偶"
+    },
+    "description": "Use: Exchange your movement action for an additional basic attack, and vice versa.",
+    "description_texts": {
+      "en": "Use: Exchange your movement action for an additional basic attack, and vice versa.",
+      "zh": "使用：将移动行动换成额外的普通攻击，或将普通攻击换成额外的移动行动。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 266,
+    "sets": [
+      "Collarless"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_COLLARLESSPOPPET_NAME",
+    "desc_key": "ITEM_COLLARLESSPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_Interchange"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Colorless",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "JestersPoppet",
+    "item_name": "Jester's Poppet",
+    "item_name_texts": {
+      "en": "Jester's Poppet",
+      "zh": "小丑魔偶"
+    },
+    "description": "Use: Deals a random amount of damage. Requires line of sight.",
+    "description_texts": {
+      "en": "Use: Deals a random amount of damage. Requires line of sight.",
+      "zh": "使用：造成伤害，数值随机。需要有视线。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 267,
+    "sets": [
+      "Jester"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_JESTERPOPPET_NAME",
+    "desc_key": "ITEM_JESTERPOPPET_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_RNGCannon"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "complete_checklist_with_class",
+        "class": "Jester",
+        "checklist_prefix": "butch_",
+        "required_difficulty": 1
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ButchsBlade",
+    "item_name": "Butch's Blade",
+    "item_name_texts": {
+      "en": "Butch's Blade",
+      "zh": "布奇的刀"
+    },
+    "description": "Use: A straight ranged attack that inflicts Bruise 2 and Bleed 3.",
+    "description_texts": {
+      "en": "Use: A straight ranged attack that inflicts Bruise 2 and Bleed 3.",
+      "zh": "使用：直线远程攻击，施加2层【瘀伤】和3层【出血】。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 252,
+    "sets": [
+      "Butch"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_BUTCHSBLADE_NAME",
+    "desc_key": "ITEM_BUTCHSBLADE_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_ButchsBlade"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "butch_job_streak",
+        "act": 2,
+        "streak": 5
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "ButchsKitten",
+    "item_name": "Butch's Kitten",
+    "item_name_texts": {
+      "en": "Butch's Kitten",
+      "zh": "布奇的小猫"
+    },
+    "description": "Use: Consume an adjacent enemy unit. Can't consume bosses or large units.",
+    "description_texts": {
+      "en": "Use: Consume an adjacent enemy unit. Can't consume bosses or large units.",
+      "zh": "使用：吃掉前后左右相邻的1个敌方单位。头目和大型单位不能吃。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 253,
+    "sets": [
+      "Butch"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_BUTCHSKITTEN_NAME",
+    "desc_key": "ITEM_BUTCHSKITTEN_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_ButchsKitten"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "butch_job_streak",
+        "act": 3,
+        "streak": 3
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "StrayBladder",
+    "item_name": "Stray Bladder",
+    "item_name_texts": {
+      "en": "Stray Bladder",
+      "zh": "流浪猫的膀胱"
+    },
+    "description": "Use: Infinite ranged attack that deals 1 damage.",
+    "description_texts": {
+      "en": "Use: Infinite ranged attack that deals 1 damage.",
+      "zh": "使用：远程攻击，范围无限，造成1点伤害。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 249,
+    "sets": [
+      "Guppy"
+    ],
+    "stats": null,
+    "durability": null,
+    "aux": null,
+    "name_key": "ITEM_STRAYBLADDER_NAME",
+    "desc_key": "ITEM_STRAYBLADDER_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_StrayBladder"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "butch_job_chapter",
+        "chapter": "butch_meatworld",
+        "chapter_name_key": "AREA_NAME_MEATWORLD",
+        "chapter_name_texts": {
+          "en": "The Throbbing Domain",
+          "zh": "搏动之地"
+        }
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "StrayHead",
+    "item_name": "Stray Head",
+    "item_name_texts": {
+      "en": "Stray Head",
+      "zh": "流浪猫的头"
+    },
+    "description": "Use: Spawn 2 Charmed Flies. Gain +1 use whenever a familiar dies.\nAllied flies stay with you between battles.",
+    "description_texts": {
+      "en": "Use: Spawn 2 Charmed Flies. Gain +1 use whenever a familiar dies.\nAllied flies stay with you between battles.",
+      "zh": "使用：产生2个【洗脑】的苍蝇。每当有跟班死亡，使用次数就+1。\n友方苍蝇会跟着你参加后面的战斗。"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 250,
+    "sets": [
+      "Guppy"
+    ],
+    "stats": null,
+    "durability": "0",
+    "aux": null,
+    "name_key": "ITEM_STRAYHEAD_NAME",
+    "desc_key": "ITEM_STRAYHEAD_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_StrayHead"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "butch_job_chapter",
+        "chapter": "butch_theend",
+        "chapter_name_key": "AREA_NAME_THEEND",
+        "chapter_name_texts": {
+          "en": "The End",
+          "zh": "终结"
+        }
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
+  },
+  {
+    "item_code": "Stray",
+    "item_name": "Stray",
+    "item_name_texts": {
+      "en": "Stray",
+      "zh": "流浪猫"
+    },
+    "description": "Use: Spawn a Guppy familiar.\n[s:.7](Usable once per battle.)[/s]",
+    "description_texts": {
+      "en": "Use: Spawn a Guppy familiar.\n[s:.7](Usable once per battle.)[/s]",
+      "zh": "使用：产生1个跟班嗝屁猫。\n[s:.7]（每场战斗可以用1次）[/s]"
+    },
+    "kind": "weapon",
+    "rarity": "very_rare",
+    "is_consumable": false,
+    "frame": 251,
+    "sets": [
+      "Guppy"
+    ],
+    "stats": null,
+    "durability": "9",
+    "aux": null,
+    "name_key": "ITEM_STRAY_NAME",
+    "desc_key": "ITEM_STRAY_DESC",
+    "cursed": false,
+    "source_file": "data2/items/new_weapons.gon",
+    "refs": [
+      {
+        "type": "ability",
+        "code": "wp_SummonGuppy"
+      }
+    ],
+    "unlock_requirements": [
+      {
+        "type": "butch_job_chapter",
+        "chapter": "butch_endoftime",
+        "chapter_name_key": "AREA_NAME_ENDOFTIME",
+        "chapter_name_texts": {
+          "en": "The Infinite",
+          "zh": "无限世界"
+        }
+      }
+    ],
+    "item_pools": [
+      {
+        "tag": "general/general",
+        "tag_texts": {
+          "en": "general/general",
+          "zh": "通用/general"
+        }
+      },
+      {
+        "tag": "general/weapon",
+        "tag_texts": {
+          "en": "general/weapon",
+          "zh": "通用/武器"
+        }
+      }
+    ]
   },
   {
     "item_code": "Tapeworm",
@@ -27178,10 +29695,10 @@
       "en": "Bean Parasite",
       "zh": "寄生豆子"
     },
-    "description": "Confusion 99.",
+    "description": "Confusion 5.",
     "description_texts": {
-      "en": "Confusion 99.",
-      "zh": "99层【混乱】。"
+      "en": "Confusion 5.",
+      "zh": "5层【混乱】。"
     },
     "kind": "head",
     "rarity": null,
@@ -27219,7 +29736,7 @@
     "description": "30% chance to gain +2 [img:spd] and become AI controlled at the start of your turn.",
     "description_texts": {
       "en": "30% chance to gain +2 [img:spd] and become AI controlled at the start of your turn.",
-      "zh": "你的回合开始时，有30%的几率[img:spd]+2，同时变成AI控制。"
+      "zh": "你的回合开始时，有30%的几率 [img:spd]+2，同时变成AI控制。"
     },
     "kind": "head",
     "rarity": null,
@@ -27255,7 +29772,7 @@
     "description": "Brace {aux}.\nGain -1 [img:int] at the end of each battle, permanently.\nThis gains +2 [img:shield] and +1 Brace at the end of each battle. \nIf your [img:int] is 0 or less, you are uncontrollable.",
     "description_texts": {
       "en": "Brace {aux}.\nGain -1 [img:int] at the end of each battle, permanently.\nThis gains +2 [img:shield] and +1 Brace at the end of each battle. \nIf your [img:int] is 0 or less, you are uncontrollable.",
-      "zh": "{aux}层【招架】。\n每场战斗结束时，永久[img:int]-1。\n每场战斗结束时，这个东西[img:shield]+2、【招架】+1。\n如果你的[img:int]不高于0，那么你不受控制。"
+      "zh": "{aux}层【招架】。\n每场战斗结束时，永久 [img:int]-1。\n每场战斗结束时，这个东西 [img:shield]+2、【招架】+1。\n如果你的 [img:int]不高于0，那么你不受控制。"
     },
     "kind": "head",
     "rarity": null,
@@ -27288,10 +29805,10 @@
       "en": "Malaria",
       "zh": "疟疾"
     },
-    "description": "At the end of each battle, all your [img:con] is permanently reduced by 1.\nSpawn 2 Charmed Fly Swarms when you're downed.\nIf your [img:con] is 0 or less, start each battle downed.",
+    "description": "At the end of each battle, all your [img:con] is permanently reduced by 1.\nSpawn 2 Charmed Fly Swarms when you're downed.\nIf your [img:con] is 0 or less, start each battle downed.\nYou can no longer level up.",
     "description_texts": {
-      "en": "At the end of each battle, all your [img:con] is permanently reduced by 1.\nSpawn 2 Charmed Fly Swarms when you're downed.\nIf your [img:con] is 0 or less, start each battle downed.",
-      "zh": "每场战斗结束时，你的[img:con]永久-1。\n你倒地时，生成2群【洗脑】的苍蝇。\n如果你的[img:con]不高于0，那么你每场战斗开始时都会倒地。"
+      "en": "At the end of each battle, all your [img:con] is permanently reduced by 1.\nSpawn 2 Charmed Fly Swarms when you're downed.\nIf your [img:con] is 0 or less, start each battle downed.\nYou can no longer level up.",
+      "zh": "每场战斗结束时，你的 [img:con]永久-1。\n你倒地时，生成2群【洗脑】的苍蝇。\n如果你的 [img:con]不高于0，那么你每场战斗开始时都会倒地。\n你不能升级了。"
     },
     "kind": "head",
     "rarity": null,
@@ -27565,7 +30082,7 @@
     "description": "Units that contact you get knocked back 5 tiles.",
     "description_texts": {
       "en": "Units that contact you get knocked back 5 tiles.",
-      "zh": "单位接触你时会被击退5格。"
+      "zh": "单位接触你时，会被击退5格。"
     },
     "kind": "trinket",
     "rarity": null,
@@ -27637,7 +30154,7 @@
     "description": "Your passives are duplicated during battle.\nYour spells cost +2 mana and can only be used once per turn.",
     "description_texts": {
       "en": "Your passives are duplicated during battle.\nYour spells cost +2 mana and can only be used once per turn.",
-      "zh": "战斗期间，你的被动会成对出现。\n你法术的魔能耗费+2，而且每个回合只能用一次。"
+      "zh": "战斗期间，你的被动能力都会复制一份。\n你法术的魔能耗费+2，而且每个法术每回合只能用1次。"
     },
     "kind": "head",
     "rarity": null,
@@ -27662,7 +30179,7 @@
     "description": "Your spells cost -2 mana and the first one you cast each turn is double cast.\nYour basic attack is Poke and your movement range is 1.",
     "description_texts": {
       "en": "Your spells cost -2 mana and the first one you cast each turn is double cast.\nYour basic attack is Poke and your movement range is 1.",
-      "zh": "你法术的魔能耗费-2，而且你每个回合第一次施放的法术会施放两次。\n你的普通攻击变成“我戳”，移动范围变成1。"
+      "zh": "你法术的魔能耗费-2，而且你每个回合第一次施放的法术会施放2次。\n你的普通攻击变成“我戳”，移动范围变成1。"
     },
     "kind": "face",
     "rarity": null,
@@ -27836,7 +30353,7 @@
     "description": "Use: A melee attack. If this weapon damages an allied cat, gain one of their spells at random in your bonus ability slot.\nIf this weapon downs an ally it becomes Charged for the rest of the battle.",
     "description_texts": {
       "en": "Use: A melee attack. If this weapon damages an allied cat, gain one of their spells at random in your bonus ability slot.\nIf this weapon downs an ally it becomes Charged for the rest of the battle.",
-      "zh": "使用：近身攻击。如果这个武器伤害到友方猫咪，那么你的奖励能力会随机获得对方的1个法术。\n如果这个武器击倒友方，那么本场战斗期间它会处于【蓄能】状态。"
+      "zh": "使用：近身攻击。如果这个武器伤害到友方猫咪，那么你的奖励能力栏位会随机获得对方的1个法术。\n如果这个武器击倒友方，那么本场战斗期间它会处于【蓄能】状态。"
     },
     "kind": "weapon",
     "rarity": null,
@@ -27867,7 +30384,7 @@
     "description": "Use: A melee attack with Lifesteal. If this weapon damages an allied cat, gain one of their spells at random in your bonus ability slot.\nLoses its charge at the end of the battle.",
     "description_texts": {
       "en": "Use: A melee attack with Lifesteal. If this weapon damages an allied cat, gain one of their spells at random in your bonus ability slot.\nLoses its charge at the end of the battle.",
-      "zh": "使用：近身攻击，附带【吸血】。如果这个武器伤害到友方猫咪，那么你的奖励能力会随机获得对方的1个法术。\n本场战斗结束时，失去蓄能。"
+      "zh": "使用：近身攻击，附带【吸血】。如果这个武器伤害到友方猫咪，那么你的奖励能力栏位会随机获得对方的1个法术。\n本场战斗结束时，失去蓄能。"
     },
     "kind": "weapon",
     "rarity": null,
@@ -28485,7 +31002,7 @@
     "description": "Your basic attack inflicts Mana Leech 1.",
     "description_texts": {
       "en": "Your basic attack inflicts Mana Leech 1.",
-      "zh": "你的普通攻击会施加1层【魔能吸取】。"
+      "zh": "你的普通攻击会施加1层【魔能水蛭】。"
     },
     "kind": "trinket",
     "rarity": "uncommon",
@@ -28649,7 +31166,7 @@
     "description": "Take your turn earlier.",
     "description_texts": {
       "en": "Take your turn earlier.",
-      "zh": "你的行动次序提前。"
+      "zh": "你的回合提前。"
     },
     "kind": "trinket",
     "rarity": "uncommon",
@@ -29168,7 +31685,7 @@
     "description": "Use: Jump in an L shape.",
     "description_texts": {
       "en": "Use: Jump in an L shape.",
-      "zh": "使用：按“日”字的对角线斜跳两格。"
+      "zh": "使用：按“日”字的对角线斜跳。"
     },
     "kind": "trinket",
     "rarity": "uncommon",
@@ -29288,7 +31805,7 @@
     "description": "Familiars you spawn gain +2 [img:shield].",
     "description_texts": {
       "en": "Familiars you spawn gain +2 [img:shield].",
-      "zh": "你召唤的跟班[img:shield]+2。"
+      "zh": "你召唤的跟班 [img:shield]+2。"
     },
     "kind": "trinket",
     "rarity": "uncommon",
@@ -30431,7 +32948,7 @@
     "description": "33% chance to gain +1 [img:divineshield] each time you take damage.",
     "description_texts": {
       "en": "33% chance to gain +1 [img:divineshield] each time you take damage.",
-      "zh": "你每次受到伤害时，有33%的几率[img:divineshield]+1。"
+      "zh": "你每次受到伤害时，有33%的几率 [img:divineshield]+1。"
     },
     "kind": "trinket",
     "rarity": "rare",
@@ -30848,7 +33365,7 @@
     "description": "Use: Heal 2 HP, gain 2 mana and +1 [img:shield].\n[s:.7](Usable once per battle.)[/s]",
     "description_texts": {
       "en": "Use: Heal 2 HP, gain 2 mana and +1 [img:shield].\n[s:.7](Usable once per battle.)[/s]",
-      "zh": "使用：恢复2点生命，魔能+2，同时[img:shield]+1。\n[s:.7]（每场战斗可以用1次）[/s]"
+      "zh": "使用：恢复2点生命，魔能+2，同时 [img:shield]+1。\n[s:.7]（每场战斗可以用1次）[/s]"
     },
     "kind": "trinket",
     "rarity": "uncommon",
@@ -30968,7 +33485,7 @@
     "description": "Use: Take 5 damage and gain +2 [img:str] and +2 [img:dex].",
     "description_texts": {
       "en": "Use: Take 5 damage and gain +2 [img:str] and +2 [img:dex].",
-      "zh": "使用：受到5点伤害，同时[img:str]+2、[img:dex]+2。"
+      "zh": "使用：受到5点伤害，同时 [img:str]+2、[img:dex]+2。"
     },
     "kind": "trinket",
     "rarity": "rare",
@@ -31502,7 +34019,7 @@
     "description": "Your projectiles bounce to another enemy within 2 tiles.",
     "description_texts": {
       "en": "Your projectiles bounce to another enemy within 2 tiles.",
-      "zh": "你的投射物会弹到2格之内的另一个敌人身上。"
+      "zh": "你的投射物命中之后会弹向2格之内的另一个敌人身上。"
     },
     "kind": "trinket",
     "rarity": "rare",
@@ -32091,7 +34608,7 @@
     "description": "+1 Damage. Emit 2 Sparkles when you use your basic attack.",
     "description_texts": {
       "en": "+1 Damage. Emit 2 Sparkles when you use your basic attack.",
-      "zh": "伤害+1。你使用普通攻击时会放出2道【闪光】。"
+      "zh": "伤害+1。你使用普通攻击时，会放出2道【闪光】。"
     },
     "kind": "trinket",
     "rarity": "rare",
@@ -33070,7 +35587,7 @@
     "description": "Use: Gain +3 [img:shield] for each empty armor slot you have.\nWhen this breaks, gain +1 [img:con] permanently.",
     "description_texts": {
       "en": "Use: Gain +3 [img:shield] for each empty armor slot you have.\nWhen this breaks, gain +1 [img:con] permanently.",
-      "zh": "使用：你每有1个防具栏位是空的，就[img:shield]+3。\n这件物品损坏时，[img:con]永久+1。"
+      "zh": "使用：你每有1个防具栏位是空的，就 [img:shield]+3。\n这件物品损坏时， [img:con]永久+1。"
     },
     "kind": "trinket",
     "rarity": "rare",
@@ -33374,7 +35891,7 @@
     "item_name": "Broken Mirror",
     "item_name_texts": {
       "en": "Broken Mirror",
-      "zh": "碎镜子"
+      "zh": "破镜子"
     },
     "description": "",
     "description_texts": {
@@ -33539,7 +36056,7 @@
     "description": "+50% chance for an extra bird to spawn at the start of each battle.",
     "description_texts": {
       "en": "+50% chance for an extra bird to spawn at the start of each battle.",
-      "zh": "每场战斗开始时，额外生成1个鸟的几率+50%。"
+      "zh": "每场战斗开始时，额外出现1个鸟的几率+50%。"
     },
     "kind": "trinket",
     "rarity": "uncommon",
@@ -33623,7 +36140,7 @@
     "description": "When your body is destroyed, this item is recovered and permanently gains the ability to summon a ghost copy of you.",
     "description_texts": {
       "en": "When your body is destroyed, this item is recovered and permanently gains the ability to summon a ghost copy of you.",
-      "zh": "你的尸体摧毁时，这个物品会被回收，同时永久获得召唤自己幽灵复制体的能力。"
+      "zh": "你的尸体摧毁时，这个物品会被回收，同时永久获得召唤你的幽灵复制体的能力。"
     },
     "kind": "trinket",
     "rarity": "rare",
@@ -34119,7 +36636,7 @@
     "description": "At the end of each battle, gain -1 to three random stats, then gain a mutation.",
     "description_texts": {
       "en": "At the end of each battle, gain -1 to three random stats, then gain a mutation.",
-      "zh": "每场战斗结束时，随机3项属性分别-1，然后获得1项突变。"
+      "zh": "每场战斗结束时，随机降低3次属性，每次有1项-1，然后获得1项突变。"
     },
     "kind": "trinket",
     "rarity": "rare",
@@ -34335,7 +36852,7 @@
     "description": "While you are at exactly 2 HP, you have +222 [img:lck]",
     "description_texts": {
       "en": "While you are at exactly 2 HP, you have +222 [img:lck]",
-      "zh": "你的生命刚好是2时，你[img:lck]+222。"
+      "zh": "你的生命刚好是2时，你 [img:lck]+222。"
     },
     "kind": "trinket",
     "rarity": "rare",
@@ -34547,7 +37064,7 @@
     "description": "+6 corpse health. Spawn a Charmed Reaper when you are downed.",
     "description_texts": {
       "en": "+6 corpse health. Spawn a Charmed Reaper when you are downed.",
-      "zh": "尸体耐久+6。你倒地时，生成1个【洗脑】的死神。"
+      "zh": "尸体耐久+6。你倒地时，生成1个【洗脑】的讨命鬼。"
     },
     "kind": "trinket",
     "rarity": "very_rare",
@@ -34969,7 +37486,7 @@
     "description": "Any [img:shield] you gain is increased by 4.",
     "description_texts": {
       "en": "Any [img:shield] you gain is increased by 4.",
-      "zh": "你每次获得[img:shield]时，额外获得4点。"
+      "zh": "你每次获得 [img:shield]时，额外获得4点。"
     },
     "kind": "trinket",
     "rarity": "very_rare",
@@ -35204,7 +37721,7 @@
     "description": "Breaks when [img:shield] is depleted.\nBecomes a random piece of furniture when you return home.",
     "description_texts": {
       "en": "Breaks when [img:shield] is depleted.\nBecomes a random piece of furniture when you return home.",
-      "zh": "[img:shield]耗尽时，这个会损坏。\n回到家里时，会随机变成1件家具。"
+      "zh": "[img:shield]耗尽时，这个东西会损坏。\n回到家里时，会随机变成1件家具。"
     },
     "kind": "trinket",
     "rarity": "rare",
@@ -35232,7 +37749,7 @@
     "description": "Breaks when [img:shield] is depleted.\nBecomes a random piece of rare furniture when you return home.",
     "description_texts": {
       "en": "Breaks when [img:shield] is depleted.\nBecomes a random piece of rare furniture when you return home.",
-      "zh": "[img:shield]耗尽时，这个会损坏。\n回到家里时，会随机变成1件稀有的家具。"
+      "zh": "[img:shield]耗尽时，这个东西会损坏。\n回到家里时，会随机变成1件稀有的家具。"
     },
     "kind": "trinket",
     "rarity": "very_rare",
@@ -35481,7 +37998,7 @@
     "description": "Your spells cost -1 mana for each parasite you have equipped.",
     "description_texts": {
       "en": "Your spells cost -1 mana for each parasite you have equipped.",
-      "zh": "你装备了几个寄生体，你法术的魔能耗费就减几。"
+      "zh": "你装备了几个寄生虫，你法术的魔能耗费就减几。"
     },
     "kind": "trinket",
     "rarity": "rare",
@@ -35638,7 +38155,7 @@
     "description": "Use: A wide melee attack.",
     "description_texts": {
       "en": "Use: A wide melee attack.",
-      "zh": "使用：近身范围攻击。"
+      "zh": "使用：近身横扫攻击。"
     },
     "kind": "weapon",
     "rarity": "uncommon",
@@ -35990,7 +38507,7 @@
     "item_name": "Soul Claw",
     "item_name_texts": {
       "en": "Soul Claw",
-      "zh": "灵魂爪"
+      "zh": "魂爪"
     },
     "description": "Use: A melee attack that deals damage equal to the number of uses this has left.\nWhen this weapon kills a unit, it gains +2 uses.",
     "description_texts": {
@@ -37063,7 +39580,7 @@
     "item_name": "Gnarled Claw",
     "item_name_texts": {
       "en": "Gnarled Claw",
-      "zh": "粗糙的爪子"
+      "zh": "扭曲的爪子"
     },
     "description": "Use: A melee attack.\nThis weapon gains +1 damage and +1 use when it gets a kill.\nDamage resets at the end of the adventure.",
     "description_texts": {
@@ -37509,7 +40026,7 @@
     "description": "Use: Fly to a random tile within a target area. If you land on a unit, explode dealing 5 damage in an area (including to yourself).",
     "description_texts": {
       "en": "Use: Fly to a random tile within a target area. If you land on a unit, explode dealing 5 damage in an area (including to yourself).",
-      "zh": "使用：随机飞到目标区域内的一格。如果落在单位身上，那么爆炸，对1片区域（包括你自己）造成5点伤害。"
+      "zh": "使用：随机飞到目标区域内的1个方格。如果落到单位身上，那么爆炸，对自己和1片区域内的单位造成5点伤害。"
     },
     "kind": "weapon",
     "rarity": "rare",
@@ -38342,10 +40859,10 @@
       "en": ".22 Rifle",
       "zh": ".22步枪"
     },
-    "description": "Use: Fire a shot anywhere within your line of sight.",
+    "description": "Use: Fire a shot anywhere.",
     "description_texts": {
-      "en": "Use: Fire a shot anywhere within your line of sight.",
-      "zh": "使用：向你视线之内的任意位置开枪。"
+      "en": "Use: Fire a shot anywhere.",
+      "zh": "使用：向任意位置开枪。"
     },
     "kind": "weapon",
     "rarity": "rare",
@@ -38462,7 +40979,7 @@
     "description": "Use: Gain +1 [img:int] for the rest of the battle.",
     "description_texts": {
       "en": "Use: Gain +1 [img:int] for the rest of the battle.",
-      "zh": "使用：本场战斗期间[img:int]+1。"
+      "zh": "使用：本场战斗期间 [img:int]+1。"
     },
     "kind": "weapon",
     "rarity": "rare",
@@ -40479,7 +42996,7 @@
     "description": "Use: Pull a unit within 3 tiles all the way towards you. Requires line of sight.",
     "description_texts": {
       "en": "Use: Pull a unit within 3 tiles all the way towards you. Requires line of sight.",
-      "zh": "使用：把3格之内的1个单位拉到自己身边。需要它在你的视线内。"
+      "zh": "使用：把3格之内的1个单位拉到自己身边。需要有视线。"
     },
     "kind": "weapon",
     "rarity": "uncommon",
@@ -40681,7 +43198,7 @@
     "description": "Use: A lobbed attack that inflicts Burn 2 and +2 [img:spd].\nPassive: Gain Burn 1 and +2 [img:spd] at the start of each turn.",
     "description_texts": {
       "en": "Use: A lobbed attack that inflicts Burn 2 and +2 [img:spd].\nPassive: Gain Burn 1 and +2 [img:spd] at the start of each turn.",
-      "zh": "使用：抛射攻击，施加2层【灼烧】，同时[img:spd]+2。\n被动：每个回合开始时，你获得1层【灼烧】，[img:spd]+2。"
+      "zh": "使用：抛射攻击，施加2层【灼烧】，同时 [img:spd]+2。\n被动：每个回合开始时，你获得1层【灼烧】，[img:spd]+2。"
     },
     "kind": "weapon",
     "rarity": "rare",
@@ -42044,7 +44561,7 @@
     "item_name": "Puzzle Box",
     "item_name_texts": {
       "en": "Puzzle Box",
-      "zh": "魔方盒子"
+      "zh": "机关魔盒"
     },
     "description": "Use: Shoot hooks in 8 directions that inflict Bleed 1 and pull units towards you.\n[s:.7](Usable once per battle.)[/s]",
     "description_texts": {
@@ -42195,7 +44712,7 @@
     "description": "Use: Cleanse one stack of a random debuff from a unit at melee range. \nPassive: Your heals heal for 1 extra.",
     "description_texts": {
       "en": "Use: Cleanse one stack of a random debuff from a unit at melee range. \nPassive: Your heals heal for 1 extra.",
-      "zh": "使用：随机清除近身范围1个单位身上的1层减益。\n被动：你的治疗效果+1。"
+      "zh": "使用：清除近身范围1个单位身上的1层减益，清除的减益随机。\n被动：你的治疗效果+1。"
     },
     "kind": "weapon",
     "rarity": "uncommon",
@@ -42709,7 +45226,7 @@
     "description": "Use: A melee attack that deals damage equal to half your [img:str] rounded up, inflicts Weakness 1, and gives you +1 [img:str] and +1 HP on hit.",
     "description_texts": {
       "en": "Use: A melee attack that deals damage equal to half your [img:str] rounded up, inflicts Weakness 1, and gives you +1 [img:str] and +1 HP on hit.",
-      "zh": "使用：近身攻击，造成的伤害等于自身[img:str]的一半（向上取整），施加1层【虚弱】。命中时，你[img:str]+1，恢复1点生命。"
+      "zh": "使用：近身攻击，造成的伤害等于自身 [img:str]的一半（向上取整），施加1层【虚弱】。命中时，你 [img:str]+1，恢复1点生命。"
     },
     "kind": "weapon",
     "rarity": "uncommon",
@@ -42936,10 +45453,10 @@
       "en": "Spear of Destiny",
       "zh": "命运之矛"
     },
-    "description": "Use: A melee attack with +1 reach that penetrates through units.\nRELOAD: Collect a blessing pickup or get hit by a Holy Element spell.",
+    "description": "Use: A melee attack with +1 reach that penetrates through units.\nRELOAD: Gain holy shield or get hit by a Holy Element spell.",
     "description_texts": {
-      "en": "Use: A melee attack with +1 reach that penetrates through units.\nRELOAD: Collect a blessing pickup or get hit by a Holy Element spell.",
-      "zh": "使用：近身攻击，近身距离+1，可以贯穿。\n冷却结束：捡起一个祝福，或被神圣系法术击中。"
+      "en": "Use: A melee attack with +1 reach that penetrates through units.\nRELOAD: Gain holy shield or get hit by a Holy Element spell.",
+      "zh": "使用：近身攻击，近身距离+1，可以贯穿。\n冷却结束：获得圣盾，或被神圣系法术击中。"
     },
     "kind": "weapon",
     "rarity": "very_rare",
@@ -42979,7 +45496,7 @@
     "description": "Use: A melee attack with Knockback 2 that deals damage equal to your [img:str].\nCleaves and deals double damage to units with [img:shield].",
     "description_texts": {
       "en": "Use: A melee attack with Knockback 2 that deals damage equal to your [img:str].\nCleaves and deals double damage to units with [img:shield].",
-      "zh": "使用：近身攻击，击退2格，伤害数值等于自身的[img:str]。\n狠剁，对有[img:shield]的单位伤害增大1倍。"
+      "zh": "使用：近身攻击，击退2格，伤害数值等于自身的 [img:str]。\n如果目标有 [img:shield]，就狠剁，造成双倍伤害。"
     },
     "kind": "weapon",
     "rarity": "very_rare",
@@ -43023,7 +45540,7 @@
     "description": "Use: A melee attack that inflicts -1 [img:con], Poison 2 and Weakness 1.\nAt the end of each battle, if you are downed, gain a random mutation.",
     "description_texts": {
       "en": "Use: A melee attack that inflicts -1 [img:con], Poison 2 and Weakness 1.\nAt the end of each battle, if you are downed, gain a random mutation.",
-      "zh": "使用：近身攻击，施加[img:con]-1、2层【中毒】和1层【虚弱】。\n每场战斗结束时，如果你倒地了，那么随机获得1项突变。"
+      "zh": "使用：近身攻击，施加 [img:con]-1、2层【中毒】和1层【虚弱】。\n每场战斗结束时，如果你倒地了，那么随机获得1项突变。"
     },
     "kind": "weapon",
     "rarity": "rare",
@@ -43862,7 +46379,7 @@
     "item_name": "Bloody Bag of Glass",
     "item_name_texts": {
       "en": "Bloody Bag of Glass",
-      "zh": "带血的一袋玻璃"
+      "zh": "带血的一袋玻璃碴"
     },
     "description": "Use: Throw a projectile that creates glass.",
     "description_texts": {
@@ -45765,7 +48282,7 @@
     "description": "Use: Permanently lose 1 [img:con] to gain +1 [img:str], +2 [img:dex] and +2 [img:spd] for the rest of the battle.",
     "description_texts": {
       "en": "Use: Permanently lose 1 [img:con] to gain +1 [img:str], +2 [img:dex] and +2 [img:spd] for the rest of the battle.",
-      "zh": "使用：永久失去1点[img:con]，换来本场战斗期间[img:str]+1、[img:dex]+2、[img:spd]+2。"
+      "zh": "使用：永久失去1点 [img:con]，换来本场战斗期间 [img:str]+1、[img:dex]+2、[img:spd]+2。"
     },
     "kind": "weapon",
     "rarity": "very_rare",

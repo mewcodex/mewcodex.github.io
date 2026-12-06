@@ -23,6 +23,9 @@
             announcementButton: 'Announcement',
             announcementTitle: 'Announcement',
             announcementBody: 'Placeholder announcement.',
+            butchJobChapter: 'Complete {chapter} in Butch Jobs',
+            butchJobStreak: 'Win {streak} consecutive Butch Jobs in Act {act}',
+            butchJobCompletion: 'Complete all Butch Jobs checkmarks on {difficulty}',
         },
         zh: {
             navAbilities: '能力',
@@ -47,6 +50,9 @@
             announcementButton: '公告',
             announcementTitle: '公告',
             announcementBody: '公告占位符。',
+            butchJobChapter: '完成 Butch Jobs 的{chapter}',
+            butchJobStreak: '在第 {act} 幕的 Butch Jobs 中连胜 {streak} 场',
+            butchJobCompletion: '在{difficulty}难度下完成 Butch Jobs 的所有勾选章',
         }
     };
 
@@ -90,9 +96,24 @@
         };
     }
 
+    function formatButchJobRequirement(requirement, chapterName, difficulty) {
+        const t = createTranslator(COMMON_UI_TEXT);
+        switch (requirement.type) {
+            case 'butch_job_chapter':
+                return t('butchJobChapter').replace('{chapter}', () => chapterName);
+            case 'butch_job_streak':
+                return t('butchJobStreak').replace('{act}', requirement.act).replace('{streak}', requirement.streak);
+            case 'butch_job_completion':
+                return t('butchJobCompletion').replace('{difficulty}', () => difficulty);
+            default:
+                return '';
+        }
+    }
+
     window.initLanguage = initLanguage;
     window.createTranslator = createTranslator;
     window.codexSetLanguage = setLanguage;
     window.COMMON_UI_TEXT = COMMON_UI_TEXT;
     window.mergeUiText = mergeUiText;
+    window.formatButchJobRequirement = formatButchJobRequirement;
 })();

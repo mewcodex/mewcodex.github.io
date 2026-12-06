@@ -1,7 +1,7 @@
 # Announcement
 
 Recent updates: Added some content unlocking methods and a new table for achievement unlock conditions. Mobile view optimization. 
-The new game version update is not closely related to the codex, so game resources have not been updated yet.
+Data updated from the December 4 Steam Beta, build 27136843. Includes new Butch Jobs items and unlock requirements, plus refreshed item icons, character portraits, and furniture layouts.
 If you have any questions, contact me via Bilibili DM or submit an issue on GitHub.
 
 Current progress:
