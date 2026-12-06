@@ -23,7 +23,7 @@
         body {
             margin: 0;
             min-height: 100vh;
-            font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+            font-family: var(--codex-ui-font);
             background: radial-gradient(circle at top, #fefefe, #e3e8ff 60%) fixed;
             color: var(--text);
             display: flex;
@@ -273,7 +273,7 @@
             color: #f8f8f8;
             border-radius: 10px;
             padding: 16px;
-            font-family: 'Fira Code', 'Consolas', 'Courier New', monospace;
+            font-family: var(--codex-code-font);
             font-size: 0.85rem;
             line-height: 1.4;
             max-height: 260px;
@@ -438,6 +438,7 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="game-fonts.css">
 </head>
 
 <body>

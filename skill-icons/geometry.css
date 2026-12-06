@@ -1,0 +1,8 @@
+/* Positions in the combat SWF coordinate space. */
+.skill-ability { aspect-ratio: 1796 / 2973; }
+.skill-passive { aspect-ratio: 2168 / 1408; }
+.skill-stat-mana { left: 70.866%; top: 82.227%; width: 26.275%; height: 17.364%; }
+.skill-stat-damage { left: 12.204%; top: 82.025%; width: 45.279%; height: 17.364%; }
+.skill-tag-slot-1 { left: 9.633%; top: 27.704%; width: 11.627%; height: 7.469%; }
+.skill-tag-slot-2 { left: 21.938%; top: 27.738%; width: 11.627%; height: 7.469%; }
+.skill-tag-slot-3 { left: 34.076%; top: 27.738%; width: 11.627%; height: 7.469%; }

@@ -64,6 +64,7 @@
         } else if (!window.currentLanguage) {
             window.currentLanguage = fallback;
         }
+        document.documentElement.lang = window.currentLanguage === 'zh' ? 'zh-CN' : 'en';
         return window.currentLanguage;
     }
 
@@ -81,6 +82,7 @@
             return;
         }
         window.currentLanguage = lang;
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
         if (window.setUrlParameter) {
             setUrlParameter('lang', lang);
         }

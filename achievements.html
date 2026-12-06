@@ -20,7 +20,7 @@
         }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: var(--codex-ui-font);
             background: linear-gradient(135deg, #efece7 0%, #c9c1b7 100%);
             min-height: 100vh;
             padding: 36px;
@@ -308,23 +308,9 @@
             border-radius: 0;
         }
 
-        .achievement-icon {
-            width: 44px;
-            height: 44px;
-            object-fit: contain;
-            border-radius: 4px;
-            transition: transform 0.15s ease;
-        }
-
-        .achievement-icon-link:hover .achievement-icon {
-            transform: scale(1.08);
-        }
-
-        .achievement-icon-passive {
-            width: 70px;
-            height: auto;
-            clip-path: inset(0 0 0 25%);
-            margin-left: -25px;
+        .achievement-skill-link {
+            --skill-icon-width: 47px;
+            --passive-icon-width: 70px;
         }
 
         .class-col-jester,
@@ -492,6 +478,9 @@
         }
     </style>
     <link rel="stylesheet" href="equipment-icons.css">
+    <link rel="stylesheet" href="game-fonts.css">
+    <link rel="stylesheet" href="skill-icons.css">
+    <link rel="stylesheet" href="skill-icons/geometry.css">
 </head>
 
 <body>
@@ -615,6 +604,7 @@
     </div>
 
     <script src="js/codex-utils.js"></script>
+    <script src="js/skill-icons.js"></script>
     <script src="js/equipment-icons.js"></script>
     <script src="js/codex-i18n.js"></script>
     <script src="js/codex-components.js"></script>
@@ -1060,16 +1050,13 @@
                 `;
             }
 
-            const iconPath = entry.type === 'ability'
-                ? `AbilityIcon/${entry.frame}.png`
-                : `PassiveIcon/${entry.frame}.png`;
-            const iconClass = entry.type === 'passive'
-                ? 'achievement-icon achievement-icon-passive'
-                : 'achievement-icon';
-
+            const icon = renderSkillIcon(entry.type, entry.frame, label, {
+                type: entry.type_icon,
+                tags: entry.tags_rendered,
+            });
             return `
-                <a href="${link}" class="${linkClass}" title="${title}" aria-label="${title}">
-                    <img src="${iconPath}" class="${iconClass}" alt="${title}" onerror="this.style.display='none'">
+                <a href="${link}" class="${linkClass} achievement-skill-link" title="${title}" aria-label="${title}">
+                    ${icon}
                 </a>
             `;
         }
@@ -1085,6 +1072,8 @@
                     name_texts: ability.ability_name_texts,
                     name: ability.ability_name,
                     frame: ability.frame_number,
+                    type_icon: ability.type_icon,
+                    tags_rendered: ability.tags_rendered,
                     unlocks: ability.unlock_requirements || []
                 };
                 entries.push(entry);

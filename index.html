@@ -20,7 +20,7 @@
         }
 
         body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: var(--codex-ui-font);
             background: linear-gradient(135deg, #efece7 0%, #c9c1b7 100%);
             min-height: 100vh;
             padding: 36px;
@@ -425,120 +425,10 @@
             gap: 12px;
         }
 
-        .icon-part {
-            position: relative;
-            display: inline-flex;
-            flex-direction: column;
-            align-items: flex-start;
-            --ability-icon-size: 72px;
-            --ability-icon-padding: 4px;
-            --type-icon-size: 55px;
-            --type-icon-gap: 2px;
-            --type-icon-overlap: -15px;
-            transform: translateY(-15px);
-        }
-
-        .ability-icon-stack {
-            position: relative;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: var(--type-icon-gap);
-        }
-
-        .ability-icon-stack::before {
-            content: '';
-            position: absolute;
-            left: 50%;
-            top: calc(var(--type-icon-size) / 2);
-            width: calc(var(--ability-icon-size) + (var(--ability-icon-padding) * 2));
-            height: calc(var(--ability-icon-size) + var(--ability-icon-padding) + (var(--type-icon-size) / 2) + var(--type-icon-gap) + var(--type-icon-overlap));
-            transform: translateX(-50%);
-            background: var(--icon-bg, #f3efe7);
-            border: 4px solid #000;
-            border-radius: 5px;
-            z-index: 0;
-        }
-
-        .ability-type-icon {
-            width: auto;
-            height: var(--type-icon-size);
-            aspect-ratio: 95 / 110;
-            margin-bottom: var(--type-icon-overlap);
-            image-rendering: pixelated;
-            position: relative;
-            z-index: 1;
-        }
-
-        .ability-icon {
-            align-self: center;
-        }
-
-        .tags-line {
-            font-size: 0.75em;
-            display: flex;
-            gap: 0px;
-            align-items: center;
-            position: absolute;
-            left: -2px;
-            top: calc(var(--type-icon-size) + var(--type-icon-gap) - 20px);
-            width: auto;
-            flex: initial;
-            flex-wrap: wrap;
-            align-content: flex-start;
-            min-height: 0px;
-            line-height: 1;
-            z-index: 2;
-        }
-
-        .tags-line.upgraded {
-            border-top: none;
-            padding-top: 0;
-            margin-top: 0;
-        }
-
-        .tag-icon-small {
-            width: 12px;
-            height: 12px;
-            display: inline-block;
-            image-rendering: pixelated;
-        }
-
         .stats-stack {
             display: flex;
             flex-direction: column;
             min-width: 130px;
-        }
-
-        .ability-icon {
-            width: var(--ability-icon-size);
-            height: var(--ability-icon-size);
-            object-fit: contain;
-            border-radius: 4px;
-            cursor: zoom-in;
-            position: relative;
-            z-index: 1;
-        }
-
-        .ability-icon:hover {
-            transform: scale(1.1);
-        }
-
-        .ability-icon-placeholder {
-            width: var(--ability-icon-size);
-            height: var(--ability-icon-size);
-            border-radius: 4px;
-            border: 2px dashed #ccc;
-            background: #f5f5f5;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #999;
-            font-size: 0.7em;
-            text-align: center;
-            padding: 4px;
-            position: relative;
-            z-index: 1;
         }
 
         .ability-stats {
@@ -859,7 +749,7 @@
             border: 1px solid #ddd;
             padding: 2px 4px;
             border-radius: 2px;
-            font-family: 'Courier New', monospace;
+            font-family: var(--codex-code-font);
             font-size: 0.85em;
             color: #e67e22;
             font-weight: 600;
@@ -954,7 +844,7 @@
             padding: 5px 10px;
             border-radius: 3px;
             display: inline-block;
-            font-family: 'Courier New', monospace;
+            font-family: var(--codex-code-font);
             color: #333;
             margin: 5px 0;
             border: 1px solid #ddd;
@@ -964,7 +854,7 @@
             background: #e8e8e8;
             border-radius: 3px;
             padding: 2px 6px;
-            font-family: 'Courier New', monospace;
+            font-family: var(--codex-code-font);
             font-size: 0.9em;
             color: #333;
         }
@@ -1156,15 +1046,6 @@
             }
         }
 
-        .modal-content {
-            margin: auto;
-            display: block;
-            max-width: 90%;
-            max-height: 90vh;
-            margin-top: 5%;
-            animation: slideIn 0.3s;
-        }
-
         @keyframes slideIn {
             from {
                 transform: scale(0.8);
@@ -1223,7 +1104,7 @@
             background: #f5f5f5;
             border-radius: 4px;
             padding: 12px;
-            font-family: 'Courier New', monospace;
+            font-family: var(--codex-code-font);
             font-size: 0.9em;
             line-height: 1.4;
             white-space: pre-wrap;
@@ -1574,6 +1455,9 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="game-fonts.css">
+    <link rel="stylesheet" href="skill-icons.css">
+    <link rel="stylesheet" href="skill-icons/geometry.css">
 </head>
 
 <body>
@@ -1703,8 +1587,8 @@
     </div>
 
     <div id="imageModal" class="modal">
-        <span class="modal-close" onclick="closeModal()">&times;</span>
-        <img class="modal-content" id="modalImage">
+        <button type="button" class="modal-close" aria-label="Close">&times;</button>
+        <div class="skill-modal-content"></div>
     </div>
 
     <div id="targetModal" class="modal">
@@ -1744,6 +1628,7 @@
     </div>
 
     <script src="js/codex-utils.js"></script>
+    <script src="js/skill-icons.js"></script>
     <script src="js/codex-i18n.js"></script>
     <script src="js/codex-components.js"></script>
     <script>
@@ -2873,6 +2758,7 @@
                     };
 
                     const hasDamage = damageValue.display || healValue.display;
+                    let cardDamage = null;
                     if (hasDamage) {
                         const isHeal = !!healValue.display && !damageValue.display;
                         const typeIcon = isHeal ? 'heal' : (damageType || 'physical');
@@ -2904,6 +2790,7 @@
                                 ? `[${timesInfo.value}]`
                                 : String(timesInfo.value);
                             const combinedValue = `${valueDisplay}x${timesDisplay}`;
+                            cardDamage = { type: typeIcon, value: combinedValue };
                             addDetailedLine(
                                 typeIcon,
                                 typeIcon,
@@ -2913,6 +2800,7 @@
                             );
                         } else {
                             const valueDisplay = prettyDisplayValue;
+                            cardDamage = { type: typeIcon, value: valueDisplay };
                             addDetailedLine(
                                 typeIcon,
                                 typeIcon,
@@ -2935,7 +2823,7 @@
 
                     statsHtml += '</div>';
                     const hasMana = manaDisplay !== null;
-                    return (hasDamage || hasMana) ? statsHtml : '';
+                    return { html: hasDamage || hasMana ? statsHtml : '', mana: manaDisplay, damage: cardDamage };
                 };
 
                 const normalizeCost = (upgradedCost, baseCost) => {
@@ -2986,7 +2874,7 @@
                 };
 
                 // Build base stats only
-                let baseStatsHtml = buildStatsHtml(
+                const baseStats = buildStatsHtml(
                     ability.cost,
                     ability.damage,
                     ability.target_text,
@@ -2997,7 +2885,7 @@
                 );
 
                 // Build upgraded stats only (if they exist)
-                let upgradedStatsHtml = '';
+                let upgradedStats = null;
                 if (ability.cost_upgraded || ability.damage_upgraded || ability.cast_again_upgraded || ability.icon_damage_display_upgraded || ability.icon_damage_display_suffix_upgraded) {
                     const upgradedCost = normalizeCost(ability.cost_upgraded, ability.cost);
                     const upgradedDamage = ability.damage_upgraded || ability.damage;
@@ -3027,7 +2915,7 @@
 
                     if (shouldShowUpgradedStats) {
                         const upgradedTargetText = ability.target_text_upgraded || ability.target_text;
-                        upgradedStatsHtml = buildStatsHtml(
+                        upgradedStats = buildStatsHtml(
                             upgradedCost,
                             damageForDisplay,
                             upgradedTargetText,
@@ -3039,171 +2927,28 @@
                     }
                 }
 
-                // Build rendered tags display (small icons above icon)
-                const buildRenderedTagsHtml = (tagsRendered) => {
-                    if (!tagsRendered || tagsRendered.length === 0) return '';
+                const baseType = normalizeSkillType(ability.type_icon);
+                const upgradedType = normalizeSkillType(ability.type_icon_upgraded ?? baseType);
+                const baseTags = normalizeSkillTags(ability.tags_rendered);
+                const upgradedTags = normalizeSkillTags(ability.tags_rendered_upgraded ?? baseTags);
+                const showUpgraded = upgradedType !== baseType
+                    || upgradedTags.length !== baseTags.length
+                    || upgradedTags.some((tag, i) => tag !== baseTags[i]);
 
-                    const tagMap = {
-                        'musical': 'res/music.png',
-                        'holy': 'res/tags/holy.png',
-                        'water': 'res/tags/water.png',
-                        'fire': 'res/tags/fire.png',
-                        'electric': 'res/tags/electric.png',
-                        'ice': 'res/tags/ice.png',
-                        'explosion': 'res/tags/explosion.png',
-                        'grass': 'res/tags/grass.png',
-                        'wind': 'res/tags/wind.png',
-                        'gravity': 'res/tags/gravity.png',
-                        'shadow': 'res/tags/shadow.png',
-                        'earth': 'res/tags/earth.png',
-                    };
-
-                    return tagsRendered.map(tag => {
-                        const lowerTag = tag.toLowerCase();
-                        const iconPath = tagMap[lowerTag];
-                        if (iconPath) {
-                            return `<img src="${iconPath}" alt="${tag}" class="tag-icon-small" title="${escapeHtml(tag)}">`;
-                        }
-                        return '';
-                    }).filter(x => x).join('');
-                };
-
-                let tagsRenderedHtml = buildRenderedTagsHtml(ability.tags_rendered);
-                let tagsRenderedUpgradedHtml = '';
-                let showUpgradedIcon = false;
-
-                if (ability.tags_rendered_upgraded && ability.tags_rendered !== ability.tags_rendered_upgraded) {
-                    tagsRenderedUpgradedHtml = buildRenderedTagsHtml(ability.tags_rendered_upgraded);
-                    showUpgradedIcon = true;
-                }
-
-                const normalizeTypeIcon = (value) => {
-                    const normalized = String(value || 'melee').toLowerCase();
-                    if (normalized === 'attack') {
-                        return 'melee';
-                    }
-                    return normalized;
-                };
-
-                const baseTypeIcon = normalizeTypeIcon(ability.type_icon);
-                const upgradedTypeIcon = normalizeTypeIcon(
-                    ability.type_icon_upgraded || baseTypeIcon
-                );
-
-                const buildTypeIconHtml = (typeIcon) => `
-                    <img src="abilitytype/${typeIcon}.png" alt="${escapeHtml(typeIcon)}" class="ability-type-icon" onerror="this.onerror=null;this.src='abilitytype/unknown.png';">
-                `;
-
-                const classBackgrounds = {
-                    fighter: '#de9494',
-                    thief: '#fffbb5',
-                    tank: '#857348',
-                    mage: '#a6a6c9',
-                    medic: '#e2e2e2',
-                    hunter: '#425d3d',
-                    necromancer: '#131313',
-                    butcher: '#ac4457',
-                    monk: '#787878',
-                    druid: '#5b4237',
-                    psychic: '#645379',
-                    tinkerer: '#6bdfbe',
-                    jester: 'linear-gradient(135deg, #a66d6d 0%, #93bec6 50%, #a2c476 100%)',
-                    colorless: '#c1c1c1',
-                    other: '#ffffff'
-                };
-
-                const abilityClassKey = ability.ability_class
-                    ? String(ability.ability_class).toLowerCase()
-                    : null;
-                const iconBackground = abilityClassKey
-                    ? classBackgrounds[abilityClassKey]
-                    : null;
-                const iconPartStyle = iconBackground
-                    ? ` style="--icon-bg: ${iconBackground};"`
-                    : '';
-
-                // Build icon sections: base icon with base stats, optionally upgraded icon with upgraded stats
-                let baseIconHtml = `
-                    <div class="icon-column">
+                const buildIconRow = (type, tags, stats, html, upgraded = false) => `
+                    <div class="icon-column${upgraded ? ' upgraded' : ''}">
                         <div class="icon-row">
-                            <div class="icon-part"${iconPartStyle}>
-                                <div class="tags-line">${tagsRenderedHtml}</div>
-                                <div class="ability-icon-stack">
-                                    ${buildTypeIconHtml(baseTypeIcon)}
-                                    ${ability.frame_number !== null && ability.frame_number !== undefined ?
-                        `<img src="AbilityIcon/${ability.frame_number}.png" 
-                                            alt="${escapeHtml(displayName)}"
-                                            title="${escapeHtml(nameTitle)}"
-                                            class="ability-icon"
-                                            onerror="this.style.display='none'"
-                                            onclick="openModal(this.src, '${escapeHtml(displayName)}')">`
-                        : '<div class="ability-icon-placeholder" title="No frame mapping available"></div>'
-                    }
-                                </div>
-                            </div>
-                            <div class="stats-stack">
-                                ${baseStatsHtml}
-                            </div>
+                            <button type="button" class="skill-icon-button" title="${escapeHtml(nameTitle)}">
+                                ${renderSkillIcon('ability', ability.frame_number, displayName, { type, tags, stats })}
+                            </button>
+                            <div class="stats-stack">${html}</div>
                         </div>
                     </div>
                 `;
-
-                let upgradedIconHtml = '';
-                // If upgraded tags differ, show separator and upgraded icon with upgraded stats only
-                if (showUpgradedIcon) {
-                    upgradedIconHtml = `
-                    <div class="icon-column upgraded">
-                        <div class="icon-row">
-                            <div class="icon-part"${iconPartStyle}>
-                                <div class="tags-line upgraded">${tagsRenderedUpgradedHtml}</div>
-                                <div class="ability-icon-stack">
-                                    ${buildTypeIconHtml(upgradedTypeIcon)}
-                                    ${ability.frame_number !== null && ability.frame_number !== undefined ?
-                            `<img src="AbilityIcon/${ability.frame_number}.png" 
-                                            alt="${escapeHtml(displayName)}"
-                                            title="${escapeHtml(nameTitle)}"
-                                            class="ability-icon"
-                                            onerror="this.style.display='none'"
-                                            onclick="openModal(this.src, '${escapeHtml(displayName)}')">`
-                            : '<div class="ability-icon-placeholder" title="No frame mapping available"></div>'
-                        }
-                                </div>
-                            </div>
-                            <div class="stats-stack">
-                                ${upgradedStatsHtml}
-                            </div>
-                        </div>
-                    </div>
-                    `;
-                } else if (upgradedStatsHtml) {
-                    // If upgraded stats exist but tags are the same, show them in a single icon row with separator
-                    baseIconHtml = `
-                    <div class="icon-column">
-                        <div class="icon-row">
-                            <div class="icon-part"${iconPartStyle}>
-                                <div class="tags-line">${tagsRenderedHtml}</div>
-                                <div class="ability-icon-stack">
-                                    ${buildTypeIconHtml(baseTypeIcon)}
-                                    ${ability.frame_number !== null && ability.frame_number !== undefined ?
-                            `<img src="AbilityIcon/${ability.frame_number}.png" 
-                                            alt="${escapeHtml(displayName)}"
-                                            title="${escapeHtml(nameTitle)}"
-                                            class="ability-icon"
-                                            onerror="this.style.display='none'"
-                                            onclick="openModal(this.src, '${escapeHtml(displayName)}')">`
-                            : '<div class="ability-icon-placeholder" title="No frame mapping available"></div>'
-                        }
-                                </div>
-                            </div>
-                            <div class="stats-stack">
-                                ${baseStatsHtml}${upgradedStatsHtml}
-                            </div>
-                        </div>
-                    </div>
-                    `;
-                }
-
-                const iconAndStatsContent = baseIconHtml + upgradedIconHtml;
+                const iconAndStatsContent = buildIconRow(baseType, baseTags, baseStats,
+                    baseStats.html + (showUpgraded ? '' : upgradedStats?.html || ''))
+                    + (showUpgraded ? buildIconRow(upgradedType, upgradedTags, upgradedStats ?? baseStats,
+                        upgradedStats?.html || '', true) : '');
 
                 const poolTags = Array.isArray(ability.ability_pools) ? ability.ability_pools : [];
                 const classesWithGroups = new Set(
@@ -3551,25 +3296,7 @@
             displayAbilities(filteredAbilities);
         }
 
-        // Modal functions
-        function openModal(src, name) {
-            const modal = document.getElementById('imageModal');
-            const img = document.getElementById('modalImage');
-            img.src = src;
-            img.alt = name;
-            modal.style.display = 'block';
-        }
-
-        function closeModal() {
-            document.getElementById('imageModal').style.display = 'none';
-        }
-
-        // Close modal when clicking outside
-        document.getElementById('imageModal').onclick = function (event) {
-            if (event.target === this) {
-                closeModal();
-            }
-        }
+        bindSkillIconZoom(document.getElementById('tableBody'), document.getElementById('imageModal'));
 
         function openTargetModal(abilityName, targetText, isUpgrade, isDashAttack, extraWarning) {
             const modal = document.getElementById('targetModal');

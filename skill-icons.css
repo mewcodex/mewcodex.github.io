@@ -1,0 +1,85 @@
+.native-skill {
+    position: relative;
+    display: inline-block;
+    flex: none;
+    container-type: inline-size;
+    width: var(--skill-icon-width, 92px);
+    vertical-align: middle;
+}
+
+.native-skill.skill-passive {
+    width: var(--passive-icon-width, 128px);
+}
+
+.native-skill > img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    pointer-events: none;
+}
+
+.native-skill > [data-skill-tag] {
+    position: absolute;
+}
+
+.skill-stat {
+    position: absolute;
+    display: grid;
+    align-items: center;
+    justify-items: center;
+    color: #191513;
+    font-size: 13cqw;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.skill-stat-mana {
+    color: white;
+}
+
+.skill-extra-tags {
+    position: absolute;
+    left: 8%;
+    bottom: 23%;
+    padding: 0 2px;
+    color: #211912;
+    background: #fff6df;
+    font-size: 10cqw;
+}
+
+.skill-icon-button {
+    display: inline-block;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: zoom-in;
+}
+
+.skill-icon-button:hover .native-skill,
+.achievement-icon-link:hover .native-skill {
+    transform: scale(1.06);
+}
+
+.skill-modal-content {
+    --skill-icon-width: min(240px, 55vw, 52vh);
+    --passive-icon-width: min(360px, 75vw);
+    width: max-content;
+    margin: 5vh auto 0;
+}
+
+#imageModal button.modal-close {
+    padding: 0;
+    border: 0;
+    background: none;
+    line-height: 1;
+}
+
+@media (max-width: 768px) {
+    .image-cell {
+        --skill-icon-width: 70px;
+        --passive-icon-width: 100px;
+    }
+}

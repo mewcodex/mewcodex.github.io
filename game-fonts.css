@@ -1,0 +1,48 @@
+@font-face {
+    font-family: "Mewgenics Tika";
+    src: url("res/fonts/tika.woff2") format("woff2");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Mewgenics Tika Chinese";
+    src: url("res/fonts/tika-zh.woff2") format("woff2");
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Mewgenics Edmund";
+    src: url("res/fonts/edmund.woff2") format("woff2");
+    font-display: swap;
+}
+
+:root {
+    --codex-ui-font: "Mewgenics Tika", "Mewgenics Tika Chinese", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+    --codex-title-font: "Mewgenics Edmund", var(--codex-ui-font);
+    --codex-code-font: var(--codex-ui-font);
+}
+
+body {
+    font-family: var(--codex-ui-font);
+}
+
+h1,
+h2,
+.target-modal-title {
+    font-family: var(--codex-title-font);
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+code,
+kbd,
+pre,
+samp {
+    font-family: var(--codex-code-font);
+    font-variant-numeric: tabular-nums;
+}
