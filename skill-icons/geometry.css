@@ -1,8 +1,59 @@
 /* Positions in the combat SWF coordinate space. */
-.skill-ability { aspect-ratio: 1796 / 2973; }
-.skill-passive { aspect-ratio: 2168 / 1408; }
-.skill-stat-mana { left: 70.866%; top: 82.227%; width: 26.275%; height: 17.364%; }
-.skill-stat-damage { left: 12.204%; top: 82.025%; width: 45.279%; height: 17.364%; }
-.skill-tag-slot-1 { left: 9.633%; top: 27.704%; width: 11.627%; height: 7.469%; }
-.skill-tag-slot-2 { left: 21.938%; top: 27.738%; width: 11.627%; height: 7.469%; }
-.skill-tag-slot-3 { left: 34.076%; top: 27.738%; width: 11.627%; height: 7.469%; }
+.skill-layout-single { aspect-ratio: 2010 / 2973; }
+.skill-layout-single > .skill-art { left: 4.527%; top: 0.000%; width: 89.353%; height: 100.000%; }
+.skill-layout-single > .skill-type-layer { left: 4.527%; top: 0.000%; width: 89.353%; height: 100.000%; }
+.skill-layout-single > .skill-tag-layer { left: 4.527%; top: 0.000%; width: 89.353%; height: 100.000%; }
+.skill-layout-single > .skill-tag-slot-1 { left: 13.134%; top: 27.704%; width: 10.390%; height: 7.469%; }
+.skill-layout-single > .skill-tag-slot-2 { left: 24.129%; top: 27.738%; width: 10.390%; height: 7.469%; }
+.skill-layout-single > .skill-tag-slot-3 { left: 34.975%; top: 27.738%; width: 10.390%; height: 7.469%; }
+.skill-layout-single > .skill-stat-damage { left: 28.408%; top: 82.409%; width: 18.888%; height: 17.220%; }
+.skill-layout-single > .skill-stat-damage { --stat-font-size: 14.624cqw; --stat-width: 18.888cqw; }
+.skill-layout-single > .skill-stat-mana { left: 68.026%; top: 82.214%; width: 20.011%; height: 17.501%; }
+.skill-layout-single > .skill-stat-mana { --stat-font-size: 14.862cqw; --stat-width: 20.011cqw; }
+.skill-layout-wide { aspect-ratio: 2010 / 2973; }
+.skill-layout-wide > .skill-art { left: 4.527%; top: 0.000%; width: 89.353%; height: 100.000%; }
+.skill-layout-wide > .skill-type-layer { left: 4.527%; top: 0.000%; width: 89.353%; height: 100.000%; }
+.skill-layout-wide > .skill-tag-layer { left: 4.527%; top: 0.000%; width: 89.353%; height: 100.000%; }
+.skill-layout-wide > .skill-tag-slot-1 { left: 13.134%; top: 27.704%; width: 10.390%; height: 7.469%; }
+.skill-layout-wide > .skill-tag-slot-2 { left: 24.129%; top: 27.738%; width: 10.390%; height: 7.469%; }
+.skill-layout-wide > .skill-tag-slot-3 { left: 34.975%; top: 27.738%; width: 10.390%; height: 7.469%; }
+.skill-layout-wide > .skill-stat-damage { left: 24.677%; top: 82.025%; width: 31.214%; height: 17.364%; }
+.skill-layout-wide > .skill-stat-damage { --stat-font-size: 14.746cqw; --stat-width: 31.214cqw; }
+.skill-layout-wide > .skill-stat-mana { left: 75.339%; top: 82.227%; width: 15.986%; height: 17.364%; }
+.skill-layout-wide > .skill-stat-mana { --stat-font-size: 14.746cqw; --stat-width: 15.986cqw; }
+.skill-layout-mana { aspect-ratio: 2010 / 2973; }
+.skill-layout-mana > .skill-art { left: 4.527%; top: 0.000%; width: 89.353%; height: 100.000%; }
+.skill-layout-mana > .skill-type-layer { left: 4.527%; top: 0.000%; width: 89.353%; height: 100.000%; }
+.skill-layout-mana > .skill-tag-layer { left: 4.527%; top: 0.000%; width: 89.353%; height: 100.000%; }
+.skill-layout-mana > .skill-tag-slot-1 { left: 13.134%; top: 27.704%; width: 10.390%; height: 7.469%; }
+.skill-layout-mana > .skill-tag-slot-2 { left: 24.129%; top: 27.738%; width: 10.390%; height: 7.469%; }
+.skill-layout-mana > .skill-tag-slot-3 { left: 34.975%; top: 27.738%; width: 10.390%; height: 7.469%; }
+.skill-layout-mana > .skill-stat-mana { left: 45.317%; top: 81.774%; width: 22.166%; height: 17.209%; }
+.skill-layout-mana > .skill-stat-mana { --stat-font-size: 14.615cqw; --stat-width: 22.166cqw; }
+.skill-layout-basic { aspect-ratio: 2321 / 3561; }
+.skill-layout-basic > .skill-art { left: 5.759%; top: -5.829%; width: 89.381%; height: 96.202%; }
+.skill-layout-basic > .skill-type-layer { left: 11.590%; top: 0.000%; width: 77.380%; height: 83.488%; }
+.skill-layout-basic > .skill-tag-layer { left: 10.642%; top: -0.786%; width: 77.380%; height: 83.488%; }
+.skill-layout-basic > .skill-tag-slot-1 { left: 18.096%; top: 22.344%; width: 8.997%; height: 6.236%; }
+.skill-layout-basic > .skill-tag-slot-2 { left: 27.617%; top: 22.372%; width: 8.997%; height: 6.236%; }
+.skill-layout-basic > .skill-tag-slot-3 { left: 37.010%; top: 22.372%; width: 8.997%; height: 6.236%; }
+.skill-layout-basic > .skill-stat-damage { left: 48.411%; top: 69.491%; width: 19.732%; height: 16.260%; }
+.skill-layout-basic > .skill-stat-damage { --stat-font-size: 14.324cqw; --stat-width: 19.732cqw; }
+.skill-layout-basic-wide { aspect-ratio: 2321 / 3561; }
+.skill-layout-basic-wide > .skill-art { left: 5.759%; top: -5.829%; width: 89.381%; height: 96.202%; }
+.skill-layout-basic-wide > .skill-type-layer { left: 11.590%; top: 0.000%; width: 77.380%; height: 83.488%; }
+.skill-layout-basic-wide > .skill-tag-layer { left: 10.642%; top: -0.786%; width: 77.380%; height: 83.488%; }
+.skill-layout-basic-wide > .skill-tag-slot-1 { left: 18.096%; top: 22.344%; width: 8.997%; height: 6.236%; }
+.skill-layout-basic-wide > .skill-tag-slot-2 { left: 27.617%; top: 22.372%; width: 8.997%; height: 6.236%; }
+.skill-layout-basic-wide > .skill-tag-slot-3 { left: 37.010%; top: 22.372%; width: 8.997%; height: 6.236%; }
+.skill-layout-basic-wide > .skill-stat-damage { left: 44.422%; top: 68.687%; width: 36.224%; height: 17.622%; }
+.skill-layout-basic-wide > .skill-stat-damage { --stat-font-size: 15.523cqw; --stat-width: 36.224cqw; }
+.skill-layout-basic-empty { aspect-ratio: 2321 / 3561; }
+.skill-layout-basic-empty > .skill-art { left: 5.759%; top: -5.829%; width: 89.381%; height: 96.202%; }
+.skill-layout-basic-empty > .skill-type-layer { left: 11.590%; top: 0.000%; width: 77.380%; height: 83.488%; }
+.skill-layout-basic-empty > .skill-tag-layer { left: 10.642%; top: -0.786%; width: 77.380%; height: 83.488%; }
+.skill-layout-basic-empty > .skill-tag-slot-1 { left: 18.096%; top: 22.344%; width: 8.997%; height: 6.236%; }
+.skill-layout-basic-empty > .skill-tag-slot-2 { left: 27.617%; top: 22.372%; width: 8.997%; height: 6.236%; }
+.skill-layout-basic-empty > .skill-tag-slot-3 { left: 37.010%; top: 22.372%; width: 8.997%; height: 6.236%; }
+.skill-layout-passive { aspect-ratio: 2273 / 1408; }
+.skill-layout-passive > .skill-art { left: 1.540%; top: 0.000%; width: 95.381%; height: 100.000%; }

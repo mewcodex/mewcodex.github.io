@@ -646,6 +646,7 @@
         "file:armor_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -967,6 +968,7 @@
         "file:armor_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -1215,6 +1217,7 @@
         "file:armor_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -7667,6 +7670,7 @@
         "file:butcher_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 483,
       "image_path": "AbilityIcon/483.png",
       "source_type": "ability",
@@ -7969,6 +7973,7 @@
         "file:butcher_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 769,
       "image_path": "AbilityIcon/769.png",
       "source_type": "ability",
@@ -12753,6 +12758,7 @@
         "file:colorless_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 787,
       "image_path": "AbilityIcon/787.png",
       "source_type": "ability",
@@ -14017,6 +14023,7 @@
         "file:colorless_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 805,
       "image_path": "AbilityIcon/805.png",
       "source_type": "ability",
@@ -14163,6 +14170,7 @@
         "file:colorless_abilities.gon"
       ],
       "template": "self_buff",
+      "icon_shell_frame": "attack",
       "frame_number": 803,
       "image_path": "AbilityIcon/803.png",
       "source_type": "ability",
@@ -14240,6 +14248,7 @@
         "file:colorless_abilities.gon"
       ],
       "template": "lobbed_attack",
+      "icon_shell_frame": "attack",
       "frame_number": 802,
       "image_path": "AbilityIcon/802.png",
       "source_type": "ability",
@@ -16203,6 +16212,7 @@
         "file:colorless_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 823,
       "image_path": "AbilityIcon/823.png",
       "source_type": "ability",
@@ -16422,6 +16432,7 @@
         "file:colorless_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 820,
       "image_path": "AbilityIcon/820.png",
       "source_type": "ability",
@@ -16495,6 +16506,7 @@
         "file:colorless_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 819,
       "image_path": "AbilityIcon/819.png",
       "source_type": "ability",
@@ -18453,6 +18465,7 @@
         "file:consumable_item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -20368,6 +20381,7 @@
         "file:consumable_item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -23467,6 +23481,7 @@
         "file:disorder_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -23527,6 +23542,7 @@
         "file:disorder_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -23653,6 +23669,7 @@
         "file:disorder_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -24377,6 +24394,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 500,
       "image_path": "AbilityIcon/500.png",
       "source_type": "ability",
@@ -24585,6 +24603,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 502,
       "image_path": "AbilityIcon/502.png",
       "source_type": "ability",
@@ -24661,6 +24680,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 503,
       "image_path": "AbilityIcon/503.png",
       "source_type": "ability",
@@ -24737,6 +24757,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 504,
       "image_path": "AbilityIcon/504.png",
       "source_type": "ability",
@@ -24813,6 +24834,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 505,
       "image_path": "AbilityIcon/505.png",
       "source_type": "ability",
@@ -24889,6 +24911,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 506,
       "image_path": "AbilityIcon/506.png",
       "source_type": "ability",
@@ -26187,6 +26210,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "throw_attack",
+      "icon_shell_frame": "attack",
       "frame_number": 31,
       "image_path": "AbilityIcon/31.png",
       "source_type": "ability",
@@ -26483,6 +26507,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 525,
       "image_path": "AbilityIcon/525.png",
       "source_type": "ability",
@@ -27232,6 +27257,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 542,
       "image_path": "AbilityIcon/542.png",
       "source_type": "ability",
@@ -28677,6 +28703,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 543,
       "image_path": "AbilityIcon/543.png",
       "source_type": "ability",
@@ -28755,6 +28782,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 545,
       "image_path": "AbilityIcon/545.png",
       "source_type": "ability",
@@ -28969,6 +28997,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 560,
       "image_path": "AbilityIcon/560.png",
       "source_type": "ability",
@@ -29661,6 +29690,7 @@
         "file:druid_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 551,
       "image_path": "AbilityIcon/551.png",
       "source_type": "ability",
@@ -31512,6 +31542,7 @@
         "file:fighter_abilities.gon"
       ],
       "template": "melee_attack",
+      "icon_shell_frame": "attack",
       "frame_number": 343,
       "image_path": "AbilityIcon/343.png",
       "source_type": "ability",
@@ -34424,6 +34455,8 @@
         "file:fighter_abilities.gon"
       ],
       "template": "melee_attack",
+      "icon_shell_frame": "attack",
+      "icon_shell_frame_upgraded": "multihit_attack",
       "frame_number": 371,
       "image_path": "AbilityIcon/371.png",
       "source_type": "ability",
@@ -34548,6 +34581,7 @@
         "file:finalboss_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -36223,6 +36257,7 @@
         "file:finalboss_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -36283,6 +36318,7 @@
         "file:finalboss_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -36906,6 +36942,7 @@
         "file:guillotina_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -37959,6 +37996,7 @@
         "file:guillotina_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -38022,6 +38060,7 @@
         "file:guillotina_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -38082,6 +38121,7 @@
         "file:guillotina_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -38391,6 +38431,7 @@
         "file:guillotina_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -38454,6 +38495,7 @@
         "file:guillotina_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -38680,6 +38722,7 @@
         "file:hunter_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 63,
       "image_path": "AbilityIcon/63.png",
       "source_type": "ability",
@@ -38756,6 +38799,7 @@
         "file:hunter_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 64,
       "image_path": "AbilityIcon/64.png",
       "source_type": "ability",
@@ -39356,6 +39400,7 @@
         "file:hunter_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 61,
       "image_path": "AbilityIcon/61.png",
       "source_type": "ability",
@@ -41497,6 +41542,7 @@
         "file:hunter_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 95,
       "image_path": "AbilityIcon/95.png",
       "source_type": "ability",
@@ -45383,6 +45429,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -48394,6 +48441,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -48936,6 +48984,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -49244,6 +49293,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -49490,6 +49540,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -49612,6 +49663,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -49856,6 +49908,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -50345,6 +50398,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -50465,6 +50519,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -51079,6 +51134,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -51323,6 +51379,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -51445,6 +51502,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -52181,6 +52239,7 @@
         "file:item_abilities.gon"
       ],
       "template": "melee_spell",
+      "icon_shell_frame": "attack",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -54289,6 +54348,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -54351,6 +54411,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -55691,6 +55752,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -55753,6 +55815,7 @@
         "file:item_abilities.gon"
       ],
       "template": "melee_attack",
+      "icon_shell_frame": "attack",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -56333,6 +56396,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -56635,6 +56699,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -56755,6 +56820,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -58216,6 +58282,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -58398,6 +58465,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -58771,6 +58839,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -59195,6 +59264,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -59255,6 +59325,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -59872,6 +59943,7 @@
         "file:item_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -61203,6 +61275,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -61265,6 +61338,7 @@
         "file:item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -61730,6 +61804,7 @@
         "file:jester_abilities.gon"
       ],
       "template": "spell",
+      "icon_shell_frame": "attack",
       "frame_number": 857,
       "image_path": "AbilityIcon/857.png",
       "source_type": "ability",
@@ -67041,6 +67116,7 @@
         "file:mage_abilities.gon"
       ],
       "template": "spell",
+      "icon_shell_frame": "attack",
       "frame_number": 259,
       "image_path": "AbilityIcon/259.png",
       "source_type": "ability",
@@ -67205,6 +67281,7 @@
         "file:mage_abilities.gon"
       ],
       "template": "spell",
+      "icon_shell_frame": "attack",
       "frame_number": 257,
       "image_path": "AbilityIcon/257.png",
       "source_type": "ability",
@@ -67287,6 +67364,7 @@
         "file:mage_abilities.gon"
       ],
       "template": "lobbed_attack",
+      "icon_shell_frame": "attack",
       "frame_number": 256,
       "image_path": "AbilityIcon/256.png",
       "source_type": "ability",
@@ -68333,6 +68411,7 @@
         "file:medic_abilities.gon"
       ],
       "template": "melee_spell",
+      "icon_shell_frame": "big_damage",
       "frame_number": 279,
       "image_path": "AbilityIcon/279.png",
       "source_type": "ability",
@@ -69337,6 +69416,7 @@
         "file:medic_abilities.gon"
       ],
       "template": "spell",
+      "icon_shell_frame": "attack",
       "frame_number": 276,
       "image_path": "AbilityIcon/276.png",
       "source_type": "ability",
@@ -70122,6 +70202,7 @@
         "file:medic_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 295,
       "image_path": "AbilityIcon/295.png",
       "source_type": "ability",
@@ -70916,6 +70997,7 @@
         "file:medic_abilities.gon"
       ],
       "template": "dash_attack",
+      "icon_shell_frame": "attack",
       "frame_number": 301,
       "image_path": "AbilityIcon/301.png",
       "source_type": "ability",
@@ -71932,6 +72014,7 @@
         "file:medic_abilities.gon"
       ],
       "template": "targeted_status",
+      "icon_shell_frame_upgraded": "big_damage",
       "frame_number": 316,
       "image_path": "AbilityIcon/316.png",
       "source_type": "ability",
@@ -73788,6 +73871,7 @@
         "file:monk_abilities.gon"
       ],
       "template": "dash_attack",
+      "icon_shell_frame": "attack",
       "frame_number": 577,
       "image_path": "AbilityIcon/577.png",
       "source_type": "ability",
@@ -75090,6 +75174,7 @@
         "file:monk_abilities.gon"
       ],
       "template": "move",
+      "icon_shell_frame": "attack",
       "frame_number": 594,
       "image_path": "AbilityIcon/594.png",
       "source_type": "ability",
@@ -75556,6 +75641,7 @@
         "file:monk_abilities.gon"
       ],
       "template": "self_buff",
+      "icon_shell_frame": "multihit_attack",
       "frame_number": 604,
       "image_path": "AbilityIcon/604.png",
       "source_type": "ability",
@@ -76160,6 +76246,7 @@
         "file:monk_abilities.gon"
       ],
       "template": "spell",
+      "icon_shell_frame": "attack",
       "frame_number": 613,
       "image_path": "AbilityIcon/613.png",
       "source_type": "ability",
@@ -76458,6 +76545,7 @@
         "file:monk_abilities.gon"
       ],
       "template": "spell",
+      "icon_shell_frame": "attack",
       "frame_number": 609,
       "image_path": "AbilityIcon/609.png",
       "source_type": "ability",
@@ -76614,6 +76702,7 @@
         "file:monk_abilities.gon"
       ],
       "template": "dash_attack",
+      "icon_shell_frame_upgraded": "attack",
       "frame_number": 607,
       "image_path": "AbilityIcon/607.png",
       "source_type": "ability",
@@ -76692,6 +76781,7 @@
         "file:monk_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 606,
       "image_path": "AbilityIcon/606.png",
       "source_type": "ability",
@@ -77138,6 +77228,7 @@
         "file:monk_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 615,
       "image_path": "AbilityIcon/615.png",
       "source_type": "ability",
@@ -78464,6 +78555,7 @@
         "file:necromancer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 396,
       "image_path": "AbilityIcon/396.png",
       "source_type": "ability",
@@ -78900,6 +78992,7 @@
         "file:necromancer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 402,
       "image_path": "AbilityIcon/402.png",
       "source_type": "ability",
@@ -79050,6 +79143,7 @@
         "file:necromancer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 404,
       "image_path": "AbilityIcon/404.png",
       "source_type": "ability",
@@ -79204,6 +79298,7 @@
         "file:necromancer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 406,
       "image_path": "AbilityIcon/406.png",
       "source_type": "ability",
@@ -80553,6 +80648,7 @@
         "file:necromancer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 416,
       "image_path": "AbilityIcon/416.png",
       "source_type": "ability",
@@ -80627,6 +80723,7 @@
         "file:necromancer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 417,
       "image_path": "AbilityIcon/417.png",
       "source_type": "ability",
@@ -81427,6 +81524,7 @@
         "file:necromancer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 428,
       "image_path": "AbilityIcon/428.png",
       "source_type": "ability",
@@ -82201,6 +82299,7 @@
         "file:new_item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -82501,6 +82600,7 @@
         "file:new_item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -83115,6 +83215,7 @@
         "file:new_item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -83175,6 +83276,7 @@
         "file:new_item_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -85659,6 +85761,7 @@
         "file:psychic_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 654,
       "image_path": "AbilityIcon/654.png",
       "source_type": "ability",
@@ -86653,6 +86756,7 @@
         "file:psychic_abilities.gon"
       ],
       "template": "spell",
+      "icon_shell_frame": "attack",
       "frame_number": 665,
       "image_path": "AbilityIcon/665.png",
       "source_type": "ability",
@@ -86733,6 +86837,7 @@
         "file:psychic_abilities.gon"
       ],
       "template": "spell",
+      "icon_shell_frame": "attack",
       "frame_number": 664,
       "image_path": "AbilityIcon/664.png",
       "source_type": "ability",
@@ -88064,6 +88169,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -88320,6 +88426,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -88383,6 +88490,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -88446,6 +88554,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -89778,6 +89887,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -89841,6 +89951,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -90400,6 +90511,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -90776,6 +90888,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -91599,6 +91712,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -92054,6 +92168,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -93690,6 +93805,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -94254,6 +94370,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -94629,6 +94746,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -95132,6 +95250,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -96432,6 +96551,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -99228,6 +99348,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -99606,6 +99727,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -100492,6 +100614,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -101556,6 +101679,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -105536,6 +105660,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -109519,6 +109644,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -110861,6 +110987,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -111113,6 +111240,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -112090,6 +112218,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -112647,6 +112776,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -113025,6 +113155,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -113153,6 +113284,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -113399,6 +113531,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -113639,6 +113772,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -115510,6 +115644,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -115990,6 +116125,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -116833,6 +116969,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -118679,6 +118816,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -118933,6 +119071,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -120391,6 +120530,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -122239,6 +122379,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -122730,6 +122871,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -123030,6 +123172,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -124206,6 +124349,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -124266,6 +124410,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -124326,6 +124471,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -124633,6 +124779,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -125303,6 +125450,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -125792,6 +125940,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -126035,6 +126184,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -126158,6 +126308,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -126650,6 +126801,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -127929,6 +128081,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -128330,6 +128483,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": 545,
       "image_path": "AbilityIcon/545.png",
       "source_type": "ability",
@@ -129078,6 +129232,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": 716,
       "image_path": "AbilityIcon/716.png",
       "source_type": "ability",
@@ -129144,6 +129299,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": 700,
       "image_path": "AbilityIcon/700.png",
       "source_type": "ability",
@@ -129643,6 +129799,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -129703,6 +129860,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -129943,6 +130101,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -130127,6 +130286,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -131758,6 +131918,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -132549,6 +132710,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -133155,6 +133317,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -133912,6 +134075,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -135324,6 +135488,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -135684,6 +135849,7 @@
         "file:special_enemy_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -136460,6 +136626,7 @@
         "file:tank_abilities.gon"
       ],
       "template": "melee_attack",
+      "icon_shell_frame": "attack",
       "frame_number": 111,
       "image_path": "AbilityIcon/111.png",
       "source_type": "ability",
@@ -138787,6 +138954,7 @@
         "file:tank_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "damage",
       "frame_number": 140,
       "image_path": "AbilityIcon/140.png",
       "source_type": "ability",
@@ -140645,6 +140813,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -140708,6 +140877,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141263,6 +141433,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141323,6 +141494,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141383,6 +141555,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141443,6 +141616,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141503,6 +141677,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141563,6 +141738,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141623,6 +141799,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141683,6 +141860,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141743,6 +141921,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141803,6 +141982,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141863,6 +142043,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141923,6 +142104,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -141983,6 +142165,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -142043,6 +142226,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -142103,6 +142287,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -142163,6 +142348,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -142291,6 +142477,7 @@
         "file:terminator_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -145577,6 +145764,7 @@
         "file:thief_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 177,
       "image_path": "AbilityIcon/177.png",
       "source_type": "ability",
@@ -146629,6 +146817,7 @@
         "file:thief_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 191,
       "image_path": "AbilityIcon/191.png",
       "source_type": "ability",
@@ -148727,6 +148916,7 @@
         "file:throbbing_king_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -148967,6 +149157,7 @@
         "file:throbbing_king_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "ability",
@@ -149407,6 +149598,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 681,
       "image_path": "AbilityIcon/681.png",
       "source_type": "ability",
@@ -150105,6 +150297,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 688,
       "image_path": "AbilityIcon/688.png",
       "source_type": "ability",
@@ -150559,6 +150752,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 694,
       "image_path": "AbilityIcon/694.png",
       "source_type": "ability",
@@ -150796,6 +150990,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spell",
+      "icon_shell_frame": "attack",
       "frame_number": 697,
       "image_path": "AbilityIcon/697.png",
       "source_type": "ability",
@@ -151022,6 +151217,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 700,
       "image_path": "AbilityIcon/700.png",
       "source_type": "ability",
@@ -151098,6 +151294,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 701,
       "image_path": "AbilityIcon/701.png",
       "source_type": "ability",
@@ -151716,6 +151913,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 709,
       "image_path": "AbilityIcon/709.png",
       "source_type": "ability",
@@ -152202,6 +152400,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 716,
       "image_path": "AbilityIcon/716.png",
       "source_type": "ability",
@@ -152777,6 +152976,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 728,
       "image_path": "AbilityIcon/728.png",
       "source_type": "ability",
@@ -153089,6 +153289,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 724,
       "image_path": "AbilityIcon/724.png",
       "source_type": "ability",
@@ -153381,6 +153582,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 729,
       "image_path": "AbilityIcon/729.png",
       "source_type": "ability",
@@ -153583,6 +153785,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 730,
       "image_path": "AbilityIcon/730.png",
       "source_type": "ability",
@@ -153727,6 +153930,7 @@
         "file:tinkerer_abilities.gon"
       ],
       "template": "spawn",
+      "icon_shell_frame": "nodamage",
       "frame_number": 731,
       "image_path": "AbilityIcon/731.png",
       "source_type": "ability",
@@ -155661,6 +155865,7 @@
       "ability_class": null,
       "ability_pools": [],
       "template": null,
+      "icon_shell_frame": "nodamage",
       "frame_number": null,
       "image_path": null,
       "source_type": "template",

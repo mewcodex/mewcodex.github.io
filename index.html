@@ -1396,8 +1396,8 @@
     </style>
     <link rel="stylesheet" href="game-fonts.css">
     <link rel="stylesheet" href="skill-icons/palette.css">
-    <link rel="stylesheet" href="skill-icons.css">
-    <link rel="stylesheet" href="skill-icons/geometry.css">
+    <link rel="stylesheet" href="skill-icons.css?v=2">
+    <link rel="stylesheet" href="skill-icons/geometry.css?v=2">
 </head>
 
 <body>
@@ -1568,7 +1568,7 @@
     </div>
 
     <script src="js/codex-utils.js"></script>
-    <script src="js/skill-icons.js"></script>
+    <script src="js/skill-icons.js?v=2"></script>
     <script src="js/codex-i18n.js"></script>
     <script src="js/codex-components.js"></script>
     <script>
@@ -2523,247 +2523,24 @@
                 const localizedDescription2 = getLocalizedText(ability.description2_texts, ability.description_2);
                 const classLabel = ability.ability_class ? getClassLabel(ability.ability_class) : '';
                 const editorNoteText = getEditorNote(ability.ability_code);
-                const buildStatsHtml = (cost, damage, targetText, castAgainValue, iconDamageDisplay, iconDamageDisplaySuffix, isUpgraded) => {
-                    const rawDamageValue = damage?.value;
-                    const rawHealValue = damage?.heal_value;
-                    const manaValue = cost?.mana !== null && cost?.mana !== undefined ? cost.mana : null;
-                    const damageType = damage?.type || 'physical';
-
-                    const parseMultihitTimes = (text) => {
-                        if (!text) {
-                            return null;
-                        }
-                        const rawText = String(text);
-                        const multihitMatch = rawText.match(/\bmultihit\s+([^\s]+)/);
-                        if (multihitMatch) {
-                            const value = multihitMatch[1];
-                            return { value, isRange: false, isFormula: !isPureNumber(value) };
-                        }
-                        const minMatch = rawText.match(/\bmultihit_min\s+([^\s]+)/);
-                        const maxMatch = rawText.match(/\bmultihit_max\s+([^\s]+)/);
-                        const minValue = minMatch ? minMatch[1] : null;
-                        const maxValue = maxMatch ? maxMatch[1] : null;
-                        if (minValue && maxValue) {
-                            if (minValue === maxValue) {
-                                return { value: minValue, isRange: false, isFormula: !isPureNumber(minValue) };
-                            }
-                            return { value: `${minValue}~${maxValue}`, isRange: true, isFormula: false };
-                        }
-                        if (minValue) {
-                            return { value: minValue, isRange: false, isFormula: !isPureNumber(minValue) };
-                        }
-                        if (maxValue) {
-                            return { value: maxValue, isRange: false, isFormula: !isPureNumber(maxValue) };
-                        }
-                        return null;
+                const buildStatsHtml = (stats, isUpgraded) => {
+                    if (!stats.damage && stats.mana === null) return { ...stats, html: '' };
+                    let html = `<div class="ability-stats${isUpgraded ? ' upgraded' : ''} detailed">`;
+                    const addLine = (icon, alt, value, isFormula, title) => {
+                        const detail = isFormula ? withAttributeIcons(String(value)) : escapeHtml(String(value));
+                        html += `<div class="stat-line"${title ? ` title="${escapeHtml(title)}"` : ''}>
+                            <img src="res/${icon}.png" alt="${alt}" class="stat-icon" onerror="this.style.display='none'">
+                            <div class="stat-value detailed${isFormula ? ' formula' : ''}">${detail}</div>
+                        </div>`;
                     };
-
-                    const isPureNumber = (rawValue) => {
-                        if (rawValue === null || rawValue === undefined) {
-                            return false;
-                        }
-                        const text = String(rawValue).trim();
-                        return text !== '' && !isNaN(text);
-                    };
-
-                    const isSingleAttribute = (rawValue) => {
-                        if (typeof rawValue !== 'string') {
-                            return false;
-                        }
-                        return ['str', 'dex', 'con', 'int', 'spd', 'lck', 'cha']
-                            .includes(rawValue.trim().toLowerCase());
-                    };
-
-                    const isRangeValue = (rawValue) => {
-                        if (typeof rawValue !== 'string') {
-                            return false;
-                        }
-                        return /^\d+\s*-\s*\d+$/.test(rawValue.trim());
-                    };
-
-                    const isZeroValue = (rawValue) => {
-                        if (rawValue === null || rawValue === undefined) {
-                            return false;
-                        }
-                        const text = String(rawValue).trim();
-                        if (text === '' || isNaN(text)) {
-                            return false;
-                        }
-                        return Number(text) === 0;
-                    };
-
-                    const formatIconDisplayValue = (value) => {
-                        if (value === null || value === undefined) {
-                            return value;
-                        }
-                        return String(value).replace(/-/g, '~');
-                    };
-
-                    const addOneToCastAgain = (rawValue) => {
-                        if (rawValue === null || rawValue === undefined) {
-                            return null;
-                        }
-                        const text = String(rawValue).trim();
-                        if (text === '') {
-                            return null;
-                        }
-                        if (isPureNumber(text)) {
-                            return String(Number(text) + 1);
-                        }
-                        const rangeMatch = text.match(/^(\d+)\s*-\s*(\d+)$/);
-                        if (rangeMatch) {
-                            const minValue = Number(rangeMatch[1]) + 1;
-                            const maxValue = Number(rangeMatch[2]) + 1;
-                            return `${minValue}-${maxValue}`;
-                        }
-                        const leadMatch = text.match(/^(\d+)\s*([+-])\s*(.+)$/);
-                        if (leadMatch) {
-                            const baseValue = Number(leadMatch[1]) + 1;
-                            return `${baseValue}${leadMatch[2]}${leadMatch[3].trim()}`;
-                        }
-                        const tailMatch = text.match(/^(.+?)\s*\+\s*(\d+)$/);
-                        if (tailMatch) {
-                            const baseValue = Number(tailMatch[2]) + 1;
-                            return `${tailMatch[1].trim()}+${baseValue}`;
-                        }
-                        return `1+${text}`;
-                    };
-
-                    const parseCastAgainTimes = (rawValue) => {
-                        if (!rawValue && rawValue !== 0) {
-                            return null;
-                        }
-                        const totalValue = addOneToCastAgain(rawValue);
-                        if (!totalValue) {
-                            return null;
-                        }
-                        const isRange = isRangeValue(totalValue);
-                        const isFormula = !isPureNumber(totalValue) && !isRange;
-                        return { value: totalValue, isRange, isFormula };
-                    };
-
-                    const parseIconDamageSuffixTimes = (rawValue) => {
-                        if (!rawValue) {
-                            return null;
-                        }
-                        const match = String(rawValue).trim().match(/^x(\d+)$/i);
-                        if (!match) {
-                            return null;
-                        }
-                        return { value: match[1], isRange: false, isFormula: false };
-                    };
-
-                    const shouldHideDamage = isZeroValue(rawDamageValue);
-                    const shouldHideHeal = isZeroValue(rawHealValue);
-                    const damageValue = shouldHideDamage
-                        ? { value: null, display: null, pretty: null }
-                        : formatStatValue(rawDamageValue);
-                    const healValue = shouldHideHeal
-                        ? { value: null, display: null, pretty: null }
-                        : formatStatValue(rawHealValue);
-
-                    // Determine if value should be treated as a formula.
-                    const isFormulaValue = (rawValue) => {
-                        if (rawValue === null || rawValue === undefined || rawValue === '') {
-                            return false;
-                        }
-                        if (!isNaN(rawValue)) {
-                            return false;
-                        }
-                        if (typeof rawValue === 'string' && /^\d+\s*-\s*\d+$/.test(rawValue.trim())) {
-                            return false;
-                        }
-                        if (typeof rawValue === 'string' && rawValue.length <= 3) {
-                            return false;
-                        }
-                        return true;
-                    };
-
-                    const damageIsFormula = isFormulaValue(damageValue.value);
-                    const healIsFormula = isFormulaValue(healValue.value);
-                    const manaIsFormula = isFormulaValue(manaValue);
-                    const manaDisplay = manaValue !== null ? manaValue : null;
-                    const iconDamageDisplayText = iconDamageDisplay !== null && iconDamageDisplay !== undefined
-                        ? String(iconDamageDisplay).trim()
-                        : '';
-
-                    let statsHtml = `<div class="ability-stats${isUpgraded ? ' upgraded' : ''} detailed">`;
-
-                    const addDetailedLine = (icon, alt, value, isFormula, title) => {
-                        statsHtml += `<div class="stat-line"${title ? ` title="${escapeHtml(title)}"` : ''}>`;
-                        statsHtml += `<img src="res/${icon}.png" alt="${alt}" class="stat-icon" onerror="this.style.display='none'">`;
-                        const detailValue = isFormula ? withAttributeIcons(String(value)) : escapeHtml(String(value));
-                        statsHtml += `<div class="stat-value detailed${isFormula ? ' formula' : ''}">${detailValue}</div>`;
-                        statsHtml += '</div>';
-                    };
-
-                    const hasDamage = damageValue.display || healValue.display;
-                    let cardDamage = null;
-                    if (hasDamage) {
-                        const isHeal = !!healValue.display && !damageValue.display;
-                        const typeIcon = isHeal ? 'heal' : (damageType || 'physical');
-                        const rawValue = damageValue.value || healValue.value;
-                        const prettyValue = damageValue.pretty || healValue.pretty || rawValue;
-                        const isIconDamageDisplay = iconDamageDisplayText
-                            && rawValue !== null
-                            && rawValue !== undefined
-                            && String(rawValue).trim() === iconDamageDisplayText;
-                        const rawDisplayValue = isIconDamageDisplay
-                            ? formatIconDisplayValue(rawValue)
-                            : rawValue;
-                        const prettyDisplayValue = isIconDamageDisplay
-                            ? formatIconDisplayValue(prettyValue)
-                            : prettyValue;
-                        const multihitTimes = parseMultihitTimes(targetText);
-                        const castAgainTimes = multihitTimes
-                            ? null
-                            : parseCastAgainTimes(castAgainValue);
-                        const suffixTimes = (multihitTimes || castAgainTimes)
-                            ? null
-                            : parseIconDamageSuffixTimes(iconDamageDisplaySuffix);
-                        const timesInfo = multihitTimes || castAgainTimes || suffixTimes;
-                        if (timesInfo && rawValue !== null && rawValue !== undefined) {
-                            const valueText = String(rawDisplayValue);
-                            const valueNeedsBrackets = !(isPureNumber(valueText) || isSingleAttribute(valueText));
-                            const valueDisplay = valueNeedsBrackets ? `[${valueText}]` : valueText;
-                            const timesDisplay = timesInfo.isRange || timesInfo.isFormula
-                                ? `[${timesInfo.value}]`
-                                : String(timesInfo.value);
-                            const combinedValue = `${valueDisplay}x${timesDisplay}`;
-                            cardDamage = { type: typeIcon, value: combinedValue };
-                            addDetailedLine(
-                                typeIcon,
-                                typeIcon,
-                                combinedValue,
-                                damageIsFormula || healIsFormula || valueNeedsBrackets || timesInfo.isRange || timesInfo.isFormula,
-                                combinedValue
-                            );
-                        } else {
-                            const valueDisplay = prettyDisplayValue;
-                            cardDamage = { type: typeIcon, value: valueDisplay };
-                            addDetailedLine(
-                                typeIcon,
-                                typeIcon,
-                                valueDisplay,
-                                damageIsFormula || healIsFormula,
-                                valueDisplay
-                            );
-                        }
+                    if (stats.damage) {
+                        const { type, value, isFormula } = stats.damage;
+                        addLine(type, type, value, isFormula, stats.damage.hits ? value : null);
                     }
-                    if (manaDisplay !== null) {
-                        const manaValueDisplay = manaDisplay;
-                        addDetailedLine(
-                            'cost',
-                            'mana',
-                            manaValueDisplay,
-                            manaIsFormula,
-                            t('manaCost')
-                        );
+                    if (stats.mana !== null) {
+                        addLine('cost', 'mana', stats.mana, isFormulaValue(stats.mana), t('manaCost'));
                     }
-
-                    statsHtml += '</div>';
-                    const hasMana = manaDisplay !== null;
-                    return { html: hasDamage || hasMana ? statsHtml : '', mana: manaDisplay, damage: cardDamage };
+                    return { ...stats, html: html + '</div>' };
                 };
 
                 const normalizeCost = (upgradedCost, baseCost) => {
@@ -2813,16 +2590,7 @@
                         && areValuesEqual(left.type, right.type);
                 };
 
-                // Build base stats only
-                const baseStats = buildStatsHtml(
-                    ability.cost,
-                    ability.damage,
-                    ability.target_text,
-                    ability.cast_again,
-                    ability.icon_damage_display,
-                    ability.icon_damage_display_suffix,
-                    false
-                );
+                const baseStats = buildStatsHtml(getAbilitySkillStats(ability), false);
 
                 // Build upgraded stats only (if they exist)
                 let upgradedStats = null;
@@ -2855,15 +2623,14 @@
 
                     if (shouldShowUpgradedStats) {
                         const upgradedTargetText = ability.target_text_upgraded || ability.target_text;
-                        upgradedStats = buildStatsHtml(
+                        upgradedStats = buildStatsHtml(getSkillStats(
                             upgradedCost,
                             damageForDisplay,
                             upgradedTargetText,
                             upgradedCastAgain,
                             upgradedIconDamageDisplay,
-                            upgradedIconDamageDisplaySuffix,
-                            true
-                        );
+                            upgradedIconDamageDisplaySuffix
+                        ), true);
                     }
                 }
 
@@ -2871,7 +2638,7 @@
                 const upgradedType = normalizeSkillType(ability.type_icon_upgraded ?? baseType);
                 const baseTags = normalizeSkillTags(ability.tags_rendered);
                 const upgradedTags = normalizeSkillTags(ability.tags_rendered_upgraded ?? baseTags);
-                const showUpgraded = upgradedType !== baseType
+                const showUpgraded = upgradedStats !== null || ability.icon_shell_frame_upgraded || upgradedType !== baseType
                     || upgradedTags.length !== baseTags.length
                     || upgradedTags.some((tag, i) => tag !== baseTags[i]);
 
@@ -2879,7 +2646,11 @@
                     <div class="icon-column${upgraded ? ' upgraded' : ''}">
                         <div class="icon-row">
                             <button type="button" class="skill-icon-button" title="${escapeHtml(nameTitle)}">
-                                ${renderSkillIcon('ability', ability.frame_number, displayName, { type, tags, stats, skillClass: ability.ability_class })}
+                                ${renderSkillIcon('ability', ability.frame_number, displayName, {
+                                    type, tags, stats, skillClass: ability.ability_class, upgraded,
+                                    basicAttack: isBasicAttack(ability),
+                                    shellFrame: (upgraded && ability.icon_shell_frame_upgraded) || ability.icon_shell_frame,
+                                })}
                             </button>
                             <div class="stats-stack">${html}</div>
                         </div>
@@ -3066,50 +2837,6 @@
 
             currentPage = 1;
             displayAbilities(sortedAbilities);
-        }
-
-        // Format stat values: if numeric, show as-is; if formula, show "?"
-        function formatStatValue(value) {
-            if (value === null || value === undefined) {
-                return { value: null, display: null, pretty: null };
-            }
-
-            if (typeof value === 'string') {
-                const trimmed = value.trim();
-                const lowered = trimmed.toLowerCase();
-                if (['str', 'dex', 'con', 'int', 'spd', 'lck', 'cha'].includes(lowered)) {
-                    return { value: trimmed, display: withAttributeIcons(lowered), pretty: trimmed };
-                }
-                if (/^\d+\s*-\s*\d+$/.test(trimmed)) {
-                    return { value: trimmed, display: trimmed, pretty: trimmed };
-                }
-            }
-
-            // Check if it's a number or numeric string
-            if (!isNaN(value) && value !== '') {
-                return { value: value, display: value, pretty: value };
-            }
-
-            // Short non-numeric values (e.g., "X") should be shown directly.
-            if (typeof value === 'string' && value.length <= 3) {
-                return { value: value, display: value, pretty: value };
-            }
-
-            // It's a formula or expression
-            const pretty = prettifyFormula(value);
-            return { value: value, display: '?', pretty: pretty };
-        }
-
-        function prettifyFormula(value) {
-            if (typeof value !== 'string') {
-                return value;
-            }
-            let text = value;
-            text = text.replace(/ceil\(X\/2\)/g, '(X+1)/2');
-            text = text.replace(/floor\(X\*\.25\)/g, 'X*0.25');
-            text = text.replace(/floor\(X\*0\.25\)/g, 'X*0.25');
-            text = text.replace(/(^|[^0-9])\.(\d)/g, '$10.$2');
-            return text;
         }
 
         // Parse rich text markup in descriptions
