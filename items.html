@@ -481,36 +481,6 @@
             text-align: center;
         }
 
-        .item-icon-wrapper {
-            display: inline-block;
-            width: 64px;
-            height: 64px;
-            background-size: contain;
-            background-repeat: no-repeat;
-            background-position: center;
-            position: relative;
-        }
-
-        .item-icon {
-            width: 48px;
-            height: 48px;
-            object-fit: contain;
-            cursor: zoom-in;
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-        }
-
-        .item-icon-rare {
-            top: 55%;
-        }
-
-        .item-icon-wrapper:hover .item-icon,
-        .item-icon-wrapper:hover .item-icon-rare {
-            transform: translate(-50%, -50%) scale(1.1);
-        }
-
         .part-icon {
             display: inline-block;
             width: 14px;
@@ -917,11 +887,9 @@
         }
 
         .modal-content {
-            margin: auto;
-            display: block;
-            max-width: 90%;
-            max-height: 90vh;
-            margin-top: 5%;
+            --equipment-icon-size: min(220px, 75vw, 75vh);
+            width: max-content;
+            margin: 5vh auto 0;
             animation: slideIn 0.3s;
         }
 
@@ -971,14 +939,8 @@
                 font-size: 0.9em;
             }
 
-            .item-icon-wrapper {
-                width: 48px;
-                height: 48px;
-            }
-
-            .item-icon {
-                width: 36px;
-                height: 36px;
+            .image-cell {
+                --equipment-icon-size: 48px;
             }
 
             .description {
@@ -1012,6 +974,7 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="equipment-icons.css">
 </head>
 
 <body>
@@ -1132,10 +1095,11 @@
 
     <div id="imageModal" class="modal">
         <span class="modal-close" onclick="closeModal()">&times;</span>
-        <img class="modal-content" id="modalImage">
+        <div class="modal-content" id="modalImage"></div>
     </div>
 
     <script src="js/codex-utils.js"></script>
+    <script src="js/equipment-icons.js"></script>
     <script src="js/codex-i18n.js"></script>
     <script src="js/codex-components.js"></script>
     <script>
@@ -2023,35 +1987,6 @@
             setTimeout(() => target.classList.remove('hash-target'), 2000);
         }
 
-        function getItemIconPath(item) {
-            const kindMap = {
-                'trinket': 'TrinketIcon',
-                'weapon': 'WeaponIcon',
-                'neck': 'NeckItemIcon',
-                'face': 'FaceItemIcon',
-                'head': 'HeadItemIcon',
-            };
-            const folder = kindMap[item.kind] || 'TrinketIcon';
-            return `${folder}/${item.frame}.png`;
-        }
-
-        function getRarityBackgroundPath(item) {
-            // handle quest and sidequest and their -cursed variants:
-            if (item.rarity === 'quest' || item.rarity === 'sidequest') {
-                return `rarity/${item.rarity}${item.cursed ? 'cursed' : ''}.png`;
-            }
-            if (item.cursed) {
-                return 'rarity/cursed.png';
-            }
-            if (!item.rarity) return 'rarity/unknown.png';
-            // use uncommon for uncommmon
-            if (item.rarity === 'uncommmon') {
-                return `rarity/${item.is_consumable ? 'consumable_' : ''}uncommon.png`;
-            }
-            const prefix = item.is_consumable ? 'consumable_' : '';
-            return `rarity/${prefix}${item.rarity}.png`;
-        }
-
         function getPartIconPath(kind, isConsumable) {
             if (isConsumable) {
                 return 'parts/consumable.png';
@@ -2160,8 +2095,6 @@
                 const effectiveKind = getEffectiveKind(item);
                 const kindLabel = effectiveKind ? getKindLabel(effectiveKind) : '-';
                 const rarityLabel = item.rarity ? getRarityLabel(item.rarity) : '-';
-                const iconPath = getItemIconPath(item);
-                const rarityBgPath = getRarityBackgroundPath(item);
                 const partIconPath = getPartIconPath(effectiveKind, item.is_consumable);
 
                 let setsHtml = '';
@@ -2176,7 +2109,7 @@
 
                 const statsHtml = renderItemStats(item.stats);
                 const partIconHtml = partIconPath ? `<img src="${partIconPath}" class="part-icon" onerror="this.style.display='none'">` : '';
-                const iconClass = item.rarity === 'rare' ? 'item-icon item-icon-rare' : 'item-icon';
+                const equipmentIcon = renderEquipmentIcon(item, localizedName);
                 const refsHtml = buildRefsHtml(mergeRefs(item.refs, item.refs_upgraded));
                 const itemRef = { type: 'item', code: item.item_code };
                 const relatedAbilitiesHtml = buildBackrefsHtml(
@@ -2251,13 +2184,7 @@
                 return `
                     <tr id="${makeRowId('item', item.item_code || '')}" data-code="${escapeHtml(item.item_code || '')}">
                         <td class="image-cell">
-                            <div class="item-icon-wrapper" style="background-image: url('${rarityBgPath}')">
-                                <img src="${iconPath}" 
-                                     alt="${escapeHtml(localizedName)}"
-                                     class="${iconClass}"
-                                     onerror="this.style.display='none'"
-                                     onclick="openModal(this.src, '${escapeHtml(localizedName)}')">
-                            </div>
+                            ${equipmentIcon ? `<button type="button" class="equipment-image-button">${equipmentIcon}</button>` : ''}
                         </td>
                         <td>
                             <div class="item-name">${parseRichText(localizedName) || ''}</div>
@@ -2680,17 +2607,22 @@
             filterItems();
         }
 
-        function openModal(src, name) {
+        function openModal(icon) {
             const modal = document.getElementById('imageModal');
-            const img = document.getElementById('modalImage');
-            img.src = src;
-            img.alt = name;
+            const preview = icon.cloneNode(true);
+            preview.querySelector('.equipment-art').loading = 'eager';
+            document.getElementById('modalImage').replaceChildren(preview);
             modal.style.display = 'block';
         }
 
         function closeModal() {
             document.getElementById('imageModal').style.display = 'none';
         }
+
+        document.getElementById('tableBody').addEventListener('click', event => {
+            const button = event.target.closest('.equipment-image-button');
+            if (button) openModal(button.firstElementChild);
+        });
 
         document.getElementById('imageModal').onclick = function (event) {
             if (event.target === this) {

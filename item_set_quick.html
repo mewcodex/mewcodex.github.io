@@ -211,32 +211,9 @@
         }
 
         .set-item-link {
+            --equipment-icon-size: 66px;
             display: inline-flex;
             text-decoration: none;
-        }
-
-        .set-item-wrapper {
-            display: inline-block;
-            width: 66px;
-            height: 66px;
-            background-size: contain;
-            background-repeat: no-repeat;
-            background-position: center;
-            position: relative;
-        }
-
-        .set-item-icon {
-            width: 46px;
-            height: 46px;
-            object-fit: contain;
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-        }
-
-        .set-item-link:hover .set-item-icon {
-            transform: translate(-50%, -50%) scale(1.08);
         }
 
         .img-icon {
@@ -497,6 +474,7 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="equipment-icons.css">
 </head>
 
 <body>
@@ -549,6 +527,7 @@
 
     <script src="announcement.js"></script>
     <script src="js/codex-utils.js"></script>
+    <script src="js/equipment-icons.js"></script>
     <script src="js/codex-i18n.js"></script>
     <script src="js/codex-components.js"></script>
     <script>
@@ -857,33 +836,6 @@
             return resolveItemText(localizedName, item);
         }
 
-        function getItemIconPath(item) {
-            const kindMap = {
-                'trinket': 'TrinketIcon',
-                'weapon': 'WeaponIcon',
-                'neck': 'NeckItemIcon',
-                'face': 'FaceItemIcon',
-                'head': 'HeadItemIcon'
-            };
-            const folder = kindMap[item.kind] || 'TrinketIcon';
-            return `${folder}/${item.frame}.png`;
-        }
-
-        function getRarityBackgroundPath(item) {
-            if (item.rarity === 'quest' || item.rarity === 'sidequest') {
-                return `rarity/${item.rarity}${item.cursed ? 'cursed' : ''}.png`;
-            }
-            if (item.cursed) {
-                return 'rarity/cursed.png';
-            }
-            if (!item.rarity) return 'rarity/unknown.png';
-            if (item.rarity === 'uncommmon') {
-                return `rarity/${item.is_consumable ? 'consumable_' : ''}uncommon.png`;
-            }
-            const prefix = item.is_consumable ? 'consumable_' : '';
-            return `rarity/${prefix}${item.rarity}.png`;
-        }
-
         function renderSetItemsRow(items) {
             if (!items || items.length === 0) {
                 return `<div class="empty-state">${escapeHtml(t('noItems'))}</div>`;
@@ -891,18 +843,15 @@
             const lang = currentLanguage !== 'en' ? `?lang=${currentLanguage}` : '';
             return items.map(item => {
                 const name = getItemDisplayName(item);
-                const iconPath = item.frame !== null && item.frame !== undefined ? getItemIconPath(item) : '';
-                const rarityBg = getRarityBackgroundPath(item);
+                const icon = renderEquipmentIcon(item, name);
                 const itemCode = item.item_code || item.item_name || '';
                 const link = itemCode ? `items.html${lang}#${encodeURIComponent(itemCode)}` : `items.html${lang}`;
-                if (!iconPath) {
+                if (!icon) {
                     return '';
                 }
                 return `
                     <a href="${link}" class="set-item-link" title="${escapeHtml(name)}">
-                        <span class="set-item-wrapper" style="background-image: url('${rarityBg}')">
-                            <img src="${iconPath}" class="set-item-icon" alt="${escapeHtml(name)}" onerror="this.style.display='none'">
-                        </span>
+                        ${icon}
                     </a>
                 `;
             }).join('');

@@ -1,0 +1,32 @@
+.equipment-icon {
+    position: relative;
+    display: inline-block;
+    flex: none;
+    width: var(--equipment-icon-size, 64px);
+    height: var(--equipment-icon-size, 64px);
+    vertical-align: middle;
+}
+
+.equipment-icon > img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+.equipment-image-button {
+    display: inline-block;
+    padding: 0;
+    border: 0;
+    background: none;
+    cursor: zoom-in;
+}
+
+.equipment-image-button:hover .equipment-icon,
+.set-item-link:hover .equipment-icon,
+.achievement-icon-link:hover .equipment-icon {
+    transform: scale(1.08);
+}
