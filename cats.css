@@ -40,6 +40,7 @@
 }
 
 .cat-preview { position: sticky; top: 12px; }
+#previewHeading { scroll-margin-top: 72px; }
 
 #catCanvas {
     display: block;
@@ -166,6 +167,23 @@
     grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
 }
 
+.cat-preset-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+}
+
+.cat-preset-list button {
+    display: grid;
+    align-content: center;
+    gap: 3px;
+    text-align: start;
+    overflow-wrap: anywhere;
+}
+
+.cat-preset-list small { color: #605447; }
+.cat-preview-link { display: none; }
+
 .cat-swatches {
     display: flex;
     width: calc(100% - 4px);
@@ -185,6 +203,13 @@
     .cat-workbench { grid-template-columns: minmax(0, 1fr); gap: 10px; }
     .cat-preview, .cat-browser { padding: 10px; gap: 7px; }
     .cat-preview { position: static; }
+    .cat-preview-link {
+        display: inline-flex;
+        align-items: center;
+        min-height: 42px;
+        margin-bottom: 6px;
+        color: #66431d;
+    }
     .cat-part-buttons button { flex-basis: 21%; padding-inline: 3px; }
     #frameSlider { min-height: 32px; }
 }

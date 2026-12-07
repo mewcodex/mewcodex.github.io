@@ -8,13 +8,13 @@
     <link rel="stylesheet" href="codex-page.css?v=1">
     <script src="js/font-preference.js?v=1"></script>
     <link rel="stylesheet" href="game-fonts.css?v=4">
-    <link rel="stylesheet" href="cats.css?v=4">
+    <link rel="stylesheet" href="cats.css?v=5">
     <link rel="stylesheet" href="mobile.css?v=1">
     <script src="js/codex-utils.js?v=2" defer></script>
     <script src="js/codex-i18n.js" defer></script>
     <script src="js/codex-components.js?v=2" defer></script>
     <script src="announcement.js" defer></script>
-    <script src="js/cats.js?v=6" defer></script>
+    <script src="js/cats.js?v=7" defer></script>
 </head>
 <body class="cat-page">
     <button class="announcement-button" id="announcementButton" type="button" data-copy="announcementButton">Announcement</button>
@@ -52,6 +52,7 @@
             <div class="cat-workbench" id="workbench" hidden>
                 <section class="cat-preview" aria-labelledby="previewHeading">
                     <h2 id="previewHeading" data-copy="preview">Cat preview</h2>
+                    <p id="activePreset" class="cat-help" aria-live="polite"></p>
                     <canvas id="catCanvas" width="576" height="352" role="img" aria-label="Cat preview"></canvas>
                     <div class="cat-playback">
                         <label class="cat-action"><span data-copy="action">Animation</span><select id="actionSelect"></select></label>
@@ -73,6 +74,7 @@
                     <div class="cat-mode" role="group" aria-label="Appearance options">
                         <button type="button" data-panel="parts" aria-controls="partsPanel" aria-pressed="true" data-copy="parts">Parts and mutations</button>
                         <button type="button" data-panel="colors" aria-controls="colorsPanel" aria-pressed="false" data-copy="palettes">Palettes</button>
+                        <button type="button" data-panel="presets" aria-controls="presetsPanel" aria-pressed="false" data-copy="presets">Preset cats</button>
                     </div>
                     <div id="partsPanel">
                         <div id="partButtons" class="cat-part-buttons"></div>
@@ -99,6 +101,19 @@
                         </div>
                         <p id="colorStatus" class="cat-help"></p>
                         <div class="cat-tiles cat-palette-tiles" id="paletteResults"></div>
+                    </div>
+                    <div id="presetsPanel" hidden>
+                        <div class="cat-filters">
+                            <label><span data-copy="presetFilter">Version</span><select id="presetFilter"></select></label>
+                            <label><span data-copy="presetSearch">Search name or ID</span><input id="presetSearch" type="search"></label>
+                        </div>
+                        <a class="cat-preview-link" href="#previewHeading" data-copy="viewPreview" id="presetPreviewLink" hidden>View preview</a>
+                        <div id="presetResults" class="cat-preset-list"></div>
+                        <div class="cat-pagination" id="presetPagination">
+                            <button type="button" id="presetPrev" data-copy="previous">Previous</button>
+                            <output id="presetPage"></output>
+                            <button type="button" id="presetNext" data-copy="next">Next</button>
+                        </div>
                     </div>
                 </section>
             </div>
