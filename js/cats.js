@@ -50,7 +50,7 @@
     };
     const parts = ['body', 'head', 'legs', 'tail', 'ears', 'eyes', 'eyebrows', 'mouth', 'texture'];
     const tilePageSize = 36;
-    const assetRoot = 'cat-assets/';
+    const assetUrl = name => `cat-assets/${name}?v=2`;
     const defaultAction = 'standingIdle';
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const get = id => document.getElementById(id);
@@ -164,7 +164,7 @@
         result.setAttribute('aria-hidden', 'true');
         result.style.width = `${width * scale}px`;
         result.style.height = `${height * scale}px`;
-        result.style.backgroundImage = `url("${assetRoot}${file}")`;
+        result.style.backgroundImage = `url("${assetUrl(file)}")`;
         result.style.backgroundSize = `${atlasWidth * scale}px ${atlasHeight * scale}px`;
         result.style.backgroundPosition = `${-x * scale}px ${-y * scale}px`;
         return result;
@@ -265,7 +265,7 @@
             return existing;
         }
         const image = new Image();
-        image.src = assetRoot + filename;
+        image.src = assetUrl(filename);
         const decoded = image.decode().then(() => image).catch(error => {
             if (atlases.get(filename) === decoded) atlases.delete(filename);
             throw error;
@@ -520,7 +520,7 @@
         languageLabel();
         try {
             const [data, mutations] = await Promise.all([
-                fetchJsonWithFallback(assetRoot + 'catalog.json?v=1', 'cat catalog'),
+                fetchJsonWithFallback(assetUrl('catalog.json'), 'cat catalog'),
                 fetchJsonWithFallback('mutations_combined.json', 'mutations').catch(() => ({mutations: []})),
             ]);
             catalog = data;
