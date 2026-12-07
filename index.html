@@ -715,11 +715,10 @@
             object-fit: contain;
         }
 
-        .formula-icon {
-            width: 1.2em;
-            height: 1.2em;
-            vertical-align: -0.28em;
-            margin: 0 4px 0 2px;
+        .formula-variable {
+            color: #51412f;
+            text-decoration: underline dotted #a49685;
+            text-underline-offset: 0.18em;
         }
 
         .img-icon-stat {
@@ -1396,7 +1395,7 @@
     </style>
     <link rel="stylesheet" href="game-fonts.css">
     <link rel="stylesheet" href="skill-icons/palette.css">
-    <link rel="stylesheet" href="skill-icons.css?v=2">
+    <link rel="stylesheet" href="skill-icons.css?v=3">
     <link rel="stylesheet" href="skill-icons/geometry.css?v=2">
 </head>
 
@@ -1568,7 +1567,7 @@
     </div>
 
     <script src="js/codex-utils.js"></script>
-    <script src="js/skill-icons.js?v=2"></script>
+    <script src="js/skill-icons.js?v=3"></script>
     <script src="js/codex-i18n.js"></script>
     <script src="js/codex-components.js"></script>
     <script>
@@ -1656,7 +1655,7 @@
                 footerSource: 'Free fan site with data from game ability definitions and sprite mappings.',
                 formulaButton: 'Formula explanation',
                 formulaTitle: 'Formula explanation',
-                formulaBody: '<ul><li>bonus_melee_damage = str-5</li><li>bonus_melee_ability_damage = (str-5)/2</li><li>bonus_ranged_damage = (dex-5)/2</li><li>bonus_basic_spell_damage = unknown, most of the time 0</li><li>clamp(x, a, b) = min(max(x, a), b)</li><li>Multiplication and division are rounded towards 0.</li></ul>',
+                formulaBody: '<p>The top icon identifies the ability category. The icon beside the number identifies the damage or healing displayed by the HUD. Element tags are shown separately.</p><ul><li>bonus_melee_damage = str − 5 + other melee modifiers.</li><li>bonus_melee_ability_damage = trunc(bonus_melee_damage / 2).</li><li>bonus_ranged_damage = trunc((dex − 5) / 2) + other ranged modifiers.</li><li>bonus_basic_spell_damage is the basic-spell bonus. bonus_spell_damage_display is the separate spell bonus used in authored HUD formulas. Both start at zero before modifiers. Intelligence only enters a damage formula when the ability uses it.</li><li>X is defined by each ability. For example, Absorb uses current mana and Body Slam uses current HP.</li><li>trunc rounds towards zero. floor rounds down and ceil rounds up. clamp(x, a, b) = min(max(x, a), b).</li></ul>',
                 formula: 'Formula',
                 manaCost: 'Mana Cost',
                 rangeButtonLabel: 'Range',
@@ -1732,7 +1731,7 @@
                 footerSource: '这是一个免费同人站点，数据来自游戏能力定义与精灵映射。',
                 formulaButton: '公式说明',
                 formulaTitle: '公式说明',
-                formulaBody: '<ul><li>bonus_melee_damage = str-5</li><li>bonus_melee_ability_damage = (str-5)/2</li><li>bonus_ranged_damage = (dex-5)/2</li><li>bonus_basic_spell_damage = 未知，多数情况下为 0</li><li>clamp(x, a, b) = min(max(x, a), b)</li><li>乘法和除法结果向零取整。</li></ul>',
+                formulaBody: '<p>卡片顶部是技能类型，数字旁是 HUD 显示的伤害或治疗类别。元素标签独立显示。</p><ul><li>bonus_melee_damage = str − 5 + 其他近战伤害修正。</li><li>bonus_melee_ability_damage = trunc(bonus_melee_damage / 2)。</li><li>bonus_ranged_damage = trunc((dex − 5) / 2) + 其他远程伤害修正。</li><li>bonus_basic_spell_damage 是基础法术加成。bonus_spell_damage_display 是部分技能的 HUD 公式使用的另一项法术加成。两项初值均为 0，再计入对应修正。只有技能公式明确引用智力时，才把智力代入伤害计算。</li><li>X 由各技能定义。例如吸收取当前法力，泰山压顶取当前生命值。</li><li>trunc 向零截断，floor 向下取整，ceil 向上取整。clamp(x, a, b) = min(max(x, a), b)。</li></ul>',
                 formula: '公式',
                 manaCost: '法力值消耗',
                 rangeButtonLabel: '射程',
@@ -2527,18 +2526,18 @@
                     if (!stats.damage && stats.mana === null) return { ...stats, html: '' };
                     let html = `<div class="ability-stats${isUpgraded ? ' upgraded' : ''} detailed">`;
                     const addLine = (icon, alt, value, isFormula, title) => {
-                        const detail = isFormula ? withAttributeIcons(String(value)) : escapeHtml(String(value));
+                        const detail = withAttributeIcons(String(value));
                         html += `<div class="stat-line"${title ? ` title="${escapeHtml(title)}"` : ''}>
-                            <img src="res/${icon}.png" alt="${alt}" class="stat-icon" onerror="this.style.display='none'">
+                            <img src="res/${icon}.png" alt="${escapeHtml(alt)}" class="stat-icon" onerror="this.style.display='none'">
                             <div class="stat-value detailed${isFormula ? ' formula' : ''}">${detail}</div>
                         </div>`;
                     };
                     if (stats.damage) {
                         const { type, value, isFormula } = stats.damage;
-                        addLine(type, type, value, isFormula, stats.damage.hits ? value : null);
+                        addLine(type, skillDamageLabel(type, stats.damage.kind), value, isFormula, skillDamageHint(stats.damage));
                     }
                     if (stats.mana !== null) {
-                        addLine('cost', 'mana', stats.mana, isFormulaValue(stats.mana), t('manaCost'));
+                        addLine('cost', t('manaCost'), stats.mana, isFormulaValue(stats.mana), t('manaCost'));
                     }
                     return { ...stats, html: html + '</div>' };
                 };
@@ -2585,9 +2584,8 @@
                     if (!left || !right) {
                         return false;
                     }
-                    return areValuesEqual(left.value, right.value)
-                        && areValuesEqual(left.heal_value, right.heal_value)
-                        && areValuesEqual(left.type, right.type);
+                    return ['value', 'heal_value', 'type', 'kind', 'raw_value', 'raw_heal_value']
+                        .every(key => areValuesEqual(left[key], right[key]));
                 };
 
                 const baseStats = buildStatsHtml(getAbilitySkillStats(ability), false);
@@ -3006,71 +3004,30 @@
 
 
         function withAttributeIcons(text) {
-            if (!text) {
-                return '';
-            }
-            const escaped = escapeHtml(text);
-            const functionIconMap = {
-                bonus_melee_ability_damage: 'formula-melee',
-                bonus_basic_spell_damage: 'formula-unknown',
-                bonus_spell_damage_display: 'formula-unknown',
-                bonus_ranged_damage: 'formula-ranged',
-                bonus_melee_damage: 'formula-melee-ability'
-            };
-            const withFunctionIcons = escaped.replace(
-                /\b(bonus_melee_ability_damage|bonus_basic_spell_damage|bonus_spell_damage_display|bonus_ranged_damage|bonus_melee_damage)\b/g,
-                (match) => {
-                    const icon = functionIconMap[match];
-                    return `<img src="res/formula-icons/${icon}.svg" alt="${match}" class="formula-icon">`;
-                }
-            );
-            const iconMap = {
-                str: 'str',
-                dex: 'dex',
-                con: 'con',
-                int: 'int',
-                spd: 'spd',
-                lck: 'lck',
-                cha: 'cha'
-            };
-            return withFunctionIcons.replace(/\b(str|dex|con|int|spd|lck|cha)\b/gi, (match) => {
-                const key = match.toLowerCase();
-                const icon = mapFontIconName(iconMap[key]);
-                return `<img src="res/fonticon/${icon}.png" alt="${match}" class="img-icon img-icon-stat">`;
-            });
+            return withAttributeIconsHtml(escapeHtml(text));
         }
 
         function withAttributeIconsHtml(text) {
-            if (!text) {
-                return '';
-            }
-            const functionIconMap = {
-                bonus_melee_ability_damage: 'formula-melee',
-                bonus_basic_spell_damage: 'formula-unknown',
-                bonus_spell_damage_display: 'formula-unknown',
-                bonus_ranged_damage: 'formula-ranged',
-                bonus_melee_damage: 'formula-melee-ability'
+            if (!text) return '';
+            const variables = {
+                bonus_melee_damage: ['Melee bonus', '近战加成'],
+                bonus_melee_ability_damage: ['Melee skill bonus', '近战技能加成'],
+                bonus_ranged_damage: ['Ranged bonus', '远程加成'],
+                bonus_basic_spell_damage: ['Basic-spell bonus', '基础法术加成'],
+                bonus_spell_damage_display: ['Spell HUD bonus', '法术显示加成'],
+                item_aux: ['Item parameter', '道具参数'],
+                durability: ['Item durability', '道具耐久'],
+                level: ['Ability level', '技能等级'],
             };
-            const withFunctionIcons = text.replace(
-                /\b(bonus_melee_ability_damage|bonus_basic_spell_damage|bonus_spell_damage_display|bonus_ranged_damage|bonus_melee_damage)\b/g,
-                (match) => {
-                    const icon = functionIconMap[match];
-                    return `<img src="res/formula-icons/${icon}.svg" alt="${match}" class="formula-icon">`;
+            return text.replace(/\b(?:bonus_[a-z_]+|item_aux|durability|level|str|dex|con|int|spd|lck|cha)\b/g, match => {
+                if (variables[match]) {
+                    const label = variables[match][currentLanguage === 'zh' ? 1 : 0];
+                    return `<span class="formula-variable" title="${match}">${escapeHtml(label)}</span>`;
                 }
-            );
-            const iconMap = {
-                str: 'str',
-                dex: 'dex',
-                con: 'con',
-                int: 'int',
-                spd: 'spd',
-                lck: 'lck',
-                cha: 'cha'
-            };
-            return withFunctionIcons.replace(/\b(str|dex|con|int|spd|lck|cha)\b/gi, (match) => {
-                const key = match.toLowerCase();
-                const icon = mapFontIconName(iconMap[key]);
-                return `<img src="res/fonticon/${icon}.png" alt="${match}" class="img-icon img-icon-stat">`;
+                if (['str', 'dex', 'con', 'int', 'spd', 'lck', 'cha'].includes(match)) {
+                    return `<img src="res/fonticon/${mapFontIconName(match)}.png" title="${match.toUpperCase()}" alt="${match.toUpperCase()}" class="img-icon img-icon-stat">`;
+                }
+                return match;
             });
         }
 

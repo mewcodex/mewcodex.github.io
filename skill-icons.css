@@ -30,6 +30,11 @@
     position: absolute;
 }
 
+.skill-type-hint {
+    position: absolute;
+    inset: 0 24% 72%;
+}
+
 .skill-stat {
     position: absolute;
     display: grid;

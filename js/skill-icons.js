@@ -3,6 +3,46 @@
     const tagIcons = new Set(['electric', 'fire', 'water', 'grass', 'ice', 'earth', 'wind', 'holy', 'shadow', 'explosion', 'gravity', 'music']);
     const damageIcons = new Set(['physical', 'heal', 'contextual', 'magic', 'combo', 'contextualspell']);
     const frameClasses = new Set(['butcher', 'colorless', 'druid', 'fighter', 'hunter', 'jester', 'mage', 'medic', 'monk', 'necromancer', 'psychic', 'tank', 'thief', 'tinkerer']);
+    const typeLabels = {
+        melee: ['Melee', '近战'], ranged: ['Ranged', '远程'], magic: ['Magic', '法术'],
+        movement: ['Movement', '移动'], defense: ['Defense', '防御'], heal: ['Healing', '治疗'],
+        buff: ['Buff', '增益'], debuff: ['Debuff', '减益'], spawn: ['Summon', '召唤'],
+        misc: ['Miscellaneous', '杂项'], unknown: ['Unknown', '未知'],
+    };
+    const damageLabels = {
+        physical: ['Physical damage', '物理伤害'], magic: ['Magic damage', '法术伤害'],
+        combo: ['Physical and magic damage', '混合物理／法术伤害'], heal: ['Healing', '治疗量'],
+        contextual: ['Physical damage or healing', '视条件造成物理伤害或治疗'],
+        contextualspell: ['Magic damage or healing', '视条件造成法术伤害或治疗'],
+    };
+
+    function skillLanguage() {
+        return typeof document !== 'undefined' && document.documentElement.lang.startsWith('zh') ? 1 : 0;
+    }
+
+    const xBindings = {
+        current_mana: ['Current mana', '当前法力'], current_health: ['Current HP', '当前生命值'],
+        max_health: ['Maximum HP', '最大生命值'], current_shield: ['Current shield', '当前护盾'],
+        turn_count: ['Turn count', '回合数'], cast_count: ['Number of casts', '施放次数'],
+        storm_count: ['Storm count', '风暴计数'], this_ability_storm_count: ['Storm count for this ability', '该技能的风暴计数'],
+        is_at_max_mana: ['Whether mana is full', '是否满法力'], alpha_exists: ['Whether an alpha exists', '场上是否存在头猫'],
+        you_are_the_alpha: ['Whether the caster is the alpha', '施法者是否为头猫'],
+        is_dead: ['Whether the unit is dead', '单位是否死亡'], enable_if_has_ammo: ['Whether ammunition is available', '是否有弹药'],
+        random_0_to_N: ['Random value from 0 to N', '0 到 N 的随机值'],
+        basic_attack_damage: ['Basic attack damage', '普攻伤害'], custom: ['Calculated by the ability', '由该技能的效果计算'],
+    };
+
+    function skillDamageLabel(icon, kind) {
+        if (icon === 'contextualspell' && kind === 'physical_spell') {
+            return skillLanguage() ? '视条件造成混合伤害或治疗' : 'Physical and magic damage or healing';
+        }
+        return (damageLabels[icon] || damageLabels.physical)[skillLanguage()];
+    }
+
+    function skillTypeHint(type) {
+        const language = skillLanguage();
+        return (language ? '技能类型：' : 'Skill type: ') + typeLabels[type][language];
+    }
 
     function layer(path, className) {
         const loading = className === 'skill-art' ? ' loading="lazy" decoding="async"' : '';
@@ -10,7 +50,7 @@
     }
 
     function normalizeSkillType(type) {
-        const key = String(type || 'melee').toLowerCase();
+        const key = String(type ?? '').trim().toLowerCase();
         if (key === 'attack') return 'melee';
         return typeIcons.has(key) ? key : 'unknown';
     }
@@ -102,12 +142,8 @@
         return Number(text) === 0;
     };
 
-    const formatIconDisplayValue = (value) => {
-        if (value === null || value === undefined) {
-            return value;
-        }
-        return String(value).replace(/-/g, '~');
-    };
+    const formatIconDisplayValue = value => typeof value === 'string'
+        ? value.replace(/^(\d+)\s*-\s*(\d+)$/, '$1~$2') : value;
 
     const addOneToCastAgain = (rawValue) => {
         if (rawValue === null || rawValue === undefined) {
@@ -177,17 +213,6 @@
         }
         return true;
     };
-    function prettifyFormula(value) {
-        if (typeof value !== 'string') {
-            return value;
-        }
-        let text = value;
-        text = text.replace(/ceil\(X\/2\)/g, '(X+1)/2');
-        text = text.replace(/floor\(X\*\.25\)/g, 'X*0.25');
-        text = text.replace(/floor\(X\*0\.25\)/g, 'X*0.25');
-        text = text.replace(/(^|[^0-9])\.(\d)/g, '$10.$2');
-        return text;
-    }
     function getSkillStats(cost, damage, targetText, castAgainValue, iconDamageDisplay, iconDamageDisplaySuffix) {
         const mana = cost?.mana ?? null;
         const rawDamage = damage?.value;
@@ -196,18 +221,23 @@
         const hasHeal = rawHeal != null && rawHeal !== '' && !isZeroValue(rawHeal);
         if (!hasDamage && !hasHeal) return { mana, damage: null };
 
-        const type = hasDamage ? damage.type || 'physical' : 'heal';
+        const type = damageIcons.has(damage.type) ? damage.type : hasDamage ? 'physical' : 'heal';
         const rawValue = hasDamage ? rawDamage : rawHeal;
         const isIconDamageDisplay = iconDamageDisplay != null && String(iconDamageDisplay).trim() !== ''
             && String(rawValue).trim() === String(iconDamageDisplay).trim();
         const rawDisplay = isIconDamageDisplay ? formatIconDisplayValue(rawValue) : rawValue;
-        const pretty = prettifyFormula(rawValue);
-        const prettyDisplay = isIconDamageDisplay ? formatIconDisplayValue(pretty) : pretty;
+        const sourceFormula = hasDamage ? damage.raw_value : damage.raw_heal_value;
+        const source = sourceFormula != null && !isZeroValue(sourceFormula) && String(sourceFormula) !== String(rawValue)
+            ? sourceFormula : null;
+        const context = {
+            type, kind: damage.kind, source, displayOverride: isIconDamageDisplay,
+            xBinding: targetText?.match(/^\s*X_is\s+(\w+)/m)?.[1],
+        };
 
-        const hits = parseMultihitTimes(targetText) || parseCastAgainTimes(castAgainValue)
-            || parseIconDamageSuffixTimes(iconDamageDisplaySuffix);
+        const hits = parseIconDamageSuffixTimes(iconDamageDisplaySuffix) || parseMultihitTimes(targetText)
+            || parseCastAgainTimes(castAgainValue);
         if (!hits) {
-            return { mana, damage: { type, value: prettyDisplay, isFormula: isFormulaValue(rawValue) } };
+            return { mana, damage: { ...context, value: rawDisplay, isFormula: isFormulaValue(rawValue) } };
         }
 
         const base = String(rawDisplay);
@@ -217,7 +247,7 @@
         return {
             mana,
             damage: {
-                type, value, hits: { value: base, count: String(hits.value) },
+            ...context, value, hits: { value: base, count: String(hits.value) },
                 isFormula: isFormulaValue(rawValue) || bracketBase || hits.isRange || hits.isFormula,
             },
         };
@@ -233,17 +263,32 @@
     function compactNumber(value, showBase) {
         const text = value.trim().replace(/^\[(.*)\]$/, '$1');
         if (/^(?:-?\d{1,3}(?:\.\d{1,2})?(?:\s*[~–-]\s*\d{1,3})?|[X?])$/.test(text)) return text.replace(/\s+/g, '');
+        if (showBase && /^(?:X\s*[+*-]\s*\d{1,2}|\d{1,2}\s*[+*-]\s*X)$/.test(text)) {
+            return text.replace(/\s+/g, '').replace('*', '×');
+        }
         const bonus = /^(-?\d+)\s*([+-])\s*bonus_[a-z_]+(?:\s*\/\s*\d+)?$/i.exec(text);
         return showBase && bonus ? `${bonus[1]}${bonus[2]}?` : '?';
     }
 
-    function showStat(value, key, hits) {
+    function skillDamageHint(damage) {
+        const language = skillLanguage();
+        const lines = [`${skillDamageLabel(damage.type, damage.kind)} · ${damage.value}`];
+        if (damage.displayOverride) lines.push(language ? '游戏指定的 HUD 数值' : 'HUD value authored by the game');
+        if (damage.xBinding && /\bX\b/.test(`${damage.value} ${damage.source ?? ''}`)) {
+            const binding = xBindings[damage.xBinding]?.[language] ?? damage.xBinding;
+            lines.push(`X = ${binding}`);
+        }
+        if (damage.source != null) lines.push(`${language ? '原始效果公式：' : 'Underlying effect: '}${damage.source}`);
+        return lines.join('\n');
+    }
+
+    function showStat(value, key, hits, hint) {
         if (value === null || value === undefined || value === '') return '';
         const text = String(value);
         const compact = hits
-            ? `${compactNumber(hits.value, true)}x${compactNumber(hits.count, false)}`
+            ? `${compactNumber(hits.value, false)}x${compactNumber(hits.count, false)}`
             : compactNumber(text, key === 'damage');
-        return `<span class="skill-stat skill-stat-${key}" style="--stat-length: ${compact.length}" title="${escapeHtml(text)}">${escapeHtml(compact)}</span>`;
+        return `<span class="skill-stat skill-stat-${key}" style="--stat-length: ${compact.length}" title="${escapeHtml(hint || text)}">${escapeHtml(compact)}</span>`;
     }
 
     function isBasicAttack(ability) {
@@ -264,12 +309,14 @@
 
     function renderSkillIcon(kind, frame, label, { type, tags, stats, skillClass, shellFrame, basicAttack, upgraded } = {}) {
         const framed = Number.isSafeInteger(Number(frame)) && Number(frame) > 0;
-        const typeLayer = kind === 'ability' ? layer(`types/${normalizeSkillType(type)}.png`, 'skill-type-layer') : '';
+        const typeKey = normalizeSkillType(type);
+        const category = kind === 'ability' ? skillTypeHint(typeKey) : '';
+        const typeLayer = category ? layer(`types/${typeKey}.png`, 'skill-type-layer') : '';
         const damage = stats?.damage;
         const mana = stats?.mana;
         const damageIcon = damageIcons.has(damage?.type) ? damage.type : 'physical';
         const tagKeys = kind === 'ability' ? normalizeSkillTags(tags) : [];
-        const caption = [label, ...tagKeys].filter(Boolean).join(' · ');
+        const caption = [label, category, ...tagKeys].filter(Boolean).join(' · ');
         const layout = kind === 'ability' ? abilityLayout(stats, shellFrame, basicAttack) : 'passive';
         const basic = layout.startsWith('basic');
         const shell = `shells/${layout}`;
@@ -282,7 +329,8 @@
             ${layer(`${shell}/front${basic ? '' : variant}.png`, 'skill-shell-front')}
             ${upgraded && !basic ? layer(`${shell}/upgrade-front.png`, 'skill-upgrade-front') : ''}
             ${typeLayer}
-            ${damage && layout !== 'mana' && layout !== 'basic-empty' ? layer(`${shell}/damage/${damageIcon}.png`, 'skill-damage-layer') + showStat(damage.value, 'damage', damage.hits) : ''}
+            ${category ? `<span class="skill-type-hint" title="${escapeHtml(category)}"></span>` : ''}
+            ${damage && layout !== 'mana' && layout !== 'basic-empty' ? layer(`${shell}/damage/${damageIcon}.png`, 'skill-damage-layer') + showStat(damage.value, 'damage', damage.hits, skillDamageHint(damage)) : ''}
             ${!basic && mana !== null && mana !== undefined ? layer(`${shell}/mana.png`, 'skill-mana-layer') + showStat(mana, 'mana') : ''}
             ${tagKeys.length ? renderTagLayers(tagKeys) : ''}
         </span>`;
@@ -313,5 +361,5 @@
         });
     }
 
-    Object.assign(window, { normalizeSkillType, normalizeSkillTags, isBasicAttack, getSkillStats, getAbilitySkillStats, isFormulaValue, renderSkillIcon, bindSkillIconZoom });
+    Object.assign(window, { normalizeSkillType, normalizeSkillTags, isBasicAttack, getSkillStats, getAbilitySkillStats, isFormulaValue, skillDamageLabel, skillDamageHint, renderSkillIcon, bindSkillIconZoom });
 })();
