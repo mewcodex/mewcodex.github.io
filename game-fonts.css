@@ -24,6 +24,7 @@
 
 body {
     font-family: var(--codex-ui-font);
+    font-synthesis-weight: none;
 }
 
 h1,

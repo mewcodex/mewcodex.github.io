@@ -49,8 +49,6 @@
 
 .skill-stat-mana {
     color: white;
-    paint-order: stroke fill;
-    -webkit-text-stroke: 0.018em #161311;
 }
 
 .skill-extra-tags {
@@ -69,11 +67,6 @@
     border: 0;
     background: none;
     cursor: zoom-in;
-}
-
-.skill-icon-button:hover .native-skill,
-.achievement-icon-link:hover .native-skill {
-    transform: scale(1.06);
 }
 
 .skill-modal-content {

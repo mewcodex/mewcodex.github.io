@@ -24,9 +24,3 @@
     background: none;
     cursor: zoom-in;
 }
-
-.equipment-image-button:hover .equipment-icon,
-.set-item-link:hover .equipment-icon,
-.achievement-icon-link:hover .equipment-icon {
-    transform: scale(1.08);
-}
