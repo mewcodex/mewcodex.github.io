@@ -87,6 +87,12 @@ samp {
     outline-offset: 2px;
 }
 
+@media (width > 768px) {
+    .language-toggle + .header-image-wrap {
+        padding-block-start: 52px;
+    }
+}
+
 @media (max-width: 768px) {
     .language-toggle > .font-toggle {
         right: 0;
