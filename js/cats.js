@@ -321,18 +321,18 @@
             if (!sprite) return [];
             const matrix = new DOMMatrix(raw);
             if (group !== 'head' || !sprite.face) return [[sprite, matrix]];
-            const feature = (key, anchor, offset = 0) => {
+            const feature = (key, anchor) => {
                 const art = sprites[key];
                 const placement = sprite.face[anchor];
                 return art && placement
-                    ? [[art, matrix.multiply(new DOMMatrix(placement)).translate(0, offset)]]
+                    ? [[art, matrix.multiply(new DOMMatrix(placement))]]
                     : [];
             };
             return [
                 ...feature('ears', 'lear'), ...feature('ears', 'rear'),
                 [sprite, matrix],
                 ...feature('eyes', 'leye'), ...feature('rightEye', 'reye'),
-                ...feature('eyebrows', 'leye', -18), ...feature('eyebrows', 'reye', -18),
+                ...feature('eyebrows', 'lbrow'), ...feature('eyebrows', 'rbrow'),
                 ...feature('mouth', 'mouth'),
             ];
         });
@@ -533,7 +533,7 @@
         languageLabel();
         try {
             const [data, mutations] = await Promise.all([
-                fetchJsonWithFallback(assetUrl('catalog.json'), 'cat catalog'),
+                fetchJsonWithFallback('cat-assets/catalog.json?v=3', 'cat catalog'),
                 fetchJsonWithFallback('mutations_combined.json', 'mutations').catch(() => ({mutations: []})),
             ]);
             catalog = data;
