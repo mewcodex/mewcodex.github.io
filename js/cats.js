@@ -2,7 +2,7 @@
     const copy = {
         en: {
             title: 'Cat Appearance', preview: 'Cat preview', action: 'Animation', frame: 'Frame',
-            parts: 'Parts and mutations', palettes: 'Palettes', reset: 'Reset cat', play: 'Play', pause: 'Pause',
+            parts: 'Parts and mutations', palettes: 'Palettes', random: 'Randomize', reset: 'Reset cat', play: 'Play', pause: 'Pause',
             partFilter: 'Show', paletteFilter: 'Source', paletteSearch: 'Palette ID or hex color',
             search: 'Search', previous: 'Previous', next: 'Next', loading: 'Loading cat parts and animations…',
             error: 'The cat assets failed to load. Reload the page to retry.',
@@ -16,7 +16,7 @@
         },
         zh: {
             title: '猫咪外观', preview: '猫咪预览', action: '动作', frame: '帧',
-            parts: '部位与变异', palettes: '调色板', reset: '重置猫咪', play: '播放', pause: '暂停',
+            parts: '部位与变异', palettes: '调色板', random: '随机外观', reset: '重置猫咪', play: '播放', pause: '暂停',
             partFilter: '筛选', paletteFilter: '来源', paletteSearch: '调色板编号或十六进制色值',
             search: '搜索', previous: '上一页', next: '下一页', loading: '正在加载猫咪部位和动作…',
             error: '猫咪素材加载失败，请刷新页面重试。',
@@ -443,8 +443,21 @@
         renderPalettes();
     }
 
+    function randomizeAppearance() {
+        const pick = options => options[Math.floor(Math.random() * options.length)];
+        selection = Object.fromEntries(parts.map(group => {
+            const options = Object.keys(catalog.parts[group]).filter(id => catalog.parts[group][id].art);
+            return [group, Number(pick(options))];
+        }));
+        palette = pick(catalog.palettes);
+        renderParts();
+        renderPalettes();
+        refreshPreview();
+    }
+
     function bindControls() {
         get('actionSelect').addEventListener('change', selectAction);
+        get('randomCat').addEventListener('click', randomizeAppearance);
         get('resetCat').addEventListener('click', resetSelection);
         get('playToggle').addEventListener('click', () => {
             playing = !playing;

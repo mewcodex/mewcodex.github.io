@@ -6,12 +6,12 @@
     <title>Cat Appearance | Mewgenics Encyclopedia</title>
     <link rel="icon" href="res/fonticon/neutral.png">
     <link rel="stylesheet" href="game-fonts.css?v=2">
-    <link rel="stylesheet" href="cats.css?v=1">
+    <link rel="stylesheet" href="cats.css?v=2">
     <link rel="stylesheet" href="mobile.css?v=1">
     <script src="js/codex-utils.js?v=2" defer></script>
     <script src="js/codex-i18n.js" defer></script>
     <script src="js/codex-components.js?v=2" defer></script>
-    <script src="js/cats.js?v=2" defer></script>
+    <script src="js/cats.js?v=3" defer></script>
 </head>
 <body>
     <div class="container">
@@ -39,7 +39,10 @@
                     </div>
                     <div class="cat-preview-footer">
                         <span id="activePalette"></span>
-                        <button type="button" id="resetCat" data-copy="reset">Reset cat</button>
+                        <div class="cat-preview-actions">
+                            <button type="button" id="randomCat" data-copy="random">Randomize</button>
+                            <button type="button" id="resetCat" data-copy="reset">Reset cat</button>
+                        </div>
                     </div>
                 </section>
                 <section class="cat-browser" aria-label="Appearance options">

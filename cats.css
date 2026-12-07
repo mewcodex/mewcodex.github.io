@@ -118,6 +118,23 @@ button[aria-pressed="true"] { border-color: #645748; background: #eae1d6; }
     gap: 8px;
 }
 
+.cat-preview-footer { flex-wrap: wrap; }
+
+.cat-preview-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-inline-start: auto;
+}
+
+#randomCat {
+    color: white;
+    background: #6d6559;
+    border-color: #6d6559;
+}
+
+#randomCat:hover { background: #5c5245; }
+
 .cat-mode, .cat-part-buttons {
     display: flex;
     flex-wrap: wrap;
