@@ -1118,6 +1118,7 @@
                 shapeTitle: 'Furniture Shape',
                 shapeMissing: 'No shape data available.',
                 removedLabel: '[removed]',
+                butchReward: 'Butch Jobs reward · Up to {count} copies',
                 loading: 'Loading furniture...',
                 noResults: 'No furniture found matching your filters.',
                 yes: 'Yes',
@@ -1157,6 +1158,7 @@
                 shapeTitle: '家具形状',
                 shapeMissing: '没有形状数据。',
                 removedLabel: '[已移除]',
+                butchReward: 'Butch Jobs 奖励 · 最多获得 {count} 件',
                 loading: '正在加载家具...',
                 noResults: '没有找到符合筛选条件的家具。',
                 yes: '是',
@@ -1653,8 +1655,11 @@
                     ? `<div class="description"><b>${escapeHtml(t('removedLabel'))}</b></div>`
                     : '';
                 const descHtml = localizedDesc ? `<div class="description">${parseRichText(localizedDesc)}</div>` : '';
+                const rewardHtml = entry.butch_job_reward_limit > 0
+                    ? `<div class="description">${escapeHtml(t('butchReward').replace('{count}', entry.butch_job_reward_limit))}</div>`
+                    : '';
                 const hasShape = Array.isArray(entry.shape_matrix) && entry.shape_matrix.length > 0;
-                const descBlock = `${removedHtml}${descHtml}`;
+                const descBlock = `${removedHtml}${descHtml}${rewardHtml}`;
                 const shapePreview = renderShapePreview(entry.shape_matrix);
                 const shapeButton = `
                     <button class="shape-preview-button" type="button" data-code="${escapeHtml(entry.furniture_code || '')}" ${hasShape ? '' : 'disabled'}>

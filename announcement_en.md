@@ -1,7 +1,7 @@
 # Announcement
 
 Recent updates: Added some content unlocking methods and a new table for achievement unlock conditions. Mobile view optimization. 
-Data updated from the December 4 Steam Beta, build 27136843. Includes new Butch Jobs items and unlock requirements, plus refreshed item icons, character portraits, and furniture layouts.
+The encyclopedia is synced to the December 7 Steam Beta 1.2.21698 (build 27210838). This update adds the Bulldozer furniture and its Butch Jobs reward source, and refreshes event outcomes, Steven Pill's action cost, final boss clone data, and game text.
 If you have any questions, contact me via Bilibili DM or submit an issue on GitHub.
 
 Current progress:

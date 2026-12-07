@@ -5735,7 +5735,7 @@
       "desc_key_raw": "ABILITY_VURP_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 4
       },
       "cost_upgraded": null,
@@ -6206,7 +6206,7 @@
       "desc_key_raw": "ABILITY_CANNONBALL_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 4
       },
       "cost_upgraded": {
@@ -7464,7 +7464,7 @@
       "desc_key_raw": "ABILITY_BOWL_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -13987,7 +13987,7 @@
       "desc_key_raw": "ABILITY_ROUSE_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -14134,7 +14134,7 @@
       "desc_key_raw": "ABILITY_MAKEAWISH_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -14207,7 +14207,7 @@
       "desc_key_raw": "ABILITY_MAGNET_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -14496,7 +14496,7 @@
       "description_2": "Tiles in an area become random tiles.",
       "description_texts": {
         "en": "Spawn a random tile in range 5.",
-        "zh": "在方圆5格之内随机生成1种方格。"
+        "zh": "在场上任一位置随机生成1种方格。"
       },
       "description2_texts": {
         "en": "Tiles in an area become random tiles.",
@@ -14589,7 +14589,7 @@
       "desc_key_raw": "ABILITY_PATHOFTHEMAGE_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 12
       },
       "cost_upgraded": {
@@ -14683,7 +14683,7 @@
       },
       "cost_upgraded": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "damage": {
@@ -14777,7 +14777,7 @@
       },
       "cost_upgraded": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "damage": {
@@ -14866,7 +14866,7 @@
       "desc_key_raw": "ABILITY_PATHOFTHEFIGHTER_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -14951,7 +14951,7 @@
       "desc_key_raw": "ABILITY_PATHOFTHETANK_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -15036,7 +15036,7 @@
       "desc_key_raw": "ABILITY_PATHOFTHECLERIC_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -15121,12 +15121,12 @@
       "desc_key_raw": "ABILITY_PATHOFTHEBUTCHER_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 1
       },
       "cost_upgraded": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "damage": {
@@ -15210,7 +15210,7 @@
       "desc_key_raw": "ABILITY_PATHOFTHEPSYCHIC_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -15295,7 +15295,7 @@
       "desc_key_raw": "ABILITY_PATHOFTHETINKERER_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -15380,7 +15380,7 @@
       "desc_key_raw": "ABILITY_PATHOFTHEMONK_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -15465,12 +15465,12 @@
       "desc_key_raw": "ABILITY_PATHOFTHEDRUID_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 2
       },
       "cost_upgraded": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "damage": {
@@ -15559,7 +15559,7 @@
       "desc_key_raw": "ABILITY_PATHOFTHENECROMANCER_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -16180,7 +16180,7 @@
       "desc_key_raw": "ABILITY_BUYCATNIP_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -16253,7 +16253,7 @@
       "desc_key_raw": "ABILITY_VETVISIT_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -16333,7 +16333,7 @@
       "desc_key_raw": "ABILITY_HIREHITMAN_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -16479,7 +16479,7 @@
       "desc_key_raw": "ABILITY_GYMMEMBERSHIP_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -17336,7 +17336,7 @@
       "desc_key_raw": "ABILITY_FORRBIDDENFART_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -17583,7 +17583,7 @@
       "desc_key_raw": "ABILITY_PATHOFTHEJESTER_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -17655,7 +17655,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -17719,7 +17719,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -17782,7 +17782,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -17845,7 +17845,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -17908,7 +17908,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -17971,7 +17971,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18034,7 +18034,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18097,7 +18097,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18160,7 +18160,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18223,7 +18223,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18286,7 +18286,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18348,7 +18348,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18410,7 +18410,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18472,7 +18472,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18534,8 +18534,8 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
-        "mana": null
+        "act_points": 0,
+        "mana": 0
       },
       "cost_upgraded": null,
       "damage": {
@@ -18659,8 +18659,8 @@
       "desc_key": "ABILITY_MOCKINGBIRDFORM_DESC",
       "desc_key_raw": "ABILITY_MOCKINGBIRDFORM_DESC",
       "cost": {
-        "move_points": null,
-        "act_points": null,
+        "move_points": 0,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18722,7 +18722,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18782,7 +18782,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18847,7 +18847,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18908,7 +18908,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -18971,7 +18971,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19035,7 +19035,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19101,7 +19101,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19164,7 +19164,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19225,7 +19225,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19348,7 +19348,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19411,7 +19411,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19473,7 +19473,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19535,7 +19535,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19597,7 +19597,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19660,7 +19660,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19722,7 +19722,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19784,7 +19784,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19846,7 +19846,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19909,7 +19909,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -19972,7 +19972,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20034,7 +20034,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20096,7 +20096,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20156,7 +20156,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20216,7 +20216,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20276,7 +20276,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20336,7 +20336,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20396,7 +20396,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20457,7 +20457,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20582,7 +20582,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20644,7 +20644,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20704,7 +20704,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20764,7 +20764,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20824,7 +20824,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20884,7 +20884,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -20944,7 +20944,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21004,7 +21004,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21064,7 +21064,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21124,7 +21124,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21184,7 +21184,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21244,7 +21244,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21304,7 +21304,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21364,7 +21364,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21424,7 +21424,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21484,7 +21484,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21544,7 +21544,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21606,7 +21606,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21668,7 +21668,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -21730,7 +21730,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -22068,7 +22068,7 @@
       "desc_key_raw": "ABILITY_ENTERMECH_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -23510,7 +23510,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -23573,7 +23573,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -28235,7 +28235,7 @@
       "desc_key_raw": "ABILITY_SELFDESTRUCTFAMILIAR_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -28314,7 +28314,7 @@
       "desc_key_raw": "ABILITY_FERALMELEE_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -28963,7 +28963,7 @@
       "desc_key_raw": "ABILITY_BIRTHSQUIRREL_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 2
       },
       "cost_upgraded": {
@@ -31288,7 +31288,7 @@
       "desc_key_raw": "ABILITY_FALCONPUNCH_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 2
       },
       "cost_upgraded": null,
@@ -32798,7 +32798,7 @@
       "desc_key_raw": "ABILITY_FIGHTERTHROW_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -33923,7 +33923,7 @@
       "desc_key_raw": "ABILITY_BREAKINGPOINT_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": "15-X"
       },
       "cost_upgraded": {
@@ -35134,7 +35134,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -35316,7 +35316,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -35376,7 +35376,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -35560,7 +35560,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -35687,7 +35687,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -35750,7 +35750,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -35875,7 +35875,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -35935,7 +35935,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -35995,7 +35995,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -36055,7 +36055,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -36115,7 +36115,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -36175,7 +36175,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -36238,7 +36238,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -36306,7 +36306,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -36369,7 +36369,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -36432,7 +36432,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -40044,7 +40044,7 @@
       "desc_key_raw": "ABILITY_FOCUSSHOT_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 7
       },
       "cost_upgraded": null,
@@ -41901,7 +41901,7 @@
       "desc_key_raw": "ABILITY_SCOUTME_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 7
       },
       "cost_upgraded": {
@@ -41971,7 +41971,7 @@
       "desc_key_raw": "ABILITY_SHOOTHERE_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -42872,7 +42872,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -42933,7 +42933,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -42996,7 +42996,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43057,7 +43057,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43117,7 +43117,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43180,7 +43180,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43240,7 +43240,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43300,7 +43300,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43361,7 +43361,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43422,7 +43422,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43483,7 +43483,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43544,7 +43544,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43613,7 +43613,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43682,7 +43682,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43743,7 +43743,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43806,7 +43806,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43866,7 +43866,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43931,7 +43931,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -43997,7 +43997,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44059,7 +44059,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44124,7 +44124,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44188,7 +44188,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44255,7 +44255,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44321,7 +44321,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44386,7 +44386,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44449,7 +44449,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44510,7 +44510,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44571,7 +44571,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44632,7 +44632,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44693,7 +44693,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44753,7 +44753,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44814,7 +44814,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44875,7 +44875,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -44943,7 +44943,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45005,7 +45005,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45066,7 +45066,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45127,7 +45127,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45188,7 +45188,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45320,7 +45320,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": null,
-        "act_points": null,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45380,7 +45380,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45440,7 +45440,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45505,7 +45505,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45566,7 +45566,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45626,7 +45626,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45691,7 +45691,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45757,7 +45757,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45820,7 +45820,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45881,7 +45881,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -45942,7 +45942,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46007,7 +46007,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46068,7 +46068,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46129,7 +46129,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46190,7 +46190,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46251,7 +46251,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46311,7 +46311,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46372,7 +46372,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46433,7 +46433,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46497,7 +46497,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46558,7 +46558,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46618,7 +46618,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46678,7 +46678,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46739,7 +46739,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46799,7 +46799,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46859,7 +46859,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -46922,7 +46922,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47102,7 +47102,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47162,7 +47162,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47232,7 +47232,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47293,7 +47293,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47353,7 +47353,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47414,7 +47414,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47475,7 +47475,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47536,7 +47536,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47597,7 +47597,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47658,7 +47658,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47725,7 +47725,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47790,7 +47790,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47852,7 +47852,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47914,7 +47914,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -47976,7 +47976,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48038,7 +48038,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48100,7 +48100,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48169,7 +48169,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48229,7 +48229,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48289,7 +48289,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48350,7 +48350,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48415,7 +48415,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48484,7 +48484,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48549,7 +48549,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48670,7 +48670,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48734,7 +48734,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48796,7 +48796,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48858,7 +48858,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48918,7 +48918,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -48979,7 +48979,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49039,7 +49039,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49100,7 +49100,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49160,7 +49160,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49220,7 +49220,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49280,7 +49280,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49341,7 +49341,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49403,7 +49403,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49467,7 +49467,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49529,7 +49529,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49589,7 +49589,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49650,7 +49650,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49710,7 +49710,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49770,7 +49770,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49837,7 +49837,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49898,7 +49898,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -49960,7 +49960,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50021,7 +50021,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50083,7 +50083,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50143,7 +50143,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50203,7 +50203,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50267,7 +50267,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50329,7 +50329,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50397,7 +50397,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50457,7 +50457,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50517,7 +50517,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50578,7 +50578,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50641,7 +50641,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50702,7 +50702,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50764,7 +50764,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50824,7 +50824,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50885,7 +50885,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -50945,7 +50945,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51010,7 +51010,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51071,7 +51071,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51134,7 +51134,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51196,7 +51196,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51259,7 +51259,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51323,7 +51323,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51384,7 +51384,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51568,7 +51568,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51629,7 +51629,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51752,7 +51752,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51814,7 +51814,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51875,7 +51875,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -51935,7 +51935,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -52119,7 +52119,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -52182,7 +52182,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -52303,7 +52303,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -52363,7 +52363,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -52426,7 +52426,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -52493,7 +52493,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -52554,7 +52554,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -52617,7 +52617,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -52689,7 +52689,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -52759,7 +52759,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53120,7 +53120,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53180,7 +53180,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53243,7 +53243,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53309,7 +53309,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53374,7 +53374,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53441,7 +53441,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53501,7 +53501,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53572,7 +53572,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53633,7 +53633,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53694,7 +53694,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53757,7 +53757,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": null,
-        "act_points": null,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53817,7 +53817,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53877,7 +53877,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53937,7 +53937,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -53998,7 +53998,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54058,7 +54058,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54118,7 +54118,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54179,7 +54179,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54241,7 +54241,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54301,7 +54301,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54362,7 +54362,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54427,7 +54427,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54496,7 +54496,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54556,7 +54556,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54621,7 +54621,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54684,7 +54684,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54746,7 +54746,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54809,7 +54809,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54871,7 +54871,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54936,7 +54936,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -54996,7 +54996,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55061,7 +55061,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55122,7 +55122,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55183,7 +55183,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55244,7 +55244,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55305,7 +55305,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55365,7 +55365,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55429,7 +55429,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55490,7 +55490,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55551,7 +55551,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55612,7 +55612,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55672,7 +55672,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55732,7 +55732,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55793,7 +55793,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55915,7 +55915,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -55976,7 +55976,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -56037,7 +56037,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -56103,7 +56103,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -56227,7 +56227,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -56288,7 +56288,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -56355,7 +56355,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -56423,7 +56423,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -56687,7 +56687,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -56753,7 +56753,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -56814,7 +56814,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -56876,7 +56876,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -56937,7 +56937,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -56997,7 +56997,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57058,7 +57058,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57120,7 +57120,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57180,7 +57180,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57242,7 +57242,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57302,7 +57302,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57362,7 +57362,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57423,7 +57423,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57489,7 +57489,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57550,7 +57550,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57676,7 +57676,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57739,7 +57739,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57804,7 +57804,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57865,7 +57865,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57926,7 +57926,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -57987,7 +57987,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -58048,7 +58048,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -58109,7 +58109,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -58172,7 +58172,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -58237,7 +58237,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -58298,7 +58298,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -58540,7 +58540,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -58603,7 +58603,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -58664,7 +58664,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -58726,7 +58726,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -58788,7 +58788,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -58849,7 +58849,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -58911,7 +58911,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59161,7 +59161,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59222,7 +59222,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59288,7 +59288,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59348,7 +59348,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59408,7 +59408,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59469,7 +59469,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59529,7 +59529,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59589,7 +59589,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59650,7 +59650,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59777,7 +59777,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59839,7 +59839,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59900,7 +59900,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -59961,7 +59961,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60147,7 +60147,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60210,8 +60210,8 @@
       "desc_key": "ABILITY_EVILINCARNATE_DESC",
       "desc_key_raw": "ABILITY_EVILINCARNATE_DESC",
       "cost": {
-        "move_points": null,
-        "act_points": null,
+        "move_points": 0,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60275,7 +60275,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60336,7 +60336,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60400,8 +60400,8 @@
       "desc_key": null,
       "desc_key_raw": null,
       "cost": {
-        "move_points": null,
-        "act_points": null,
+        "move_points": 0,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60461,7 +60461,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60522,7 +60522,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60583,7 +60583,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60644,7 +60644,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60705,7 +60705,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60766,7 +60766,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60827,7 +60827,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60888,7 +60888,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -60949,7 +60949,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61010,7 +61010,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61071,7 +61071,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61132,7 +61132,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61193,7 +61193,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61254,7 +61254,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61315,7 +61315,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61376,7 +61376,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61437,7 +61437,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61498,7 +61498,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61559,7 +61559,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61625,7 +61625,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61688,7 +61688,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61754,7 +61754,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61817,7 +61817,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61879,7 +61879,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -61939,7 +61939,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -62001,8 +62001,8 @@
       "desc_key": "ABILITY_RESET_DESC",
       "desc_key_raw": "ABILITY_RESET_DESC",
       "cost": {
-        "move_points": null,
-        "act_points": null,
+        "move_points": 0,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -62062,7 +62062,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -62122,7 +62122,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -62598,7 +62598,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -62658,7 +62658,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -63043,7 +63043,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -63103,7 +63103,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -63166,7 +63166,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -63289,7 +63289,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -63796,7 +63796,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -63862,7 +63862,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -63922,7 +63922,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -64241,7 +64241,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -64304,7 +64304,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -64958,7 +64958,7 @@
       "desc_key_raw": "ABILITY_HYPERBEAM_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 3
       },
       "cost_upgraded": null,
@@ -66605,7 +66605,7 @@
       "desc_key_raw": "ABILITY_DEALWITHTHEDEVIL_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -68139,7 +68139,7 @@
       "desc_key_raw": "ABILITY_BLACKMAGIC_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -70054,7 +70054,7 @@
       "desc_key_raw": "ABILITY_WISH_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 3
       },
       "cost_upgraded": null,
@@ -71495,7 +71495,7 @@
       "desc_key_raw": "ABILITY_DIVINEGIFT_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": "10-X"
       },
       "cost_upgraded": null,
@@ -71574,7 +71574,7 @@
       "desc_key_raw": "ABILITY_HOLYWEAPON_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -73428,7 +73428,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -73488,7 +73488,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -73548,7 +73548,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -73608,7 +73608,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -73668,7 +73668,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -73728,7 +73728,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -74314,7 +74314,7 @@
       "desc_key_raw": "ABILITY_BRUISE_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 6
       },
       "cost_upgraded": null,
@@ -74464,7 +74464,7 @@
       "desc_key_raw": "ABILITY_FINISHER_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 6
       },
       "cost_upgraded": {
@@ -74543,7 +74543,7 @@
       "desc_key_raw": "ABILITY_REVERBERATE_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": "22-X*3"
       },
       "cost_upgraded": null,
@@ -77162,7 +77162,7 @@
       "desc_key_raw": "ABILITY_KAMEHAMEHA_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -80611,7 +80611,7 @@
       "desc_key_raw": "ABILITY_SPOOK_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -80764,7 +80764,7 @@
       "desc_key_raw": "ABILITY_CARRIONSHOT_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -80917,7 +80917,7 @@
       "desc_key_raw": "ABILITY_LIFEDRAIN_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -81064,7 +81064,7 @@
       "desc_key_raw": "ABILITY_COFFINFLOP_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -81217,7 +81217,7 @@
       "desc_key_raw": "ABILITY_DONATEBLOOD_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -81368,7 +81368,7 @@
       "desc_key_raw": "ABILITY_SEANCE_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -82317,7 +82317,7 @@
       "desc_key_raw": "ABILITY_TRADELIFE_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -82391,7 +82391,7 @@
       "desc_key_raw": "ABILITY_ABSORBSOUL_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -82762,7 +82762,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -82825,7 +82825,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -82946,7 +82946,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83006,7 +83006,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83067,7 +83067,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83128,7 +83128,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83188,7 +83188,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83249,7 +83249,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83311,7 +83311,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83375,7 +83375,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83435,7 +83435,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83499,7 +83499,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83560,7 +83560,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83620,7 +83620,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83680,7 +83680,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83740,7 +83740,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83805,7 +83805,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83866,7 +83866,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -83927,7 +83927,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -87188,7 +87188,7 @@
       "desc_key_raw": "ABILITY_THINKDEEP_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": {
@@ -88160,7 +88160,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -88530,7 +88530,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -88716,7 +88716,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -89669,7 +89669,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -90046,7 +90046,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -90114,7 +90114,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -90182,7 +90182,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -90944,7 +90944,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -92936,7 +92936,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -92999,7 +92999,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -93894,7 +93894,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 2
       },
       "cost_upgraded": null,
@@ -94213,7 +94213,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -95038,7 +95038,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -95415,7 +95415,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -97612,7 +97612,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -98190,7 +98190,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -98316,7 +98316,7 @@
       "desc_key_raw": "EABILITY_COUNTERSPELL_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -98644,7 +98644,7 @@
       "desc_key_raw": "EABILITY_SUCK_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -100063,7 +100063,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -100187,7 +100187,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -100439,7 +100439,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -100692,7 +100692,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -100755,7 +100755,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -101010,7 +101010,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -101135,7 +101135,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -101261,7 +101261,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 4
       },
       "cost_upgraded": null,
@@ -101326,7 +101326,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 4
       },
       "cost_upgraded": null,
@@ -101392,7 +101392,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -101455,7 +101455,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -101706,7 +101706,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -102034,7 +102034,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -102094,7 +102094,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -102154,7 +102154,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -102214,7 +102214,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -103359,7 +103359,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -103420,7 +103420,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -103664,7 +103664,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -103724,7 +103724,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -104414,7 +104414,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -104847,7 +104847,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -106612,7 +106612,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -106676,7 +106676,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -107113,7 +107113,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -107174,7 +107174,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -107244,8 +107244,8 @@
       "desc_key": "ABILITY_MELEEATTACK_DESC",
       "desc_key_raw": "ABILITY_MELEEATTACK_DESC",
       "cost": {
-        "move_points": null,
-        "act_points": null,
+        "move_points": 0,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -107442,7 +107442,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -107506,7 +107506,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -108007,7 +108007,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -108447,7 +108447,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -108633,7 +108633,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -108701,7 +108701,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -109329,7 +109329,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -109514,7 +109514,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -110765,7 +110765,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -111010,7 +111010,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -111134,7 +111134,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -111440,7 +111440,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -112364,7 +112364,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -112425,7 +112425,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -112489,7 +112489,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -112549,7 +112549,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -112670,7 +112670,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -113299,7 +113299,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -113359,7 +113359,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -113423,7 +113423,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -113483,7 +113483,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -113543,7 +113543,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -113606,7 +113606,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -114864,7 +114864,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -114995,7 +114995,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -115269,7 +115269,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -115401,7 +115401,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -115530,7 +115530,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -115590,7 +115590,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -115893,7 +115893,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -116014,7 +116014,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -116381,7 +116381,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -116441,7 +116441,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -116501,7 +116501,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -116565,7 +116565,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -116625,7 +116625,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -117050,7 +117050,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -117110,7 +117110,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -117597,7 +117597,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -118950,7 +118950,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -119011,7 +119011,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -119320,7 +119320,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -119457,7 +119457,7 @@
       "desc_key_raw": "ABILITY_JUMP_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": null,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -119642,7 +119642,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -119703,7 +119703,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -120523,7 +120523,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -120584,7 +120584,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -120645,7 +120645,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -120706,7 +120706,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -120770,7 +120770,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -120830,7 +120830,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -120890,7 +120890,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -120949,9 +120949,9 @@
       "desc_key": null,
       "desc_key_raw": null,
       "cost": {
-        "move_points": null,
+        "move_points": 0,
         "act_points": 0,
-        "mana": null
+        "mana": 0
       },
       "cost_upgraded": null,
       "damage": {
@@ -121257,7 +121257,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -121564,7 +121564,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -121696,7 +121696,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -121946,7 +121946,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -122006,7 +122006,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -122317,7 +122317,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -122745,7 +122745,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -122806,7 +122806,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -123682,7 +123682,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -125220,7 +125220,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -125355,7 +125355,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -125477,7 +125477,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -126650,7 +126650,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -126711,7 +126711,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -126771,7 +126771,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -127331,7 +127331,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -127574,7 +127574,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -127637,7 +127637,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -129180,7 +129180,7 @@
       "desc_key_raw": "ABILITY_METRONOME_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -129246,7 +129246,7 @@
       "desc_key_raw": "ABILITY_PSYCHICCHOKE_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -129310,7 +129310,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -129447,7 +129447,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -129516,7 +129516,7 @@
       "desc_key_raw": "ABILITY_BIRTHSQUIRREL_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 2
       },
       "cost_upgraded": null,
@@ -129576,7 +129576,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -129642,7 +129642,7 @@
       "desc_key_raw": "ABILITY_AEROBLAST_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 5
       },
       "cost_upgraded": null,
@@ -130337,7 +130337,7 @@
       "desc_key_raw": "ABILITY_CATBOT_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 8
       },
       "cost_upgraded": null,
@@ -131530,7 +131530,7 @@
       "desc_key_raw": "EABILITY_FLESHLAD_UPPERCUT_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -132082,7 +132082,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -132271,7 +132271,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -132402,7 +132402,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -132533,7 +132533,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -133341,7 +133341,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -134887,7 +134887,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -135016,7 +135016,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -135540,7 +135540,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -135604,7 +135604,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -135793,7 +135793,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -136396,7 +136396,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -136879,7 +136879,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -138109,7 +138109,7 @@
       "desc_key_raw": "ABILITY_WRESTLETOSS_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -138176,7 +138176,7 @@
       "desc_key_raw": "ABILITY_NUBBYTOSS_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -140689,7 +140689,7 @@
       "desc_key_raw": "ABILITY_PLANTFEET_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -141292,8 +141292,8 @@
       "desc_key": "ABILITY_CATAPULT_DESC",
       "desc_key_raw": "ABILITY_CATAPULT_DESC",
       "cost": {
-        "move_points": null,
-        "act_points": null,
+        "move_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -141871,7 +141871,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -141948,7 +141948,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -142012,7 +142012,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -142142,7 +142142,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -142203,7 +142203,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -142264,7 +142264,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -142573,7 +142573,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -142634,7 +142634,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -142695,7 +142695,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -142756,7 +142756,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -142817,7 +142817,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -142878,7 +142878,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -142939,7 +142939,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -143000,7 +143000,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -143061,7 +143061,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -143122,7 +143122,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -143183,7 +143183,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -143244,7 +143244,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -143305,7 +143305,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -143366,7 +143366,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -143427,7 +143427,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -143488,7 +143488,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -144469,7 +144469,7 @@
       "desc_key_raw": null,
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": null
       },
       "cost_upgraded": null,
@@ -145200,7 +145200,7 @@
       "desc_key_raw": "fire cone attack",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 0
       },
       "cost_upgraded": null,
@@ -149324,7 +149324,7 @@
       "desc_key_raw": "ABILITY_SKINDISGUISE_DESC",
       "cost": {
         "move_points": 0,
-        "act_points": 1,
+        "act_points": 0,
         "mana": 3
       },
       "cost_upgraded": {

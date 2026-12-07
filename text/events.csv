@@ -709,6 +709,9 @@ NPC_TINK_TINK_MAXQ4_1,[m:scared]NOT AGAIN! WHY!?,[m:scared][s:1.3]不要送啦�
 NPC_TINK_TINK_MAXQ5_1,[m:sad]Please! No more! I can't keep doing this!,[m:sad]求求你了！别送了！我不行了！
 OBJECT_CATBOMB_NAME,Cat Bomb,猫咪炸弹
 BUTTON_BUTCHJOB_LABEL,Butch Job,布奇的活儿
+ERRORMESSAGE_OUTDATED_SAVE_NOOPTION,This save file was last saved with a more recent version of the game ({version_file}) and cannot be loaded on this version ({version_current}).,This save file was last saved with a more recent version of the game ({version_file}) and cannot be loaded on this version ({version_current}).
+FURNITURE_NAME_SPECIAL_BULLDOZER,Bulldozer,Bulldozer
+FURNITURE_DESC_SPECIAL_BULLDOZER,"At the end of the day, destroy one random piece of basic furniture in this room to gain +100 [img:appeal] tonight. ","At the end of the day, destroy one random piece of basic furniture in this room to gain +100 [img:appeal] tonight. "
 CURRENT_LANGUAGE_NAME,English,简体中文
 CURRENT_LANGUAGE_SHIPPABLE,yes,yes
 ABILITY_BLOCK_NAME,Block,格挡
@@ -1027,7 +1030,7 @@ ABILITY_DEXTEROUSHIT2_DESC,"A melee attack that deals damage equal to half your 
 [s:.7](This spell costs less.)[/s]","近身攻击，伤害等于自身 [img:dex]的一半（向上取整）。
 [s:.7]（这个法术耗费减少）[/s]"
 ABILITY_RANDOMIZE_NAME,Randomize,随机化
-ABILITY_RANDOMIZE_DESC,Spawn a random tile in range 5.,在方圆5格之内随机生成1种方格。
+ABILITY_RANDOMIZE_DESC,Spawn a random tile in range 5.,在场上任一位置随机生成1种方格。
 ABILITY_RANDOMIZE2_DESC,Tiles in an area become random tiles.,随机改变1片区域内方格的种类。
 ABILITY_PATHOFTHEMAGE_NAME,Path of the Mage,法师之道
 ABILITY_PATHOFTHEMAGE_DESC,Transform this spell into a random Mage spell permanently.,把这个法术随机变成法师的法术，永久改变。
@@ -5151,14 +5154,14 @@ BOSS_GUILLOTINA_2_QUOTE_2,Heads to tails!?,脑袋还是尾巴？！
 BOSS_GUILLOTINA_2_QUOTE_3,Time to tag-team these pussies!,该跟这些咪咪来场双打了！
 BOSS_GUILLOTINA_3_NAME,Guillotina,断头泰娜
 BOSS_GUILLOTINA_3_QUOTE_1,[a:shake]*flies buzzing*[/a],[a:shake]*苍蝇嗡嗡叫*[/a]
-BOSS_GUILLOTINA_3_QUOTE_2,[a:shake]*squeching and gurgling*[/a],[a:shake]*吱嘎、咕噜*[/a]
-BOSS_GUILLOTINA_3_QUOTE_3,[a:shake]*stomach growling*[/a],[a:shake]*肚子震天响*[/a]
+BOSS_GUILLOTINA_3_QUOTE_2,[a:shake]*squeching and gurgling*[/a],[a:shake]*吱嘎、咕噜*[/s]
+BOSS_GUILLOTINA_3_QUOTE_3,[a:shake]*stomach growling*[/a],[a:shake]*肚子震天响*[/s]
 BOSS_PYROPHINA_NAME,Pyrophina,皮洛菲娜
 BOSS_PYROPHINA_QUOTE_1,[a:shake]RRRAAAAAHHHH![/a],[a:shake]嗷——！[/a]
 BOSS_PYROPHINA_QUOTE_2,[a:shake]GGGRRRRRAAAAAAAGGAAA![/a],[a:shake]嗷——啊——！[/a]
 BOSS_ZARATANA_NAME,Zaratana,扎拉坦娜
 BOSS_ZARATANA_QUOTE_1,[a:shake]GRUMBLE GRUMBLE![/a],[a:shake]嘟囔嘟囔！[/a]
-BOSS_ZARATANA_QUOTE_2,"[a:shake]GRUNT, SNORT[/s]",[a:shake]咕哝，哼哧[/a]
+BOSS_ZARATANA_QUOTE_2,"[a:shake]GRUNT, SNORT[/s]",[a:shake]咕哝，哼哧[/s]
 BOSS_PYROPHINA_VS_ZARATANA_NAME,Pyrophina vs Zaratana,皮洛菲娜 对战 扎拉坦娜
 BOSS_PYROPHINA_VS_ZARATANA_QUOTE_1,[a:shake]*General giant screeching and roaring*[/a],[a:shake]*巨大的尖啸与咆哮*[/a]
 BOSS_TERMINATOR_1_NAME,C-800,C-800
@@ -11546,7 +11549,7 @@ EVENT_BARBEDWIREFENCE_REW5_N,"{catname} tries to squeeze through the sharp barbe
 EVENT_BARBEDWIREFENCE_REW6,{catname} sneaks through the barbed wire. {He} doesn't think anyone would expect an attack from this direction!,{catname}悄悄钻进了铁丝间隙。{He}觉得对手肯定料不到这个方向会有敌人！
 EVENT_BARBEDWIREFENCE_REW6_M,,
 EVENT_BARBEDWIREFENCE_REW6_F,,
-EVENT_BARBEDWIREFENCE_REW6_N,,
+EVENT_BARBEDWIREFENCE_REW6_N,{catname} sneaks through the barbed wire. They don't think anyone would expect an attack from this direction!,
 EVENT_BARBEDWIREFENCE_REW7,"{catname} attempts to push {his} way through the sharp wires, but gets cut over and over again!",{catname}硬着头皮挤进了带刺的铁丝间隙，结果身上被划了一道又一道！
 EVENT_BARBEDWIREFENCE_REW7_M,,
 EVENT_BARBEDWIREFENCE_REW7_F,,
