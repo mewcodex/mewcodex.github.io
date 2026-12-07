@@ -6,6 +6,11 @@
     <title>Ability Range Sandbox | Mewgenics Encyclopedia</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <style>
+        :root:not([data-codex-font="game"]) {
+            --codex-ui-font: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+            --codex-code-font: "Fira Code", Consolas, "Courier New", monospace;
+        }
+
         :root {
             --bg: #f7f7fb;
             --panel: #ffffff;
@@ -445,7 +450,8 @@
             }
         }
     </style>
-    <link rel="stylesheet" href="game-fonts.css?v=2">
+    <script src="js/font-preference.js?v=1"></script>
+    <link rel="stylesheet" href="game-fonts.css?v=3">
     <link rel="stylesheet" href="mobile.css?v=1">
 </head>
 
