@@ -5,24 +5,47 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cat Appearance | Mewgenics Encyclopedia</title>
     <link rel="icon" href="res/fonticon/neutral.png">
+    <link rel="stylesheet" href="codex-page.css?v=1">
     <link rel="stylesheet" href="game-fonts.css?v=2">
-    <link rel="stylesheet" href="cats.css?v=2">
+    <link rel="stylesheet" href="cats.css?v=3">
     <link rel="stylesheet" href="mobile.css?v=1">
     <script src="js/codex-utils.js?v=2" defer></script>
     <script src="js/codex-i18n.js" defer></script>
     <script src="js/codex-components.js?v=2" defer></script>
-    <script src="js/cats.js?v=4" defer></script>
+    <script src="announcement.js" defer></script>
+    <script src="js/cats.js?v=5" defer></script>
 </head>
-<body>
-    <div class="container">
-        <header class="header">
-            <div class="language-toggle" role="group" aria-label="Language">
-                <button type="button" class="lang-link" data-lang="en">English</button>
-                <button type="button" class="lang-link" data-lang="zh">中文</button>
+<body class="cat-page">
+    <button class="announcement-button" id="announcementButton" type="button" data-copy="announcementButton">Announcement</button>
+    <div class="announcement-modal" id="announcementModal">
+        <div class="announcement-card" role="dialog" aria-modal="true" aria-labelledby="announcementTitle">
+            <div class="announcement-header">
+                <h2 id="announcementTitle" data-copy="announcementTitle">Announcement</h2>
+                <button class="announcement-close" id="announcementClose" type="button" aria-label="Close">×</button>
             </div>
-            <h1 data-copy="title">Cat Appearance</h1>
-        </header>
+            <div class="announcement-body" id="announcementBody"></div>
+            <div class="announcement-footer">
+                <div class="announcement-lang" role="group" aria-label="Language">
+                    <button type="button" class="announcement-lang-btn" id="announcementLangEn" data-lang="en" data-copy="languageEnglish">English</button>
+                    <button type="button" class="announcement-lang-btn" id="announcementLangZh" data-lang="zh" data-copy="languageChinese">Chinese</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="language-toggle" role="group" aria-label="Language">
+            <button type="button" class="lang-link" id="langButtonEn" data-lang="en" data-copy="languageEnglish">English</button>
+            <span class="lang-separator">/</span>
+            <button type="button" class="lang-link" id="langButtonZh" data-lang="zh" data-copy="languageChinese">Chinese</button>
+        </div>
+        <div class="header-image-wrap">
+            <img src="header.jpg" alt="Mewgenics header" class="header-image">
+        </div>
         <div id="navbarMount"></div>
+        <header class="header">
+            <h1 id="headerTitle" data-copy="headerTitle">Mewgenics Encyclopedia</h1>
+            <p id="headerSubtitle" data-copy="title">Cat Appearance</p>
+        </header>
         <main id="catalog">
             <p id="loadStatus" role="status" data-copy="loading">Loading cat parts and animations…</p>
             <div class="cat-workbench" id="workbench" hidden>
@@ -74,8 +97,13 @@
                     </div>
                 </section>
             </div>
-            <p class="cat-help cat-source" data-copy="source">Animations and art come from the game's 2D cat assets. This preview applies the selected parts and palette to each animation.</p>
         </main>
+        <footer class="footer">
+            <p id="footerSource" data-copy="footerSource">Free fan site with data from the game's 2D cat assets.</p>
+            <p id="footerCredit" data-copy="footerCredit">Original game by Edmund McMillen and Tyler Glaiel.</p>
+            <p id="footerAuthor" data-copy="footerAuthor">Created by: Bilibili@Alriph</p>
+            <p id="footerTools" data-copy="footerTools">Tools used: mewgpaks, JPEXS FFDec</p>
+        </footer>
     </div>
 </body>
 </html>

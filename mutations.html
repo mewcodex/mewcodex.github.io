@@ -5,143 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mutations Viewer | Mewgenics Encyclopedia</title>
+    <link rel="stylesheet" href="codex-page.css?v=1">
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        :root {
-            --theme: #9f978b;
-            --theme-dark: #7f776b;
-            --theme-light: #c9c1b7;
-            --theme-bg: #efece7;
-        }
-
-        body {
-            font-family: var(--codex-ui-font);
-            background: linear-gradient(135deg, #efece7 0%, #c9c1b7 100%);
-            min-height: 100vh;
-            padding: 36px;
-            position: relative;
-        }
-
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            box-shadow: inset 0 0 140px rgba(32, 28, 22, 0.6), inset 0 0 300px rgba(32, 28, 22, 0.45);
-            z-index: 10;
-        }
-
-        .container {
-            max-width: 1400px;
-            margin: 0 auto;
-            background: white;
-            border-radius: 8px;
-            border: 1px solid rgba(159, 151, 139, 0.35);
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25), 0 0 0 6px rgba(159, 151, 139, 0.18);
-            overflow: hidden;
-            position: relative;
-            z-index: 0;
-        }
-
-        .language-toggle {
-            position: absolute;
-            top: 12px;
-            left: 50%;
-            transform: translateX(-50%);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            z-index: 2;
-            font-size: 0.95em;
-        }
-
-        .language-toggle .lang-link {
-            background: rgba(245, 245, 245, 0.8);
-            border: 1px solid rgba(0, 0, 0, 0.15);
-            padding: 4px 8px;
-            cursor: pointer;
-            color: #4b453d;
-            text-decoration: none;
-            font-weight: 600;
-            border-radius: 999px;
-        }
-
-        .language-toggle .lang-link.active {
-            color: #2f2a23;
-            background: rgba(245, 245, 245, 0.95);
-        }
-
-        .language-toggle .lang-separator {
-            color: #4b453d;
-        }
-
-        .header-image {
-            display: block;
-            width: 100%;
-            max-width: 960px;
-            height: 240px;
-            object-fit: cover;
-            object-position: center;
-        }
-
-        .header-image-wrap {
-            display: flex;
-            justify-content: center;
-            background: linear-gradient(135deg, #9f978b 0%, #7f776b 100%);
-            padding: 12px 16px;
-        }
-
-        .navbar {
-            background: linear-gradient(135deg, #827a6e 0%, #6d6559 100%);
-            border-bottom: 2px solid rgba(0, 0, 0, 0.15);
-            display: flex;
-            justify-content: center;
-            gap: 0;
-            padding: 0;
-            overflow-x: hidden;
-            -webkit-overflow-scrolling: touch;
-            scrollbar-width: none;
-        }
-
-        .navbar::-webkit-scrollbar {
-            display: none;
-        }
-
-        .navbar a {
-            color: rgba(255, 255, 255, 0.85);
-            text-decoration: none;
-            padding: 14px 32px;
-            font-size: 1em;
-            font-weight: 500;
-            transition: all 0.2s;
-            border-bottom: 3px solid transparent;
-            position: relative;
-            flex: 0 0 auto;
-        }
-
-        .navbar a:hover {
-            background: rgba(255, 255, 255, 0.1);
-            color: white;
-        }
-
-        .navbar a.active {
-            background: rgba(255, 255, 255, 0.15);
-            color: white;
-            border-bottom-color: #efece7;
-        }
-
-        .header {
-            background: linear-gradient(135deg, #9f978b 0%, #7f776b 100%);
-            color: white;
-            padding: 30px;
-            text-align: center;
-        }
-
         .passive-stats {
             display: flex;
             gap: 8px;
@@ -165,16 +30,6 @@
 
         .passive-stat.negative {
             font-family: var(--codex-ui-font);
-        }
-
-        .header h1 {
-            font-size: 2.5em;
-            margin-bottom: 10px;
-        }
-
-        .header p {
-            font-size: 1.2em;
-            opacity: 0.9;
         }
 
         .controls {
@@ -426,135 +281,6 @@
             color: #333;
         }
 
-        .announcement-button {
-            position: fixed;
-            top: 14px;
-            left: 14px;
-            z-index: 1200;
-            background: #9f978b;
-            color: #fff;
-            border: none;
-            border-radius: 6px;
-            padding: 8px 14px;
-            font-size: 0.9em;
-            font-weight: 600;
-            cursor: pointer;
-            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
-        }
-
-        .announcement-button:hover {
-            background: #7f776b;
-        }
-
-        .announcement-modal {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.6);
-            z-index: 1300;
-            align-items: center;
-            justify-content: center;
-            padding: calc(20px + env(safe-area-inset-top)) calc(20px + env(safe-area-inset-right)) calc(20px + env(safe-area-inset-bottom)) calc(20px + env(safe-area-inset-left));
-        }
-
-        .announcement-card {
-            background: #fff;
-            max-width: 560px;
-            width: 100%;
-            max-height: calc(100vh - 40px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
-            border-radius: 10px;
-            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
-            border: 1px solid rgba(159, 151, 139, 0.4);
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .announcement-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 16px 20px;
-            background: #f3f1ee;
-            border-bottom: 1px solid #ddd;
-        }
-
-        .announcement-header h2 {
-            font-size: 1.1em;
-            color: #5b534a;
-        }
-
-        .announcement-close {
-            background: none;
-            border: none;
-            font-size: 1.4em;
-            color: #7f776b;
-            cursor: pointer;
-        }
-
-        .announcement-body {
-            padding: 18px 20px 10px;
-            color: #4b453d;
-            line-height: 1.6;
-            overflow-y: auto;
-        }
-
-        .announcement-body pre {
-            background: #f5f5f5;
-            border: 1px solid #ddd;
-            border-radius: 6px;
-            padding: 10px 12px;
-            overflow-x: auto;
-            margin: 10px 0;
-        }
-
-        .announcement-body ul,
-        .announcement-body ol {
-            margin: 8px 0 8px 20px;
-            padding-left: 16px;
-            list-style-position: outside;
-        }
-
-        .announcement-body li {
-            margin: 4px 0;
-        }
-
-        .announcement-body ul ul,
-        .announcement-body ul ol,
-        .announcement-body ol ul,
-        .announcement-body ol ol {
-            margin-top: 4px;
-            margin-bottom: 4px;
-        }
-
-        .announcement-footer {
-            padding: 0 20px 18px;
-            display: flex;
-            align-items: center;
-            justify-content: flex-end;
-        }
-
-        .announcement-lang {
-            display: inline-flex;
-            gap: 8px;
-        }
-
-        .announcement-lang-btn {
-            background: #efece7;
-            border: 1px solid rgba(159, 151, 139, 0.4);
-            color: #5b534a;
-            padding: 4px 10px;
-            border-radius: 999px;
-            font-size: 0.85em;
-            cursor: pointer;
-        }
-
-        .announcement-lang-btn.active {
-            background: #9f978b;
-            color: #fff;
-            border-color: #9f978b;
-        }
-
         .img-icon {
             display: inline-block;
             height: 1em;
@@ -578,28 +304,7 @@
             filter: none;
         }
 
-        .footer {
-            padding: 20px;
-            text-align: center;
-            color: #777;
-            font-size: 0.9em;
-            border-top: 1px solid #ddd;
-            background: #f7f4f0;
-        }
-
-        .footer p {
-            margin: 6px 0;
-        }
-
         @media (max-width: 768px) {
-            body {
-                padding: 0;
-            }
-
-            .header h1 {
-                font-size: 2em;
-            }
-
             .controls {
                 flex-direction: column;
                 align-items: stretch;
@@ -608,19 +313,6 @@
             .stats {
                 flex-direction: column;
                 gap: 10px;
-            }
-
-            .navbar {
-                justify-content: flex-start;
-                overflow-x: auto;
-            }
-
-            .language-toggle {
-                top: 12px;
-                right: 12px;
-                left: auto;
-                transform: none;
-                font-size: 0.9em;
             }
         }
     </style>

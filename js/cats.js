@@ -1,6 +1,7 @@
 (() => {
-    const copy = {
+    const copy = mergeUiText(COMMON_UI_TEXT, {
         en: {
+            headerTitle: 'Mewgenics Encyclopedia',
             title: 'Cat Appearance', preview: 'Cat preview', action: 'Animation', frame: 'Frame',
             parts: 'Parts and mutations', palettes: 'Palettes', random: 'Randomize', reset: 'Reset cat', play: 'Play', pause: 'Pause',
             partFilter: 'Show', paletteFilter: 'Source', paletteSearch: 'Palette ID or hex color',
@@ -12,9 +13,10 @@
             standard: 'Standard', custom: 'Preset cats', palette: 'Palette',
             colorClosest: 'Sorted by nearest fur swatch', body: 'Body', head: 'Head', legs: 'Legs',
             tail: 'Tail', ears: 'Ears', eyes: 'Eyes', eyebrows: 'Brows', mouth: 'Mouth', texture: 'Fur pattern',
-            source: 'Preview from the game’s 2D cat assets. The animation uses the selected cat’s parts, fur pattern and colors.',
+            footerSource: 'Free fan site with data from the game’s 2D cat assets.',
         },
         zh: {
+            headerTitle: 'Mewgenics 百科',
             title: '猫咪外观', preview: '猫咪预览', action: '动作', frame: '帧',
             parts: '部位与变异', palettes: '调色板', random: '随机外观', reset: '重置猫咪', play: '播放', pause: '暂停',
             partFilter: '筛选', paletteFilter: '来源', paletteSearch: '调色板编号或十六进制色值',
@@ -26,9 +28,9 @@
             standard: '常规', custom: '预设猫咪', palette: '调色板',
             colorClosest: '已按最接近的毛色色块排序', body: '身体', head: '头部', legs: '四肢',
             tail: '尾巴', ears: '耳朵', eyes: '眼睛', eyebrows: '眉毛', mouth: '嘴巴', texture: '毛纹',
-            source: '预览使用游戏的二维猫咪素材。动作会套用所选的部位、毛纹和配色。',
+            footerSource: '这是一个免费同人站点，数据来自游戏猫咪素材。',
         },
-    };
+    });
     const actionLabels = {
         neutral: '中立', standingIdle: '站立', sittingIdle: '坐着', layingIdle: '趴着',
         sleepingIdle: '睡觉', oldIdle: '年迈时站立', proudIdle: '得意', angryIdle: '生气',
@@ -55,7 +57,7 @@
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const get = id => document.getElementById(id);
     let lang = initLanguage('en');
-    const t = key => copy[lang][key] || copy.en[key] || key;
+    const t = createTranslator(copy);
     const canvas = get('catCanvas');
     const context = canvas.getContext('2d');
     const atlases = new Map();
@@ -75,8 +77,7 @@
     let previewError = false;
 
     function languageLabel() {
-        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-        document.title = `${t('title')} | ${lang === 'zh' ? 'Mewgenics 百科' : 'Mewgenics Encyclopedia'}`;
+        document.title = `${t('title')} | ${t('headerTitle')}`;
         document.querySelectorAll('[data-copy]').forEach(element => {
             element.textContent = t(element.dataset.copy);
         });
@@ -92,6 +93,8 @@
         const misc = document.querySelector('#navMisc .nav-dropdown-label');
         if (misc) misc.textContent = COMMON_UI_TEXT[lang].navMisc;
         updateNavbarLinks();
+        updateAnnouncementLanguageButtons();
+        loadAnnouncementContent();
         canvas.setAttribute('aria-label', t('preview'));
         renderControls();
     }
@@ -522,15 +525,22 @@
         });
     }
 
+    function setLanguage(nextLanguage) {
+        codexSetLanguage(nextLanguage, current => {
+            lang = current;
+            languageLabel();
+        });
+    }
+
     async function init() {
         renderNavbar('navbarMount', 'cats');
         document.querySelectorAll('.lang-link').forEach(button => {
-            button.addEventListener('click', () => codexSetLanguage(button.dataset.lang, () => {
-                lang = window.currentLanguage;
-                languageLabel();
-            }));
+            button.addEventListener('click', () => setLanguage(button.dataset.lang));
         });
+        window.setLanguage = setLanguage;
+        initAnnouncement();
         languageLabel();
+        maybeShowAnnouncement();
         try {
             const [data, mutations] = await Promise.all([
                 fetchJsonWithFallback('cat-assets/catalog.json?v=3', 'cat catalog'),
