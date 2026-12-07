@@ -1399,6 +1399,7 @@
     <link rel="stylesheet" href="skill-icons/palette.css">
     <link rel="stylesheet" href="skill-icons.css?v=4">
     <link rel="stylesheet" href="skill-icons/geometry.css?v=2">
+    <link rel="stylesheet" href="mobile.css?v=1">
 </head>
 
 <body>
@@ -1483,17 +1484,16 @@
                 </select>
             </div>
             <div class="stat-item">
-                <span class="stat-label" id="showFilePoolsLabel">Show file pools:</span>
+                <label class="stat-label" id="showFilePoolsLabel" for="showFilePoolsToggle">Show file pools:</label>
                 <input type="checkbox" id="showFilePoolsToggle">
             </div>
-            <div class="stats-note" id="statsRangeNote">Range feature is WIP; the damage value shown at the left could
-                be imprecise, further finetuning is needed.</div>
+            <div class="stats-note" id="statsRangeNote">Damage previews use reference values. In combat, the result can depend on the cat’s stats, effects and targets.</div>
         </div>
 
         <div id="pagerTop"></div>
 
         <div class="table-wrapper">
-            <table id="abilitiesTable">
+            <table id="abilitiesTable" class="mobile-catalog">
                 <thead>
                     <tr>
                         <th id="iconHeader" style="width: 160px;">
@@ -1568,10 +1568,10 @@
         </div>
     </div>
 
-    <script src="js/codex-utils.js"></script>
+    <script src="js/codex-utils.js?v=2"></script>
     <script src="js/skill-icons.js?v=3"></script>
     <script src="js/codex-i18n.js"></script>
-    <script src="js/codex-components.js"></script>
+    <script src="js/codex-components.js?v=2"></script>
     <script>
         renderNavbar('navbarMount', 'abilities');
         renderPager('pagerTop');
@@ -1636,7 +1636,7 @@
                 pageAll: 'All',
                 poolFilterLabel: 'Pool:',
                 selectPool: 'Select Pool',
-                statsRangeNote: 'Range feature is WIP; the damage value shown at the left could be imprecise, further finetuning is needed.',
+                statsRangeNote: 'Damage previews use reference values. In combat, the result can depend on the cat’s stats, effects and targets.',
                 sourceCommentsLabel: 'Source Comments:',
                 editorNotesLabel: 'Editor Notes:',
                 unlockRequirementsLabel: 'Unlock Requirements:',
@@ -1712,7 +1712,7 @@
                 pageAll: '全部',
                 poolFilterLabel: '池：',
                 selectPool: '选择池',
-                statsRangeNote: '射程功能仍在开发中；左侧显示的伤害数值可能不够精确，仍需进一步微调。',
+                statsRangeNote: '伤害预览使用基准值，实战结果可能随猫咪属性、状态和目标变化。',
                 sourceCommentsLabel: '源码注释：',
                 editorNotesLabel: '编辑注释：',
                 unlockRequirementsLabel: '解锁条件：',
@@ -2415,6 +2415,7 @@
             const tbody = document.getElementById('tableBody');
             const showHidden = document.getElementById('showHiddenToggle')?.checked;
             const visibleAbilities = abilities.filter(ability => {
+                if (hashPromoteActive && ability.ability_code === hashPromoteKey) return true;
                 const sourceFile = ability.source_file || '';
                 const defaultHiddenFiles = [
                     'armor_abilities.gon',
@@ -2444,6 +2445,11 @@
                     hasRenderedText(ability.description2_texts, ability.description_2);
                 return showHidden || (hasIcon && hasTitle && hasDescription);
             });
+            if (currentSort.column === 'class') {
+                const direction = currentSort.direction === 'asc' ? 1 : -1;
+                visibleAbilities.sort((a, b) => direction * getClassLabel(a.ability_class)
+                    .localeCompare(getClassLabel(b.ability_class), currentLanguage));
+            }
             let orderedAbilities = visibleAbilities;
             if (hashPromoteActive && hashPromoteKey) {
                 const targetIndex = visibleAbilities.findIndex(ability => (ability.ability_code || '') === hashPromoteKey);
@@ -2812,6 +2818,7 @@
             // Update sort indicators
             document.querySelectorAll('thead th').forEach(th => {
                 th.classList.remove('sort-asc', 'sort-desc');
+                th.removeAttribute('aria-sort');
             });
             const headerMap = {
                 'class': 'classHeader'
@@ -2819,24 +2826,11 @@
             const header = document.getElementById(headerMap[column]);
             if (header) {
                 header.classList.add(`sort-${currentSort.direction}`);
+                header.setAttribute('aria-sort', currentSort.direction === 'asc' ? 'ascending' : 'descending');
             }
 
-            // Sort filtered abilities
-            const sortedAbilities = [...filteredAbilities].sort((a, b) => {
-                let valueA, valueB;
-
-                if (column === 'class') {
-                    valueA = a.ability_class || '';
-                    valueB = b.ability_class || '';
-                }
-
-                if (valueA < valueB) return currentSort.direction === 'asc' ? -1 : 1;
-                if (valueA > valueB) return currentSort.direction === 'asc' ? 1 : -1;
-                return 0;
-            });
-
             currentPage = 1;
-            displayAbilities(sortedAbilities);
+            displayAbilities(filteredAbilities);
         }
 
         // Parse rich text markup in descriptions
@@ -2906,11 +2900,6 @@
                 clearHashPromotion();
             }
             updateClearButtonVisibility();
-            const showHiddenToggle = document.getElementById('showHiddenToggle');
-            const hashActive = hashPromoteActive && hashPromoteKey;
-            if (hashActive && showHiddenToggle && !showHiddenToggle.checked) {
-                showHiddenToggle.checked = true;
-            }
             const search = document.getElementById('searchInput').value.toLowerCase();
             const classFilter = document.getElementById('classFilter').value;
             const poolFilter = document.getElementById('poolFilter')?.value || '';

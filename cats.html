@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Appearance | Mewgenics Encyclopedia</title>
+    <link rel="icon" href="res/fonticon/neutral.png">
+    <link rel="stylesheet" href="game-fonts.css?v=2">
+    <link rel="stylesheet" href="cats.css?v=1">
+    <link rel="stylesheet" href="mobile.css?v=1">
+    <script src="js/codex-utils.js?v=2" defer></script>
+    <script src="js/codex-i18n.js" defer></script>
+    <script src="js/codex-components.js?v=2" defer></script>
+    <script src="js/cats.js?v=1" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="language-toggle" role="group" aria-label="Language">
+                <button type="button" class="lang-link" data-lang="en">English</button>
+                <button type="button" class="lang-link" data-lang="zh">中文</button>
+            </div>
+            <h1 data-copy="title">Cat Appearance</h1>
+        </header>
+        <div id="navbarMount"></div>
+        <main id="catalog">
+            <p id="loadStatus" role="status" data-copy="loading">Loading cat parts and animations…</p>
+            <div class="cat-workbench" id="workbench" hidden>
+                <section class="cat-preview" aria-labelledby="previewHeading">
+                    <h2 id="previewHeading" data-copy="preview">Cat preview</h2>
+                    <canvas id="catCanvas" width="576" height="352" role="img" aria-label="Cat preview"></canvas>
+                    <div class="cat-playback">
+                        <label class="cat-action"><span data-copy="action">Animation</span><select id="actionSelect"></select></label>
+                        <button type="button" id="playToggle">Pause</button>
+                        <label class="cat-timeline">
+                            <span data-copy="frame">Frame</span><input id="frameSlider" type="range" min="1" max="1" value="1">
+                            <output for="frameSlider" id="frameLabel"></output>
+                        </label>
+                    </div>
+                    <div class="cat-preview-footer">
+                        <span id="activePalette"></span>
+                        <button type="button" id="resetCat" data-copy="reset">Reset cat</button>
+                    </div>
+                </section>
+                <section class="cat-browser" aria-label="Appearance options">
+                    <div class="cat-mode" role="group" aria-label="Appearance options">
+                        <button type="button" data-panel="parts" aria-controls="partsPanel" aria-pressed="true" data-copy="parts">Parts and mutations</button>
+                        <button type="button" data-panel="colors" aria-controls="colorsPanel" aria-pressed="false" data-copy="palettes">Palettes</button>
+                    </div>
+                    <div id="partsPanel">
+                        <div id="partButtons" class="cat-part-buttons"></div>
+                        <div class="cat-filters">
+                            <label><span data-copy="partFilter">Show</span><select id="partFilter"></select></label>
+                            <label><span data-copy="search">Search</span><input id="partSearch" type="search"></label>
+                        </div>
+                        <div class="cat-part-detail" id="partDetail"></div>
+                        <div class="cat-tiles" id="partResults"></div>
+                        <div class="cat-pagination">
+                            <button type="button" id="partPrev" data-copy="previous">Previous</button>
+                            <output id="partPage"></output>
+                            <button type="button" id="partNext" data-copy="next">Next</button>
+                        </div>
+                    </div>
+                    <div id="colorsPanel" hidden>
+                        <div class="cat-filters">
+                            <label><span data-copy="paletteFilter">Source</span><select id="paletteFilter"></select></label>
+                            <label><span data-copy="paletteSearch">Palette ID or hex color</span><input id="paletteSearch" type="search" placeholder="9 / #d7bda1"></label>
+                        </div>
+                        <p id="colorStatus" class="cat-help"></p>
+                        <div class="cat-tiles cat-palette-tiles" id="paletteResults"></div>
+                    </div>
+                </section>
+            </div>
+            <p class="cat-help cat-source" data-copy="source">Animations and art come from the game's 2D cat assets. This preview applies the selected parts and palette to each animation.</p>
+        </main>
+    </div>
+</body>
+</html>

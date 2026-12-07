@@ -1,0 +1,279 @@
+@media (max-width: 768px) {
+    body::before {
+        box-shadow: none;
+    }
+
+    body > .container {
+        border-radius: 0;
+    }
+
+    .container > .header {
+        padding: 20px 12px;
+    }
+
+    .container > .header h1 {
+        font-size: clamp(1.5rem, 5.5vw, 2rem);
+        line-height: 1.2;
+    }
+
+    .container > .header p {
+        font-size: 1rem;
+    }
+
+    .container > .controls {
+        align-items: stretch;
+        padding: 12px;
+        gap: 8px;
+    }
+
+    .controls .search-wrapper,
+    .controls select,
+    .controls input[type="search"],
+    .controls input[type="text"] {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .controls select,
+    .controls input[type="search"],
+    .controls input[type="text"] {
+        min-height: 44px;
+        font-size: 16px;
+    }
+
+    .container .stats .stat-item {
+        min-width: 0;
+        max-width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .container .stats .stats-select {
+        flex: 1 1 160px;
+        min-width: 0;
+        max-width: 100%;
+        min-height: 40px;
+        font-size: 16px;
+    }
+
+    .controls label:has(input[type="checkbox"]) {
+        display: inline-flex;
+        min-height: 40px;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .pagination-controls {
+        padding: 6px 12px;
+    }
+
+    .pagination-controls-inner {
+        gap: 6px;
+        justify-content: center;
+    }
+
+    .pagination-controls :is(button, select) {
+        min-height: 40px;
+    }
+
+    .table-wrapper:has(.mobile-catalog) {
+        padding: 0 10px 10px;
+        background: #f3f1ee;
+    }
+
+    .table-wrapper .mobile-catalog,
+    .mobile-catalog > tbody {
+        display: block;
+        min-width: 0;
+        width: 100%;
+    }
+
+    .mobile-catalog > thead {
+        display: block;
+        border: 0;
+    }
+
+    .mobile-catalog > thead > tr {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px;
+        padding: 4px 0;
+    }
+
+    .mobile-catalog > thead > tr:not(:has(.sortable:not([hidden]))) {
+        display: none;
+    }
+
+    .mobile-catalog > thead th:not(.sortable),
+    .mobile-catalog [hidden] {
+        display: none;
+    }
+
+    .mobile-catalog > thead .sortable:not([hidden]) {
+        display: flex;
+        align-items: center;
+        min-height: 40px;
+        min-width: 0;
+        width: auto !important;
+        padding: 5px 9px;
+        border: 1px solid #d0c8bd;
+        border-radius: 5px;
+        background: white;
+        white-space: normal;
+    }
+
+    .mobile-catalog > tbody > tr {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 7px 10px;
+        padding: 12px;
+        margin: 8px 0 0;
+        border: 1px solid #d9d2c8;
+        border-radius: 8px;
+        background: #fff;
+        min-width: 0;
+    }
+
+    .mobile-catalog > tbody > tr > td {
+        min-width: 0;
+        width: auto;
+        height: auto;
+        padding: 0;
+        border: 0;
+        overflow-wrap: anywhere;
+        white-space: normal;
+        text-align: left;
+    }
+
+    .mobile-catalog .description {
+        max-width: none;
+        font-size: 1em;
+        line-height: 1.45;
+    }
+
+    .mobile-catalog :is(.description-row, .description-stack) {
+        flex-wrap: wrap;
+        min-width: 0;
+    }
+
+    .mobile-catalog .stat-line {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .mobile-catalog .stat-value.detailed {
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    .mobile-catalog :is(.no-results, .mobile-wide) {
+        grid-column: 1 / -1;
+    }
+
+    .mobile-catalog .mobile-wide:empty {
+        display: none;
+    }
+
+    :is(#abilitiesTable, #passivesTable, #itemsTable, #weatherTable) > tbody > tr {
+        grid-template-columns: minmax(52px, max-content) minmax(0, 1fr);
+        align-items: center;
+    }
+
+    :is(#abilitiesTable, #passivesTable, #itemsTable, #weatherTable) > tbody > tr > td:nth-child(3),
+    :is(#abilitiesTable, #passivesTable) .pool-cell,
+    #itemsTable > tbody > tr > td:nth-child(5),
+    #eventsTable > tbody > tr > td:nth-child(3),
+    #mutationsTable > tbody > tr > td:nth-child(n+3),
+    #keywordTable > tbody > tr > td {
+        grid-column: 1 / -1;
+    }
+
+    :is(#abilitiesTable, #passivesTable) .class-cell,
+    #itemsTable > tbody > tr > td:nth-child(4) {
+        grid-column: 1;
+    }
+
+    :is(#abilitiesTable, #passivesTable) .image-cell :is(.icon-and-stats, .icon-row) {
+        min-width: 0;
+        max-width: 140px;
+    }
+
+    #eventsTable > tbody > tr {
+        grid-template-columns: minmax(0, 1fr) max-content;
+        align-items: center;
+    }
+
+    #eventsTable > tbody > tr > td:nth-child(4) {
+        grid-column: 2;
+        grid-row: 1;
+    }
+
+    #eventsTable > tbody > tr > td:nth-child(5) {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    #eventsTable .enter-button {
+        min-height: 44px;
+    }
+
+    .event-panel.open {
+        padding: 8px;
+    }
+
+    .event-panel .event-panel-card {
+        max-height: calc(100dvh - 16px);
+    }
+
+    .event-panel :is(.event-panel-header, .event-panel-body, .event-panel-footer) {
+        padding: 12px;
+    }
+
+    .event-panel .event-panel-body {
+        min-height: 0;
+        overscroll-behavior: contain;
+    }
+
+    .event-panel button {
+        min-height: 44px;
+    }
+
+    .event-panel .event-panel-close {
+        width: 44px;
+        flex: 0 0 44px;
+    }
+
+    .event-panel :is(.event-step-content, .event-step-actions, .event-reward-rarity) {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    :is(#charactersTable, #furnitureTable) {
+        min-width: 0;
+    }
+
+    :is(#charactersTable, #furnitureTable) > tbody > tr > td:nth-child(3) {
+        grid-column: 1 / -1;
+    }
+
+    #charactersTable > tbody > tr > td:nth-child(n+5),
+    #furnitureTable > tbody > tr > td:nth-child(n+4) {
+        min-height: 0;
+    }
+
+    #charactersTable .character-desc-wrap {
+        flex-wrap: wrap;
+    }
+
+    #charactersTable .character-desc-wrap > * {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    [data-column-label]::before {
+        content: attr(data-column-label);
+        display: block;
+        color: #6d6559;
+        font-size: .8rem;
+        margin-bottom: 3px;
+    }
+}

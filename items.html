@@ -974,6 +974,7 @@
     </style>
     <link rel="stylesheet" href="equipment-icons.css?v=2">
     <link rel="stylesheet" href="game-fonts.css?v=2">
+    <link rel="stylesheet" href="mobile.css?v=1">
 </head>
 
 <body>
@@ -1062,7 +1063,7 @@
         <div id="pagerTop"></div>
 
         <div class="table-wrapper">
-            <table id="itemsTable">
+            <table id="itemsTable" class="mobile-catalog">
                 <thead>
                     <tr>
                         <th id="iconHeader" style="width: 60px;">Icon</th>
@@ -1097,10 +1098,10 @@
         <div class="modal-content" id="modalImage"></div>
     </div>
 
-    <script src="js/codex-utils.js"></script>
+    <script src="js/codex-utils.js?v=2"></script>
     <script src="js/equipment-icons.js"></script>
     <script src="js/codex-i18n.js"></script>
-    <script src="js/codex-components.js"></script>
+    <script src="js/codex-components.js?v=2"></script>
     <script>
         renderNavbar('navbarMount', 'items');
         renderPager('pagerTop');

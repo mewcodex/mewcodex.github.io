@@ -1,0 +1,544 @@
+(() => {
+    const copy = {
+        en: {
+            title: 'Cat Appearance', preview: 'Cat preview', action: 'Animation', frame: 'Frame',
+            parts: 'Parts and mutations', palettes: 'Palettes', reset: 'Reset cat', play: 'Play', pause: 'Pause',
+            partFilter: 'Show', paletteFilter: 'Source', paletteSearch: 'Palette ID or hex color',
+            search: 'Search', previous: 'Previous', next: 'Next', loading: 'Loading cat parts and animations…',
+            error: 'The cat assets failed to load. Reload the page to retry.',
+            assetError: 'This preview could not load its images. Try choosing another part.',
+            noMatches: 'No matches found.', detail: 'Mutation details', missingPart: 'Absent',
+            all: 'All', ordinary: 'Ordinary', mutation: 'Mutations', defect: 'Birth defects',
+            standard: 'Standard', custom: 'Preset cats', palette: 'Palette',
+            colorClosest: 'Sorted by nearest fur swatch', body: 'Body', head: 'Head', legs: 'Legs',
+            tail: 'Tail', ears: 'Ears', eyes: 'Eyes', eyebrows: 'Brows', mouth: 'Mouth', texture: 'Fur pattern',
+            source: 'Preview from the game’s 2D cat assets. The animation uses the selected cat’s parts, fur pattern and colors.',
+        },
+        zh: {
+            title: '猫咪外观', preview: '猫咪预览', action: '动作', frame: '帧',
+            parts: '部位与变异', palettes: '调色板', reset: '重置猫咪', play: '播放', pause: '暂停',
+            partFilter: '筛选', paletteFilter: '来源', paletteSearch: '调色板编号或十六进制色值',
+            search: '搜索', previous: '上一页', next: '下一页', loading: '正在加载猫咪部位和动作…',
+            error: '猫咪素材加载失败，请刷新页面重试。',
+            assetError: '当前预览的图片未能加载，请尝试选择其他部位。',
+            noMatches: '没有找到匹配项。', detail: '查看变异详情', missingPart: '缺失',
+            all: '全部', ordinary: '普通部位', mutation: '变异', defect: '先天缺陷',
+            standard: '常规', custom: '预设猫咪', palette: '调色板',
+            colorClosest: '已按最接近的毛色色块排序', body: '身体', head: '头部', legs: '四肢',
+            tail: '尾巴', ears: '耳朵', eyes: '眼睛', eyebrows: '眉毛', mouth: '嘴巴', texture: '毛纹',
+            source: '预览使用游戏的二维猫咪素材。动作会套用所选的部位、毛纹和配色。',
+        },
+    };
+    const actionLabels = {
+        neutral: '中立', standingIdle: '站立', sittingIdle: '坐着', layingIdle: '趴着',
+        sleepingIdle: '睡觉', oldIdle: '年迈时站立', proudIdle: '得意', angryIdle: '生气',
+        scaredIdle: '害怕', scaredSittingIdle: '害怕地坐着', scaredLayingIdle: '害怕地趴着',
+        standingToSitting: '站到坐', sittingToStanding: '坐到站', standingToLaying: '站到趴',
+        layingToStanding: '趴到站', sittingToLaying: '坐到趴', layingToSitting: '趴到坐',
+        walk: '走路', run: '跑步', walkTimid: '胆怯地走', jumpFull: '跳跃', jumpStart: '起跳',
+        jumpUp: '上升', jumpUpDownTransition: '跳跃转折', jumpDown: '下落', jumpLand: '落地',
+        walkProud: '昂首走路', walkOld: '年迈时走路', swat: '挥爪', hit: '受击',
+        cleanSelf: '梳洗', stretch: '伸懒腰', scratching: '抓挠', pooping: '排便',
+        hairballCough: '咳毛球', puking: '呕吐', humpCombo: '交配（双猫）', humping: '交配',
+        beingHumped: '交配（另一方）', givingBirthCombo: '生产', birthGiver: '产仔',
+        die: '倒地', licking: '舔舐', brushup: '蹭靠', eating: '进食', playfulRoll: '打滚',
+        playWithObject: '玩耍', spazOut: '抽动', bringPet: '带来小动物', buttWiggle: '摇屁股',
+        showButt: '抬起屁股', hissing: '哈气', fallHard: '重摔', dead: '倒地静止',
+        ragdoll2air: '抛起', fallDead: '跌落后倒地', pose_sit: '坐姿', in_box_center: '在箱中',
+        pipe_down: '进入管道', in_box_side: '在箱边', dragging: '拖行', ragdoll: '布娃娃姿势',
+        ragdoll_dead: '倒地姿势',
+    };
+    const parts = ['body', 'head', 'legs', 'tail', 'ears', 'eyes', 'eyebrows', 'mouth', 'texture'];
+    const tilePageSize = 36;
+    const assetRoot = 'cat-assets/';
+    const defaultAction = 'standingIdle';
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const get = id => document.getElementById(id);
+    let lang = initLanguage('en');
+    const t = key => copy[lang][key] || copy.en[key] || key;
+    const canvas = get('catCanvas');
+    const context = canvas.getContext('2d');
+    const atlases = new Map();
+    const mutationByPart = new Map();
+
+    let catalog;
+    let part = 'body';
+    let partPage = 0;
+    let selection;
+    let palette;
+    let clip = defaultAction;
+    let playing = !reducedMotion.matches;
+    let frame = 0;
+    let lastTick = 0;
+    let preview;
+    let previewRevision = 0;
+    let previewError = false;
+
+    function languageLabel() {
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        document.title = `${t('title')} | ${lang === 'zh' ? 'Mewgenics 百科' : 'Mewgenics Encyclopedia'}`;
+        document.querySelectorAll('[data-copy]').forEach(element => {
+            element.textContent = t(element.dataset.copy);
+        });
+        document.querySelectorAll('.lang-link').forEach(button => {
+            const active = button.dataset.lang === lang;
+            button.classList.toggle('active', active);
+            button.setAttribute('aria-pressed', String(active));
+        });
+        for (const link of document.querySelectorAll('#navbarMount .navbar a, #navMiscMenu a')) {
+            if (link.id === 'navCats') continue;
+            link.textContent = COMMON_UI_TEXT[lang][link.id] || link.textContent;
+        }
+        const misc = document.querySelector('#navMisc .nav-dropdown-label');
+        if (misc) misc.textContent = COMMON_UI_TEXT[lang].navMisc;
+        updateNavbarLinks();
+        canvas.setAttribute('aria-label', t('preview'));
+        renderControls();
+    }
+
+    function titleCase(key) {
+        const readable = key.replaceAll('_', ' ').replace(/([a-z])([A-Z])/g, '$1 $2');
+        return readable[0].toUpperCase() + readable.slice(1);
+    }
+
+    function fillSelect(select, entries, preferred) {
+        const value = preferred ?? select.value;
+        select.replaceChildren(...entries.map(([key, label]) => new Option(label, key)));
+        if (entries.some(([key]) => key === value)) select.value = value;
+    }
+
+    function renderControls() {
+        if (!catalog) return;
+        fillSelect(get('actionSelect'), Object.keys(catalog.actions).map(key =>
+            [key, lang === 'zh' ? actionLabels[key] || titleCase(key) : titleCase(key)]), clip);
+        fillSelect(get('partFilter'), ['all', 'ordinary', 'mutation', 'defect'].map(key => [key, t(key)]));
+        fillSelect(get('paletteFilter'), ['all', 'standard', 'custom'].map(key => [key, t(key)]));
+        renderParts();
+        renderPalettes();
+        updatePlayback();
+    }
+
+    function makeButton(label, selected) {
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.textContent = label;
+        button.setAttribute('aria-pressed', String(selected));
+        return button;
+    }
+
+    function mutationFor(group, id) {
+        return mutationByPart.get(`${group === 'texture' ? 'fur' : group}:${id}`);
+    }
+
+    function mutationType(entry) {
+        return entry ? (entry.is_birth_defect ? 'defect' : 'mutation') : 'ordinary';
+    }
+
+    function renderPartButtons() {
+        get('partButtons').replaceChildren(...parts.map(group => {
+            const button = makeButton(`${t(group)} · ${selection[group]}`, part === group);
+            button.dataset.part = group;
+            return button;
+        }));
+    }
+
+    function renderPartDetail() {
+        const id = selection[part];
+        const mutation = mutationFor(part, id);
+        const detail = get('partDetail');
+        detail.textContent = [t(part), `#${id}`, t(mutationType(mutation)), mutation?.raw_comment?.split('//')[0].trim()]
+            .filter(Boolean).join(' · ');
+        if (mutation) {
+            const link = document.createElement('a');
+            link.href = `mutations.html?lang=${lang}#${encodeURIComponent(`${mutation.part}:${id}`)}`;
+            link.textContent = t('detail');
+            detail.append(link);
+        }
+    }
+
+    function thumbnail(tile) {
+        const [file, x, y, width, height] = tile;
+        const [atlasWidth, atlasHeight] = catalog.atlases[file];
+        const scale = Math.min(48 / width, 43 / height, 1.4);
+        const result = document.createElement('span');
+        result.setAttribute('aria-hidden', 'true');
+        result.style.width = `${width * scale}px`;
+        result.style.height = `${height * scale}px`;
+        result.style.backgroundImage = `url("${assetRoot}${file}")`;
+        result.style.backgroundSize = `${atlasWidth * scale}px ${atlasHeight * scale}px`;
+        result.style.backgroundPosition = `${-x * scale}px ${-y * scale}px`;
+        return result;
+    }
+
+    function renderParts() {
+        renderPartButtons();
+        renderPartDetail();
+        const query = get('partSearch').value.trim().toLowerCase().replace(/^#/, '');
+        const filter = get('partFilter').value;
+        const matches = Object.entries(catalog.parts[part]).filter(([id]) => {
+            const mutation = mutationFor(part, id);
+            const searchable = [id, mutation?.display_name, mutation?.description_texts?.en, mutation?.description_texts?.zh];
+            return (filter === 'all' || filter === mutationType(mutation))
+                && (!query || searchable.some(text => text?.toLowerCase().includes(query)));
+        });
+        const pageCount = Math.max(1, Math.ceil(matches.length / tilePageSize));
+        partPage = Math.min(partPage, pageCount - 1);
+        const displayed = matches.slice(partPage * tilePageSize, (partPage + 1) * tilePageSize);
+        const buttons = displayed.map(([id, entry]) => {
+            const mutation = mutationFor(part, id);
+            const description = entry.empty ? t('missingPart') : mutation?.raw_comment;
+            const caption = description ? `#${id} ${description}` : `#${id}`;
+            const tile = makeButton('', String(selection[part]) === id);
+            tile.className = 'cat-tile';
+            tile.dataset.id = id;
+            tile.title = caption;
+            const label = document.createElement('span');
+            label.className = 'cat-tile-name';
+            label.textContent = caption;
+            if (entry.art) tile.append(thumbnail(entry.art));
+            else tile.append(document.createTextNode('∅'));
+            tile.append(label);
+            return tile;
+        });
+        get('partResults').replaceChildren(...(buttons.length ? buttons : [document.createTextNode(t('noMatches'))]));
+        get('partPage').textContent = `${partPage + 1} / ${pageCount} · ${matches.length}`;
+        get('partPrev').disabled = partPage === 0;
+        get('partNext').disabled = partPage >= pageCount - 1;
+    }
+
+    function rgb(hex) {
+        return hex.slice(1).match(/../g).map(chunk => Number.parseInt(chunk, 16));
+    }
+
+    function furSwatches(entry) {
+        return entry.colors.slice(1, 8);
+    }
+
+    function nearestSwatch(entry, target) {
+        return Math.min(...furSwatches(entry).map(hex =>
+            rgb(hex).reduce((distance, component, index) => distance + (component - target[index]) ** 2, 0)));
+    }
+
+    function paletteLabel(entry) {
+        return `${t('palette')} #${entry.id} · ${t(entry.standard ? 'standard' : 'custom')}`;
+    }
+
+    function renderPalettes() {
+        const filter = get('paletteFilter').value;
+        const query = get('paletteSearch').value.trim().toLowerCase();
+        const pureHex = query.replace(/^#/, '');
+        const hexQuery = (/^#[0-9a-f]{3}$/i.test(query) || /^[0-9a-f]{6}$/i.test(pureHex))
+            ? rgb(`#${pureHex.length === 3 ? [...pureHex].map(c => c.repeat(2)).join('') : pureHex}`)
+            : null;
+        const matching = catalog.palettes.filter(entry => filter === 'all' || entry.standard === (filter === 'standard'));
+        const shown = hexQuery
+            ? matching.sort((a, b) => nearestSwatch(a, hexQuery) - nearestSwatch(b, hexQuery))
+            : matching.filter(entry => !query || String(entry.id) === query || furSwatches(entry).some(color => color.includes(query)));
+        get('colorStatus').textContent = shown.length ? (hexQuery ? t('colorClosest') : '') : t('noMatches');
+        get('activePalette').textContent = paletteLabel(palette);
+        get('paletteResults').replaceChildren(...shown.map(entry => {
+            const label = paletteLabel(entry);
+            const tile = makeButton('', entry.id === palette.id);
+            tile.className = 'cat-tile';
+            tile.dataset.palette = entry.id;
+            const swatches = document.createElement('span');
+            swatches.className = 'cat-swatches';
+            for (const color of furSwatches(entry)) {
+                const swatch = document.createElement('span');
+                swatch.style.backgroundColor = color;
+                swatch.title = color;
+                swatches.append(swatch);
+            }
+            const caption = document.createElement('span');
+            caption.textContent = `#${entry.id}`;
+            tile.setAttribute('aria-label', `${label} · ${furSwatches(entry).join(' ')}`);
+            tile.append(swatches, caption);
+            return tile;
+        }));
+    }
+
+    function fetchAtlas(filename) {
+        const existing = atlases.get(filename);
+        if (existing) {
+            atlases.delete(filename);
+            atlases.set(filename, existing);
+            return existing;
+        }
+        const image = new Image();
+        image.src = assetRoot + filename;
+        const decoded = image.decode().then(() => image).catch(error => {
+            if (atlases.get(filename) === decoded) atlases.delete(filename);
+            throw error;
+        });
+        atlases.set(filename, decoded);
+        if (atlases.size > 14) atlases.delete(atlases.keys().next().value);
+        return decoded;
+    }
+
+    async function drawTile(target, tile, x = 0, y = 0) {
+        const [file, sx, sy, width, height] = tile;
+        const image = await fetchAtlas(file);
+        target.drawImage(image, sx, sy, width, height, x, y, width, height);
+    }
+
+    async function makeSprite(group, partId, patternId, colors) {
+        const entry = catalog.parts[group]?.[partId];
+        if (!entry?.art) return null;
+        const [, , , width, height] = entry.art;
+        const image = document.createElement('canvas');
+        image.width = width;
+        image.height = height;
+        const target = image.getContext('2d', { willReadFrequently: true });
+        const texture = catalog.parts[entry.pattern]?.[patternId];
+        if (texture?.art) {
+            target.translate(-entry.x, -entry.y);
+            target.transform(...entry.textureTransform);
+            await drawTile(target, texture.art, texture.x, texture.y);
+            target.resetTransform();
+            target.globalCompositeOperation = 'destination-in';
+            await drawTile(target, entry.mask);
+            target.globalCompositeOperation = 'source-over';
+            await drawTile(target, entry.ink);
+        } else {
+            await drawTile(target, entry.art);
+        }
+        const pixels = target.getImageData(0, 0, width, height);
+        for (let i = 0; i < pixels.data.length; i += 4) {
+            const gray = pixels.data[i];
+            if (!pixels.data[i + 3] || gray !== pixels.data[i + 1] || gray !== pixels.data[i + 2]) continue;
+            const [r, g, b] = colors[Math.round(gray * 15 / 255)];
+            pixels.data[i] = r;
+            pixels.data[i + 1] = g;
+            pixels.data[i + 2] = b;
+        }
+        target.putImageData(pixels, 0, 0);
+        return { image, x: entry.x, y: entry.y, face: entry.face };
+    }
+
+    function frameLayers(frameParts, sprites) {
+        return frameParts.flatMap(([group, raw]) => {
+            const sprite = sprites[group];
+            if (!sprite) return [];
+            const matrix = new DOMMatrix(raw);
+            if (group !== 'head' || !sprite.face) return [[sprite, matrix]];
+            const feature = (key, anchor, offset = 0) => {
+                const art = sprites[key];
+                const placement = sprite.face[anchor];
+                return art && placement
+                    ? [[art, matrix.multiply(new DOMMatrix(placement)).translate(0, offset)]]
+                    : [];
+            };
+            return [
+                ...feature('ears', 'lear'), ...feature('ears', 'rear'),
+                [sprite, matrix],
+                ...feature('eyes', 'leye'), ...feature('rightEye', 'reye'),
+                ...feature('eyebrows', 'leye', -18), ...feature('eyebrows', 'reye', -18),
+                ...feature('mouth', 'mouth'),
+            ];
+        });
+    }
+
+    function stageTransform(frames) {
+        let left = Infinity, top = Infinity, right = -Infinity, bottom = -Infinity;
+        for (const layers of frames) {
+            for (const [{image, x, y}, matrix] of layers) {
+                for (const cx of [x, x + image.width]) {
+                    for (const cy of [y, y + image.height]) {
+                        const point = matrix.transformPoint({x: cx, y: cy});
+                        left = Math.min(left, point.x);
+                        right = Math.max(right, point.x);
+                        top = Math.min(top, point.y);
+                        bottom = Math.max(bottom, point.y);
+                    }
+                }
+            }
+        }
+        const width = right - left;
+        const height = bottom - top;
+        const scale = Math.min((canvas.width - 56) / width, (canvas.height - 52) / height, 2.2);
+        return {
+            scale,
+            x: (canvas.width - width * scale) / 2 - left * scale,
+            y: (canvas.height - height * scale) / 2 - top * scale,
+        };
+    }
+
+    function drawFrame() {
+        if (!preview) return;
+        const {frames, stage} = preview;
+        context.resetTransform();
+        context.clearRect(0, 0, canvas.width, canvas.height);
+        context.translate(stage.x, stage.y);
+        context.scale(stage.scale, stage.scale);
+        for (const [sprite, matrix] of frames[frame] || []) {
+            context.save();
+            context.transform(matrix.a, matrix.b, matrix.c, matrix.d, matrix.e, matrix.f);
+            context.drawImage(sprite.image, sprite.x, sprite.y);
+            context.restore();
+        }
+    }
+
+    function updatePlayback() {
+        const action = catalog.actions[clip];
+        get('playToggle').textContent = t(playing ? 'pause' : 'play');
+        get('playToggle').disabled = action.frames.length <= 1;
+        get('frameSlider').max = action.frames.length;
+        get('frameSlider').value = frame + 1;
+        get('frameLabel').value = `${frame + 1} / ${action.frames.length}`;
+        get('loadStatus').textContent = previewError ? t('assetError') : '';
+        drawFrame();
+    }
+
+    async function refreshPreview() {
+        const generation = ++previewRevision;
+        const action = catalog.actions[clip];
+        const colors = palette.colors.map(rgb);
+        const chosen = { ...selection, rightEye: selection.eyes };
+        try {
+            const images = await Promise.all(Object.entries(chosen).filter(([group]) => group !== 'texture')
+                .map(async ([group, id]) => [group, await makeSprite(group, id, chosen.texture, colors)]));
+            if (generation !== previewRevision) return;
+            const sprites = Object.fromEntries(images);
+            const frames = action.frames.map(entries => frameLayers(entries, sprites));
+            preview = { frames, stage: stageTransform(frames), fps: action.fps };
+            lastTick = 0;
+            previewError = false;
+            updatePlayback();
+        } catch (error) {
+            if (generation !== previewRevision) return;
+            previewError = true;
+            updatePlayback();
+            console.error(error);
+        }
+    }
+
+    function animate(now) {
+        if (playing && preview && preview.frames.length > 1) {
+            const tick = 1000 / preview.fps;
+            if (!lastTick) lastTick = now;
+            const elapsed = Math.floor((now - lastTick) / tick);
+            if (elapsed > 0) {
+                frame = (frame + elapsed) % preview.frames.length;
+                lastTick += elapsed * tick;
+                updatePlayback();
+            }
+        }
+        requestAnimationFrame(animate);
+    }
+
+    function selectAction() {
+        clip = get('actionSelect').value;
+        frame = 0;
+        preview = null;
+        updatePlayback();
+        refreshPreview();
+    }
+
+    function resetSelection() {
+        selection = Object.fromEntries(parts.map(group => [group, 1]));
+        palette = catalog.palettes[0];
+        get('actionSelect').value = defaultAction;
+        selectAction();
+        renderParts();
+        renderPalettes();
+    }
+
+    function bindControls() {
+        get('actionSelect').addEventListener('change', selectAction);
+        get('resetCat').addEventListener('click', resetSelection);
+        get('playToggle').addEventListener('click', () => {
+            playing = !playing;
+            lastTick = 0;
+            updatePlayback();
+        });
+        get('frameSlider').addEventListener('input', event => {
+            frame = Number(event.target.value) - 1;
+            playing = false;
+            updatePlayback();
+        });
+        document.querySelector('.cat-mode').addEventListener('click', event => {
+            const button = event.target.closest('button[data-panel]');
+            if (!button) return;
+            const colors = button.dataset.panel === 'colors';
+            get('colorsPanel').hidden = !colors;
+            get('partsPanel').hidden = colors;
+            document.querySelectorAll('.cat-mode button').forEach(tab =>
+                tab.setAttribute('aria-pressed', String(tab === button)));
+        });
+        get('partButtons').addEventListener('click', event => {
+            const button = event.target.closest('button[data-part]');
+            if (!button) return;
+            part = button.dataset.part;
+            partPage = 0;
+            get('partSearch').value = '';
+            renderParts();
+            get('partButtons').querySelector(`[data-part="${part}"]`).focus({ preventScroll: true });
+        });
+        get('partResults').addEventListener('click', event => {
+            const button = event.target.closest('button[data-id]');
+            if (!button) return;
+            selection[part] = Number(button.dataset.id);
+            get('partResults').querySelectorAll('button').forEach(tile =>
+                tile.setAttribute('aria-pressed', String(tile === button)));
+            renderPartButtons();
+            renderPartDetail();
+            refreshPreview();
+        });
+        for (const [id, delta] of [['partPrev', -1], ['partNext', 1]]) {
+            get(id).addEventListener('click', () => {
+                partPage += delta;
+                renderParts();
+            });
+        }
+        for (const [id, event] of [['partFilter', 'change'], ['partSearch', 'input']]) {
+            get(id).addEventListener(event, () => {
+                partPage = 0;
+                renderParts();
+            });
+        }
+        get('paletteFilter').addEventListener('change', renderPalettes);
+        get('paletteSearch').addEventListener('input', renderPalettes);
+        get('paletteResults').addEventListener('click', event => {
+            const button = event.target.closest('button[data-palette]');
+            if (!button) return;
+            palette = catalog.palettes.find(entry => String(entry.id) === button.dataset.palette);
+            get('paletteResults').querySelectorAll('button').forEach(tile =>
+                tile.setAttribute('aria-pressed', String(tile === button)));
+            get('activePalette').textContent = paletteLabel(palette);
+            refreshPreview();
+        });
+    }
+
+    async function init() {
+        renderNavbar('navbarMount', 'cats');
+        document.querySelectorAll('.lang-link').forEach(button => {
+            button.addEventListener('click', () => codexSetLanguage(button.dataset.lang, () => {
+                lang = window.currentLanguage;
+                languageLabel();
+            }));
+        });
+        languageLabel();
+        try {
+            const [data, mutations] = await Promise.all([
+                fetchJsonWithFallback(assetRoot + 'catalog.json?v=1', 'cat catalog'),
+                fetchJsonWithFallback('mutations_combined.json', 'mutations').catch(() => ({mutations: []})),
+            ]);
+            catalog = data;
+            for (const mutation of mutations.mutations) {
+                mutationByPart.set(`${mutation.part}:${mutation.mutation_id}`, mutation);
+            }
+            selection = Object.fromEntries(parts.map(group => [group, 1]));
+            palette = catalog.palettes[0];
+            bindControls();
+            renderControls();
+            get('workbench').hidden = false;
+            await refreshPreview();
+            requestAnimationFrame(animate);
+        } catch (error) {
+            get('loadStatus').textContent = t('error');
+            console.error(error);
+        }
+    }
+
+    init();
+})();

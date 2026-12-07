@@ -919,6 +919,7 @@
         }
     </style>
     <link rel="stylesheet" href="game-fonts.css?v=2">
+    <link rel="stylesheet" href="mobile.css?v=1">
 </head>
 
 <body>
@@ -994,7 +995,7 @@
         <div id="pagerTop"></div>
 
         <div class="table-wrapper">
-            <table id="furnitureTable">
+            <table id="furnitureTable" class="mobile-catalog">
                 <thead>
                     <tr>
                         <th id="imageHeader" style="width: 70px;">Image</th>
@@ -1061,9 +1062,9 @@
     </div>
 
     <script src="announcement.js"></script>
-    <script src="js/codex-utils.js"></script>
+    <script src="js/codex-utils.js?v=2"></script>
     <script src="js/codex-i18n.js"></script>
-    <script src="js/codex-components.js"></script>
+    <script src="js/codex-components.js?v=2"></script>
     <script>
         renderNavbar('navbarMount', 'furniture');
         renderPager('pagerTop');
@@ -1683,16 +1684,16 @@
                         <td class="grid-cell">
                             ${shapeButton}
                         </td>
-                        <td class="space-cell">${spaceHtml}</td>
-                        <td class="stat-cell">${comfortHtml}</td>
-                        <td class="stat-cell">${appealHtml}</td>
-                        <td class="stat-cell">${stimulationHtml}</td>
-                        <td class="stat-cell">${healthHtml}</td>
-                        <td class="stat-cell">${evolutionHtml}</td>
-                        <td class="desc-cell">
+                        <td class="space-cell" data-column-label="${escapeHtml(t('spaceHeader'))}">${spaceHtml}</td>
+                        <td class="stat-cell" data-column-label="${escapeHtml(t('comfortHeader'))}">${comfortHtml}</td>
+                        <td class="stat-cell" data-column-label="${escapeHtml(t('appealHeader'))}">${appealHtml}</td>
+                        <td class="stat-cell" data-column-label="${escapeHtml(t('stimulationHeader'))}">${stimulationHtml}</td>
+                        <td class="stat-cell" data-column-label="${escapeHtml(t('healthHeader'))}">${healthHtml}</td>
+                        <td class="stat-cell" data-column-label="${escapeHtml(t('evolutionHeader'))}">${evolutionHtml}</td>
+                        <td class="desc-cell mobile-wide">
                             ${descBlock || ''}
                         </td>
-                        <td>
+                        <td data-column-label="${escapeHtml(t('rareHeader'))}">
                             <span class="badge ${rareBadge}">${escapeHtml(entry.can_be_rare ? t('yes') : t('no'))}</span>
                         </td>
                     </tr>

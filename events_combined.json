@@ -1623,7 +1623,8 @@
           "type": "item_pool",
           "code": "chapter_rare"
         }
-      ]
+      ],
+      "requirements": "not_has_token OnButchQuest"
     },
     {
       "event_key": "BarbedWireFence",
@@ -4295,7 +4296,8 @@
       ],
       "source_file": "data2/events/misc_events.gon",
       "start_line": 1,
-      "refs": []
+      "refs": [],
+      "requirements": "minimum_party_size 2\nnot_on_quest 1\nnot_has_token OnButchQuest"
     },
     {
       "event_key": "CatOrgy",
@@ -6842,7 +6844,8 @@
           "type": "item",
           "code": "MysteriousBone"
         }
-      ]
+      ],
+      "requirements": "cat_has_injury_count_min 2"
     },
     {
       "event_key": "DecayingCarcass",
@@ -8131,7 +8134,8 @@
       ],
       "source_file": "data2/events/dead_body.gon",
       "start_line": 3311,
-      "refs": []
+      "refs": [],
+      "requirements": "not_has_token OnButchQuest"
     },
     {
       "event_key": "Frank1",
@@ -9914,7 +9918,8 @@
           "type": "item",
           "code": "HumanHead"
         }
-      ]
+      ],
+      "requirements": "not_has_token WorldEventLegacyToken_HeadInTireCompleted"
     },
     {
       "event_key": "HoleInTheEarth",
@@ -10586,7 +10591,8 @@
           "type": "item_pool",
           "code": "very_rare"
         }
-      ]
+      ],
+      "requirements": "not_has_token OnButchQuest"
     },
     {
       "event_key": "JaggedPathway",
@@ -10876,7 +10882,8 @@
           "type": "item",
           "code": "MomsKnife"
         }
-      ]
+      ],
+      "requirements": "not_has_token WorldEventLegacyToken_MomsKnife\nnot_has_token OnButchQuest"
     },
     {
       "event_key": "LeakingMeat",
@@ -11654,7 +11661,8 @@
           "type": "item_pool",
           "code": "chapter_rare"
         }
-      ]
+      ],
+      "requirements": "has_token WorldEventLegacyToken_CryptOpened"
     },
     {
       "event_key": "Meteor",
@@ -12152,7 +12160,8 @@
       ],
       "source_file": "data2/events/legacy_events.gon",
       "start_line": 1,
-      "refs": []
+      "refs": [],
+      "requirements": "not_has_token WorldEventLegacyToken_MonkeyPaw1\nnot_has_token OnButchQuest"
     },
     {
       "event_key": "MonkeyPaw2",
@@ -12233,7 +12242,8 @@
       ],
       "source_file": "data2/events/legacy_events.gon",
       "start_line": 107,
-      "refs": []
+      "refs": [],
+      "requirements": "has_token WorldEventLegacyToken_MonkeyPaw1\nnot_has_token WorldEventLegacyToken_MonkeyPaw2\nnot_has_token OnButchQuest"
     },
     {
       "event_key": "MonkeyPaw3",
@@ -12314,7 +12324,8 @@
       ],
       "source_file": "data2/events/legacy_events.gon",
       "start_line": 160,
-      "refs": []
+      "refs": [],
+      "requirements": "has_token WorldEventLegacyToken_MonkeyPaw2\nnot_has_token WorldEventLegacyToken_MonkeyPaw3\nnot_has_token OnButchQuest"
     },
     {
       "event_key": "MonkeyPaw4",
@@ -12395,7 +12406,8 @@
       ],
       "source_file": "data2/events/legacy_events.gon",
       "start_line": 211,
-      "refs": []
+      "refs": [],
+      "requirements": "has_token WorldEventLegacyToken_MonkeyPaw3\nnot_has_token WorldEventLegacyToken_MonkeyPaw4\nnot_has_token OnButchQuest"
     },
     {
       "event_key": "MonkeyPawNoLegacyVersion",
@@ -12476,7 +12488,8 @@
       ],
       "source_file": "data2/events/legacy_events.gon",
       "start_line": 54,
-      "refs": []
+      "refs": [],
+      "requirements": "has_token OnButchQuest"
     },
     {
       "event_key": "MonkeyPawWish",
@@ -14169,7 +14182,8 @@
           "type": "item",
           "code": "Technology"
         }
-      ]
+      ],
+      "requirements": "minimum_party_size 2\nnot_on_quest 1"
     },
     {
       "event_key": "MysteriousMachine_Bad",
@@ -16270,7 +16284,8 @@
           "type": "item_pool",
           "code": "parasites"
         }
-      ]
+      ],
+      "requirements": "not_has_token OnButchQuest"
     },
     {
       "event_key": "PileOfSkulls",
@@ -20161,7 +20176,8 @@
           "type": "item_pool",
           "code": "chapter_rare"
         }
-      ]
+      ],
+      "requirements": "not_has_token WorldEventLegacyToken_CryptOpened\nnot_has_token OnButchQuest"
     },
     {
       "event_key": "SeveredHead",
@@ -23197,7 +23213,8 @@
           "type": "item",
           "code": "Chainsaw"
         }
-      ]
+      ],
+      "requirements": "not_has_token WorldEventLegacyToken_TapeRecorderDestroyed"
     },
     {
       "event_key": "TarPits",

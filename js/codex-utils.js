@@ -51,6 +51,9 @@
         setLink('navKeywords', `keywords.html${lang}`);
         setLink('navFurniture', `furniture.html${lang}`);
         setLink('navMutations', `mutations.html${lang}`);
+        setLink('navCats', `cats.html${lang}`);
+        const cats = document.getElementById('navCats');
+        if (cats) cats.textContent = currentLanguage === 'zh' ? '猫咪外观' : 'Cat Appearance';
         setLink('navAchievements', `achievements.html${lang}`);
         setLink('navCharacters', `characters.html${lang}`);
         setLink('navEvents', `events.html${lang}`);

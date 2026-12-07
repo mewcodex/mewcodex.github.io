@@ -549,6 +549,7 @@
         }
     </style>
     <link rel="stylesheet" href="game-fonts.css?v=2">
+    <link rel="stylesheet" href="mobile.css?v=1">
 </head>
 
 <body>
@@ -616,7 +617,7 @@
         <div id="pagerTop"></div>
 
         <div class="table-wrapper">
-            <table id="keywordTable">
+            <table id="keywordTable" class="mobile-catalog">
                 <thead>
                     <tr>
                         <th id="nameHeader" style="width: 240px;">Keyword</th>
@@ -643,9 +644,9 @@
     </div>
 
     <script src="announcement.js"></script>
-    <script src="js/codex-utils.js"></script>
+    <script src="js/codex-utils.js?v=2"></script>
     <script src="js/codex-i18n.js"></script>
-    <script src="js/codex-components.js"></script>
+    <script src="js/codex-components.js?v=2"></script>
     <script>
         renderNavbar('navbarMount', 'keywords');
         renderPager('pagerTop');

@@ -247,16 +247,17 @@
         .beanies-quest-row {
             display: grid;
             gap: 8px;
+            grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+        }
+
+        .beanies-quest-entry {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto auto;
             align-items: center;
-            justify-items: start;
-        }
-
-        .beanies-quest-row-intro {
-            grid-template-columns: repeat(5, minmax(120px, 1.8fr) minmax(42px, 0.8fr) minmax(42px, 0.8fr));
-        }
-
-        .beanies-quest-row-main {
-            grid-template-columns: repeat(5, minmax(120px, 1.8fr) minmax(42px, 0.8fr) minmax(42px, 0.8fr));
+            gap: 6px;
+            padding: 8px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
         }
 
         .beanies-quest-item {
@@ -269,7 +270,7 @@
             font-size: 0.85em;
             font-weight: 600;
             color: #5b534a;
-            white-space: nowrap;
+            overflow-wrap: anywhere;
         }
 
         .other-main-quest-grid {
@@ -297,8 +298,42 @@
         .achievement-icon-link {
             --equipment-icon-size: 50px;
             display: inline-flex;
+            flex-direction: column;
+            align-items: center;
             text-decoration: none;
         }
+
+        .achievement-sections {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            padding: 12px 20px;
+            background: #f3f1ee;
+        }
+
+        .achievement-sections a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 40px;
+            padding: 4px 10px;
+            color: #554d42;
+            background: white;
+            border: 1px solid #d9d2c8;
+            border-radius: 6px;
+            text-decoration: none;
+        }
+
+        .achievement-sections a:hover { text-decoration: underline; }
+        .achievement-section { scroll-margin-top: 10px; }
+        .achievement-icon-name { display: none; }
+        .achievement-difficulty {
+            display: block;
+            text-align: center;
+            font-size: .72rem;
+            color: #5b534a;
+        }
+
+        #boxRequirement { margin: 0 0 8px; }
 
         .achievement-icon-link.monoclass-run {
             outline: 2px solid #d63031;
@@ -473,12 +508,62 @@
                 justify-content: flex-start;
                 overflow-x: auto;
             }
+
+            .achievement-section { padding: 14px 10px; }
+            .achievement-sections { padding: 8px 10px; }
+            .achievement-icon-link { min-height: 44px; }
+            .achievement-icon-name {
+                display: block;
+                max-width: 10ch;
+                margin: 2px auto 0;
+                color: #554d42;
+                font-size: .8rem;
+                line-height: 1.2;
+                text-align: center;
+                overflow-wrap: anywhere;
+            }
+            .beanies-quest-row { grid-template-columns: minmax(0, 1fr); }
+            .beanies-quest-entry .achievement-icon-name { max-width: 8ch; }
+            .other-main-quest-label { overflow-wrap: anywhere; }
+
+            :is(#classAchievementsTable, #bossAchievementsTable, #boxAchievementsTable),
+            :is(#classAchievementsTable, #bossAchievementsTable, #boxAchievementsTable) > tbody {
+                display: block;
+                width: 100%;
+            }
+
+            :is(#classAchievementsTable, #bossAchievementsTable) thead { display: none; }
+
+            :is(#classAchievementsTable, #bossAchievementsTable, #boxAchievementsTable) tbody tr {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                margin: 0 0 7px;
+                border: 1px solid #ded8ce;
+                border-radius: 6px;
+            }
+
+            #bossAchievementsTable tbody tr { grid-template-columns: minmax(0, 1fr); }
+            #bossAchievementsTable td:has(> .empty-cell) { display: none; }
+
+            :is(#classAchievementsTable, #bossAchievementsTable) .achievement-label {
+                grid-column: 1 / -1;
+                background: #f3f1ee;
+                white-space: normal;
+            }
+
+            #classAchievementsTable td.empty-cell { display: none; }
+            :is(#classAchievementsTable, #bossAchievementsTable, #boxAchievementsTable) :is(td, th) {
+                min-width: 0;
+                padding: 8px;
+                overflow-wrap: anywhere;
+            }
         }
     </style>
     <link rel="stylesheet" href="equipment-icons.css?v=2">
     <link rel="stylesheet" href="game-fonts.css?v=2">
     <link rel="stylesheet" href="skill-icons.css?v=4">
     <link rel="stylesheet" href="skill-icons/geometry.css?v=2">
+    <link rel="stylesheet" href="mobile.css?v=1">
 </head>
 
 <body>
@@ -515,11 +600,9 @@
             <p id="headerSubtitle">Achievements and Quests</p>
         </div>
 
-        <div class="controls">
-            <span id="controlsHint">Hover icons to see localized names. Click to jump.</span>
-        </div>
+        <nav class="achievement-sections" id="achievementSections"></nav>
 
-        <div class="achievement-section">
+        <div class="achievement-section" id="class-unlocks">
             <h2 id="classTableTitle">Class Unlocks</h2>
             <div class="achievement-table-wrapper">
                 <table id="classAchievementsTable">
@@ -545,9 +628,10 @@
             </div>
         </div>
 
-        <div class="achievement-section">
+        <div class="achievement-section" id="box-unlocks">
             <h2 id="boxTableTitle">Boxes Achievements</h2>
             <div class="achievement-table-wrapper">
+                <p id="boxRequirement"></p>
                 <table id="boxAchievementsTable">
                     <tbody id="boxTableBody">
                         <tr>
@@ -558,7 +642,7 @@
             </div>
         </div>
 
-        <div class="achievement-section">
+        <div class="achievement-section" id="boss-unlocks">
             <h2 id="bossTableTitle">Boss Unlocks by Difficulty</h2>
             <div class="achievement-table-wrapper">
                 <table id="bossAchievementsTable">
@@ -574,7 +658,7 @@
             </div>
         </div>
 
-        <div class="achievement-section">
+        <div class="achievement-section" id="main-quests">
             <h2 id="otherMainQuestTitle">Other Main Quests</h2>
             <div class="achievement-table-wrapper">
                 <div id="otherMainQuestTable" class="other-main-quest-grid">
@@ -583,7 +667,7 @@
             </div>
         </div>
 
-        <div class="achievement-section">
+        <div class="achievement-section" id="side-quests">
             <h2 id="beaniesQuestTitle">Side Quests<br><span class="section-note">Note: The fixed version of items are
                     rewarded by completion but not added into item pools.</span></h2>
             <div class="achievement-table-wrapper">
@@ -601,11 +685,11 @@
         </div>
     </div>
 
-    <script src="js/codex-utils.js"></script>
+    <script src="js/codex-utils.js?v=2"></script>
     <script src="js/skill-icons.js?v=3"></script>
     <script src="js/equipment-icons.js"></script>
     <script src="js/codex-i18n.js"></script>
-    <script src="js/codex-components.js"></script>
+    <script src="js/codex-components.js?v=2"></script>
     <script>
         renderNavbar('navbarMount', 'achievements');
     </script>
@@ -878,7 +962,6 @@
             document.title = t('pageTitle');
             document.getElementById('headerTitle').textContent = t('headerTitle');
             document.getElementById('headerSubtitle').textContent = t('headerSubtitle');
-            document.getElementById('controlsHint').textContent = t('controlsHint');
             document.getElementById('navAbilities').textContent = t('navAbilities');
             document.getElementById('navPassives').textContent = t('navPassives');
             document.getElementById('navItems').textContent = t('navItems');
@@ -1031,19 +1114,23 @@
             return '#';
         }
 
-        function buildEntryIcon(entry) {
+        function buildEntryIcon(entry, options) {
+            const difficulty = options?.difficulty;
             const label = getEntryName(entry);
             const link = makeEntryLink(entry);
             const isMonoclassItem = entry.type === 'item' && MONOCLASS_REQUIRED_ITEMS.has(entry.code);
             const hintText = isMonoclassItem ? ` - ${t('monoclassRunHint')}` : '';
-            const title = escapeHtml(label + hintText);
+            const difficultyLabel = difficulty == null ? '' : getDifficultyLabel(difficulty);
+            const title = escapeHtml([label + hintText, difficultyLabel].filter(Boolean).join(' · '));
+            const caption = `<span class="achievement-icon-name">${escapeHtml(label)}</span>`;
+            const rank = difficultyLabel ? `<span class="achievement-difficulty">${escapeHtml(difficultyLabel)}</span>` : '';
             const linkClass = isMonoclassItem ? 'achievement-icon-link monoclass-run' : 'achievement-icon-link';
 
             if (entry.type === 'item') {
                 const icon = renderEquipmentIcon(entry, label);
                 return `
                     <a href="${link}" class="${linkClass}" title="${title}" aria-label="${title}">
-                        ${icon || escapeHtml(label)}
+                        ${icon || (!difficultyLabel ? escapeHtml(label) : '')}${icon || difficultyLabel ? caption : ''}${rank}
                     </a>
                 `;
             }
@@ -1058,7 +1145,7 @@
             });
             return `
                 <a href="${link}" class="${linkClass} achievement-skill-link" title="${title}" aria-label="${title}">
-                    ${icon}
+                    ${icon}${caption}${rank}
                 </a>
             `;
         }
@@ -1325,15 +1412,13 @@
             tbody.innerHTML = rows.map(row => {
                 const cellsHtml = classKeys.map(cls => {
                     const cell = row.cells.get(cls);
-                    const className = cls === 'jester'
-                        ? ' class="class-col-jester"'
-                        : (cls === 'colorless' ? ' class="class-col-colorless"' : '');
+                    const className = ['jester', 'colorless'].includes(cls) ? `class-col-${cls}` : '';
                     if (!cell || cell.size === 0) {
-                        return `<td class="empty-cell"${className}>-</td>`;
+                        return `<td class="empty-cell ${className}">-</td>`;
                     }
                     const entries = sortEntries(Array.from(cell.values()));
                     const icons = entries.map(buildEntryIcon).join('');
-                    return `<td${className}><div class="achievement-icons">${icons}</div></td>`;
+                    return `<td class="${className}" data-column-label="${escapeHtml(getClassLabel(cls) || cls)}"><div class="achievement-icons">${icons}</div></td>`;
                 }).join('');
 
                 return `
@@ -1348,99 +1433,37 @@
         function renderBossTable() {
             const headerRow = document.getElementById('bossHeaderRow');
             const tbody = document.getElementById('bossTableBody');
-            const groups = buildBossGroups();
-            const half = Math.ceil(groups.length / 2);
-
-            headerRow.innerHTML = `
-                <th>${escapeHtml(t('bossHeader'))}</th>
-                <th>${escapeHtml(t('questHeader'))}</th>
-                <th>${escapeHtml(t('unlocksHeader'))}</th>
-                <th>${escapeHtml(t('bossHeader'))}</th>
-                <th>${escapeHtml(t('questHeader'))}</th>
-                <th>${escapeHtml(t('unlocksHeader'))}</th>
-            `;
-
-            if (!groups.length) {
-                tbody.innerHTML = `<tr><td colspan="6" class="no-results">${escapeHtml(t('noResults'))}</td></tr>`;
-                return;
-            }
-
-            const rows = Array.from({ length: half }, (_, index) => {
-                const left = groups[index];
-                const right = groups[index + half];
-                const leftEntries = left?.entries && left.entries.size > 0
-                    ? Array.from(left.entries.values())
-                        .sort((a, b) => a.difficulty - b.difficulty)
-                        .map(item => item.entry)
-                    : [];
-                const rightEntries = right?.entries && right.entries.size > 0
-                    ? Array.from(right.entries.values())
-                        .sort((a, b) => a.difficulty - b.difficulty)
-                        .map(item => item.entry)
-                    : [];
-                const leftIcons = leftEntries.length
-                    ? `<div class="achievement-icons">${leftEntries.map(buildEntryIcon).join('')}</div>`
-                    : '<span class="empty-cell">-</span>';
-                const rightIcons = rightEntries.length
-                    ? `<div class="achievement-icons">${rightEntries.map(buildEntryIcon).join('')}</div>`
-                    : (right ? '<span class="empty-cell">-</span>' : '');
-                const leftQuestEntries = left?.key && bossQuestUnlocks.get(left.key)
-                    ? bossQuestUnlocks.get(left.key)
-                        .map(ref => getEntryFromRef(ref))
-                        .filter(Boolean)
-                    : [];
-                const rightQuestEntries = right?.key && bossQuestUnlocks.get(right.key)
-                    ? bossQuestUnlocks.get(right.key)
-                        .map(ref => getEntryFromRef(ref))
-                        .filter(Boolean)
-                    : [];
-                const leftQuestIcons = leftQuestEntries.length
-                    ? `<div class="achievement-icons">${leftQuestEntries.map(buildEntryIcon).join('')}</div>`
-                    : '<span class="empty-cell">-</span>';
-                const rightQuestIcons = rightQuestEntries.length
-                    ? `<div class="achievement-icons">${rightQuestEntries.map(buildEntryIcon).join('')}</div>`
-                    : (right ? '<span class="empty-cell">-</span>' : '');
-
-                return `
-                    <tr>
-                        <td class="achievement-label">${escapeHtml(left.label || '')}</td>
-                        <td>${leftQuestIcons}</td>
-                        <td>${leftIcons}</td>
-                        <td class="achievement-label">${escapeHtml(right?.label || '')}</td>
-                        <td>${right ? rightQuestIcons : ''}</td>
-                        <td>${right ? rightIcons : ''}</td>
-                    </tr>
-                `;
-            });
-
-            tbody.innerHTML = rows.join('');
+            const headings = [t('bossHeader'), t('questHeader'), t('unlocksHeader')];
+            headerRow.innerHTML = headings.map(label => `<th scope="col">${escapeHtml(label)}</th>`).join('');
+            const icons = entries => entries.length
+                ? `<div class="achievement-icons">${entries.join('')}</div>`
+                : '<span class="empty-cell">—</span>';
+            tbody.innerHTML = buildBossGroups().map(group => {
+                const unlocks = [...group.entries.values()]
+                    .sort((a, b) => a.difficulty - b.difficulty || getEntryName(a.entry).localeCompare(getEntryName(b.entry), currentLanguage))
+                    .map(({entry, difficulty}) => buildEntryIcon(entry, {difficulty}));
+                const quests = (bossQuestUnlocks.get(group.key) || [])
+                    .map(getEntryFromRef).filter(Boolean).map(entry => buildEntryIcon(entry));
+                return `<tr>
+                    <th scope="row" class="achievement-label">${escapeHtml(group.label)}</th>
+                    <td data-column-label="${escapeHtml(headings[1])}">${icons(quests)}</td>
+                    <td data-column-label="${escapeHtml(headings[2])}">${icons(unlocks)}</td>
+                </tr>`;
+            }).join('');
         }
 
         function renderBoxTable() {
+            document.getElementById('boxRequirement').textContent = t('allChaptersEveryClass');
             const tbody = document.getElementById('boxTableBody');
-            if (!tbody) {
-                return;
-            }
-            const difficultyLabels = boxUnlockRows.map(entry => getDifficultyLabel(entry.difficulty) || entry.difficulty);
-            const icons = boxUnlockRows.map(entry => {
-                const itemRef = Array.isArray(entry.refs) ? entry.refs[0] : null;
-                const itemEntry = getEntryFromRef(itemRef);
-                if (!itemEntry) {
-                    return '<span class="empty-cell">-</span>';
-                }
-                return `<div class="achievement-icons">${buildEntryIcon(itemEntry)}</div>`;
-            });
-
-            tbody.innerHTML = `
-                <tr>
-                    <td class="achievement-label">${escapeHtml(t('difficultyHeader'))}</td>
-                    ${difficultyLabels.map(label => `<td>${escapeHtml(label)}</td>`).join('')}
-                </tr>
-                <tr>
-                    <td class="achievement-label">${escapeHtml(t('allChaptersEveryClass'))}</td>
-                    ${icons.map(html => `<td>${html}</td>`).join('')}
-                </tr>
-            `;
+            tbody.innerHTML = boxUnlockRows.map(entry => {
+                const label = getDifficultyLabel(entry.difficulty) || String(entry.difficulty);
+                const rewards = (entry.refs || []).map(getEntryFromRef).filter(Boolean)
+                    .map(item => buildEntryIcon(item)).join('');
+                return `<tr>
+                    <th scope="row" class="achievement-label">${escapeHtml(label)}</th>
+                    <td><div class="achievement-icons">${rewards || '—'}</div></td>
+                </tr>`;
+            }).join('');
         }
 
         function renderBeaniesQuestTable() {
@@ -1510,9 +1533,7 @@
                     : '<span class="empty-cell">-</span>';
                 const rewardHtml = rewardEntry ? buildEntryIcon(rewardEntry) : '<span class="empty-cell">-</span>';
                 return [
-                    `<span class="beanies-quest-label">${questLabel}</span>`,
-                    questIcon,
-                    rewardHtml
+                    `<div class="beanies-quest-entry"><span class="beanies-quest-label">${questLabel}</span>${questIcon}${rewardHtml}</div>`
                 ];
             });
 
@@ -1557,6 +1578,16 @@
             renderBossTable();
             renderOtherMainQuestTable();
             renderBeaniesQuestTable();
+            const sections = document.getElementById('achievementSections');
+            sections.setAttribute('aria-label', currentLanguage === 'zh' ? '解锁栏目' : 'Unlock sections');
+            sections.replaceChildren(...[...document.querySelectorAll('.achievement-section[id]:not([hidden])')].map(section => {
+                const link = document.createElement('a');
+                link.href = `#${section.id}`;
+                const heading = section.querySelector('h2').cloneNode(true);
+                heading.querySelector('.section-note')?.remove();
+                link.textContent = heading.textContent.trim();
+                return link;
+            }));
         }
 
         async function loadAchievements() {

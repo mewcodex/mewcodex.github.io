@@ -15,9 +15,8 @@
             }
             .navbar .navbar-inner {
                 display: flex;
-                overflow-x: auto;
-                overflow-y: visible;
-                -webkit-overflow-scrolling: touch;
+                flex-wrap: wrap;
+                justify-content: center;
             }
             .navbar .nav-dropdown-toggle {
                 display: inline-flex;
@@ -27,6 +26,7 @@
                 color: rgba(255, 255, 255, 0.9);
                 cursor: pointer;
                 padding: 14px 32px;
+                white-space: nowrap;
                 font-size: 1em;
                 font-weight: 500;
                 border-bottom: 3px solid transparent;
@@ -79,6 +79,26 @@
                 background: rgba(255, 255, 255, 0.18);
                 color: white;
             }
+            @media (max-width: 768px) {
+                .navbar .navbar-inner {
+                    display: grid;
+                    grid-template-columns: repeat(3, minmax(0, 1fr));
+                    width: 100%;
+                }
+                .navbar .navbar-inner > a,
+                .navbar .nav-dropdown-toggle {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    min-height: 44px;
+                    padding: 6px 4px;
+                    text-align: center;
+                    width: 100%;
+                }
+                .nav-dropdown-menu a {
+                    min-height: 44px;
+                }
+            }
         `;
         document.head.appendChild(style);
     }
@@ -102,13 +122,14 @@
         const miscItems = [
             { key: 'item-set', id: 'navItemSet', href: 'item_set_quick.html', label: 'Item Set' },
             { key: 'achievements', id: 'navAchievements', href: 'achievements.html', label: 'Achievements' },
+            { key: 'cats', id: 'navCats', href: 'cats.html', label: 'Cat Appearance' },
             { key: 'weather', id: 'navWeather', href: 'weather.html', label: 'Weather' },
             { key: 'keywords', id: 'navKeywords', href: 'keywords.html', label: 'Keywords' },
             { key: 'mutations', id: 'navMutations', href: 'mutations.html', label: 'Mutations' },
             { key: 'characters', id: 'navCharacters', href: 'characters.html', label: 'Characters' }
         ];
 
-        const nav = document.createElement('div');
+        const nav = document.createElement('nav');
         nav.className = 'navbar';
         const navInner = document.createElement('div');
         navInner.className = 'navbar-inner';
@@ -119,6 +140,7 @@
             link.textContent = item.label;
             if (item.key === activeKey) {
                 link.classList.add('active');
+                link.setAttribute('aria-current', 'page');
             }
             navInner.appendChild(link);
         });
@@ -138,7 +160,7 @@
         toggleCaret.className = 'nav-dropdown-caret';
         toggleCaret.textContent = '▾';
         toggle.append(toggleLabel, toggleCaret);
-        toggle.setAttribute('aria-haspopup', 'true');
+        toggle.setAttribute('aria-controls', 'navMiscMenu');
         toggle.setAttribute('aria-expanded', 'false');
         if (miscActive) {
             toggle.classList.add('active');
@@ -151,40 +173,44 @@
         menu = document.createElement('div');
         menu.id = 'navMiscMenu';
         menu.className = 'nav-dropdown-menu';
-        menu.setAttribute('role', 'menu');
 
         miscItems.forEach(item => {
             const link = document.createElement('a');
             link.href = item.href;
             link.id = item.id;
             link.textContent = item.label;
-            link.setAttribute('role', 'menuitem');
             if (item.key === activeKey) {
                 link.classList.add('active');
+                link.setAttribute('aria-current', 'page');
             }
             menu.appendChild(link);
         });
 
         dropdown.appendChild(toggle);
-        document.body.appendChild(menu);
         navInner.appendChild(dropdown);
         nav.appendChild(navInner);
 
         target.innerHTML = '';
         target.appendChild(nav);
+        document.body.appendChild(menu);
 
         const positionMenu = () => {
             const rect = toggle.getBoundingClientRect();
             const scrollX = window.scrollX;
             const scrollY = window.scrollY;
-            const menuWidth = rect.width;
+            const menuWidth = Math.min(window.innerWidth - 16, Math.max(190, rect.width));
             const viewportRight = scrollX + window.innerWidth - 8;
             let left = rect.left + scrollX;
             const maxLeft = viewportRight - menuWidth;
             if (left > maxLeft) {
                 left = Math.max(scrollX + 8, maxLeft);
             }
-            menu.style.top = `${rect.bottom + scrollY}px`;
+            const roomBelow = window.innerHeight - rect.bottom - 8;
+            const roomAbove = rect.top - 8;
+            const above = menu.scrollHeight > roomBelow && roomAbove > roomBelow;
+            menu.style.maxHeight = `${Math.max(0, above ? roomAbove : roomBelow)}px`;
+            menu.style.overflowY = 'auto';
+            menu.style.top = `${above ? rect.top + scrollY - menu.offsetHeight : rect.bottom + scrollY}px`;
             menu.style.left = `${left}px`;
             menu.style.width = `${menuWidth}px`;
             menu.style.minWidth = `${menuWidth}px`;
@@ -209,22 +235,9 @@
                 closeMenu();
             } else {
                 openMenu();
+                if (event.detail === 0) menu.querySelector('a')?.focus();
             }
         });
-
-        let hoverCloseTimer;
-        const scheduleClose = () => {
-            window.clearTimeout(hoverCloseTimer);
-            hoverCloseTimer = window.setTimeout(() => {
-                if (!menu.matches(':hover') && !toggle.matches(':hover')) {
-                    closeMenu();
-                }
-            }, 120);
-        };
-        toggle.addEventListener('mouseenter', openMenu);
-        toggle.addEventListener('mouseleave', scheduleClose);
-        menu.addEventListener('mouseenter', openMenu);
-        menu.addEventListener('mouseleave', scheduleClose);
 
         if (!window.__codexNavbarDropdownBound) {
             window.__codexNavbarDropdownBound = true;
@@ -264,6 +277,16 @@
         if (typeof updateNavbarLinks === 'function') {
             updateNavbarLinks();
         }
+
+        document.querySelectorAll('.mobile-catalog th.sortable').forEach(header => {
+            header.tabIndex = 0;
+            header.addEventListener('keydown', event => {
+                if (event.key === 'Enter' || event.key === ' ') {
+                    event.preventDefault();
+                    header.click();
+                }
+            });
+        });
     }
 
     function renderPager(targetId, suffix) {

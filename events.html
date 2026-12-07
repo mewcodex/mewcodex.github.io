@@ -328,6 +328,23 @@
             overflow-x: auto;
         }
 
+        body.event-panel-active {
+            overflow: hidden;
+        }
+
+        .event-requirements {
+            margin-top: 8px;
+            color: #5b534a;
+        }
+
+        .event-requirements summary {
+            cursor: pointer;
+        }
+
+        .event-option-grid .event-option-button {
+            width: 100%;
+        }
+
         .event-panel {
             position: fixed;
             inset: 0;
@@ -1073,6 +1090,7 @@
         }
     </style>
     <link rel="stylesheet" href="game-fonts.css?v=2">
+    <link rel="stylesheet" href="mobile.css?v=1">
 </head>
 
 <body>
@@ -1107,8 +1125,7 @@
         <div class="header">
             <h1 id="headerTitle">Mewgenics Encyclopedia</h1>
             <p id="headerSubtitle">Events Viewer</p>
-            <div class="header-warning" id="headerWarning">DEMO: Early beta testing. Results may be incorrect, including
-                localization.</div>
+            <div class="header-warning" id="headerWarning">Random outcomes show the weights defined in the event scripts.</div>
         </div>
 
         <div class="controls">
@@ -1142,7 +1159,7 @@
         <div id="pagerTop"></div>
 
         <div class="table-wrapper">
-            <table id="eventsTable">
+            <table id="eventsTable" class="mobile-catalog">
                 <thead>
                     <tr>
                         <th id="titleHeader" class="sortable" style="width: 220px;" onclick="sortBy('title')">Title<span
@@ -1174,7 +1191,7 @@
                     </div>
                     <button class="event-panel-close" id="eventPanelClose" type="button" aria-label="Close">×</button>
                 </div>
-                <div class="event-panel-body" id="eventPanelBody"></div>
+                <div class="event-panel-body" id="eventPanelBody" tabindex="-1"></div>
                 <div class="event-panel-footer">
                     <button type="button" class="event-panel-back" id="eventPanelBack">Back</button>
                     <button type="button" class="event-panel-finish" id="eventPanelFinish">Finish</button>
@@ -1190,9 +1207,9 @@
         </div>
     </div>
 
-    <script src="js/codex-utils.js"></script>
+    <script src="js/codex-utils.js?v=2"></script>
     <script src="js/codex-i18n.js"></script>
-    <script src="js/codex-components.js"></script>
+    <script src="js/codex-components.js?v=2"></script>
     <script>
         renderNavbar('navbarMount', 'events');
         renderPager('pagerTop');
@@ -1246,7 +1263,7 @@
                 pageTitle: 'Events Viewer | Mewgenics Encyclopedia',
                 headerTitle: 'Mewgenics Encyclopedia',
                 headerSubtitle: 'Events Viewer',
-                searchPlaceholder: 'Search by event title or prompt...',
+                searchPlaceholder: 'Search events or choices…',
                 typeFilterAll: 'All types',
                 totalEvents: 'Total Events:',
                 showing: 'Showing:',
@@ -1289,7 +1306,14 @@
                 optionLabel: 'Option:',
                 promptLabel: 'Prompt:',
                 statLabel: 'Stat check:',
-                headerWarning: 'DEMO: Early beta testing. Results may be incorrect.',
+                headerWarning: 'Random outcomes show the weights defined in the event scripts.',
+                openFollowUp: 'Open event',
+                coinCheckPrompt: 'Choose whether the cat can pay.',
+                payResult: 'Can pay',
+                cannotPayResult: 'Cannot pay',
+                statRangeLabel: 'Configured stat range',
+                eventRequirements: 'Encounter requirements',
+                optionRequirements: 'Option requirements',
                 showHiddenLabel: 'Show Hidden',
                 catChoiceRandom: 'Random',
                 catChoiceChoose: 'Choose',
@@ -1313,7 +1337,7 @@
                 pageTitle: '事件图鉴 | Mewgenics 百科',
                 headerTitle: 'Mewgenics 百科',
                 headerSubtitle: '事件图鉴',
-                searchPlaceholder: '按事件标题或提示搜索...',
+                searchPlaceholder: '搜索事件或选项…',
                 typeFilterAll: '所有类型',
                 totalEvents: '事件总数：',
                 showing: '显示：',
@@ -1356,7 +1380,14 @@
                 optionLabel: '选项：',
                 promptLabel: '提示：',
                 statLabel: '检定属性：',
-                headerWarning: 'DEMO：早期测试版本，结果可能完全不准确。',
+                headerWarning: '随机结果显示事件脚本中的权重。',
+                openFollowUp: '查看事件',
+                coinCheckPrompt: '选择猫咪能否支付。',
+                payResult: '可以支付',
+                cannotPayResult: '无法支付',
+                statRangeLabel: '配置的属性区间',
+                eventRequirements: '触发条件',
+                optionRequirements: '选项条件',
                 showHiddenLabel: '显示隐藏',
                 catChoiceRandom: '随机',
                 catChoiceChoose: '选择',
@@ -1880,7 +1911,7 @@
             } catch (error) {
                 console.error('Error loading events:', error);
                 const errorMsg = `
-                    <tr><td colspan="4" class="no-results">
+                    <tr><td colspan="5" class="no-results">
                         <p style="margin-bottom: 10px;"><strong>${escapeHtml(t('errorLoading'))}</strong> ${escapeHtml(error.message)}</p>
                         <p style="font-size: 0.9em; color: #666; line-height: 1.5;">
                             <strong>${escapeHtml(t('solution'))}</strong><br>
@@ -1895,7 +1926,7 @@
             }
         }
         function getLocalizedTextOrKey(texts, fallbackKey) {
-            const localized = getLocalizedText(texts, '');
+            const localized = getLocalizedText(texts, texts?.en || '');
             if (localized) {
                 return localized;
             }
@@ -1921,7 +1952,7 @@
         }
 
         function hasLocalizedTitle(eventData) {
-            const localized = getLocalizedText(eventData.title_texts, '');
+            const localized = getLocalizedText(eventData.title_texts, eventData.title_texts?.en || '');
             return Boolean(localized && localized.trim());
         }
 
@@ -2129,6 +2160,8 @@
             if (key) {
                 hashPromoteKey = key;
                 hashPromoteActive = true;
+            } else {
+                clearHashPromotion();
             }
         }
 
@@ -2347,18 +2380,6 @@
             return html;
         }
 
-        function getOutcomePrompt(option, outcome) {
-            if (!option) {
-                return '';
-            }
-            const promptKey = outcome === 'bad'
-                ? option.bad_prompt_key
-                : option.good_prompt_key;
-            const promptTexts = outcome === 'bad'
-                ? option.bad_prompt_texts
-                : option.good_prompt_texts;
-            return getLocalizedTextOrKey(promptTexts, promptKey);
-        }
 
         function extractTextKeyFromLine(line) {
             const match = line.match(/"([^"]+)"/);
@@ -2627,7 +2648,11 @@
                 return '';
             }
             const key = trimmed.split(/\s+/)[0];
-            const title = getKeywordTitle(key);
+            const body = trimmed.slice(key.length).trim();
+            const followUp = /^(event|event_now|event_now_same_cat|next_event|next_event_from_set)$/.test(key)
+                ? eventsByKey.get(body.replace(/^"|"$/g, ''))
+                : null;
+            const title = getKeywordTitle(key) || (followUp ? t('openFollowUp') : '');
             const meta = keywordMetaByKey.get(key);
             if (!title) {
                 const rest = trimmed.slice(key.length).trim();
@@ -2641,13 +2666,14 @@
                 }
                 return `<div>${parseRichText(line)}</div>`;
             }
-            let body = trimmed.slice(key.length).trim();
-            if (key === 'get_item_from_pool' && body && !body.startsWith('{')) {
-                body = `pool ${body}`;
-            }
-            const localizedBody = localizeRewardBody(key, body, promptTextMap);
-            const bodyHtml = localizedBody
-                ? `<div class="event-keyword-body">${parseRichText(localizedBody)}</div>`
+            const rewardBody = key === 'get_item_from_pool' && body && !body.startsWith('{')
+                ? `pool ${body}` : body;
+            const localizedBody = localizeRewardBody(key, rewardBody, promptTextMap);
+            const followUpLink = followUp
+                ? `<a href="?lang=${currentLanguage}#${encodeURIComponent(followUp.event_key)}" data-action="follow-up" data-key="${escapeHtml(followUp.event_key)}">${escapeHtml(getEventTitle(followUp))}</a>`
+                : '';
+            const bodyHtml = localizedBody || followUpLink
+                ? `<div class="event-keyword-body">${followUpLink || parseRichText(localizedBody)}</div>`
                 : '';
             let boxClass = 'event-keyword-box';
             if (key === 'get_item_from_pool') {
@@ -2936,41 +2962,28 @@
             `;
         }
 
-        function collectTopLevelListNodes(node) {
-            if (!node || !node.children) {
-                return [];
-            }
-            return node.children.filter((child) => child && (child.name === 'random_pool' || child.name === 'list'));
-        }
-
-        function collectListNodes(node, results) {
-            if (!node || !node.children) {
-                return;
-            }
-            for (const child of node.children) {
-                if (!child) {
-                    continue;
-                }
-                if (child.name === 'random_pool' || child.name === 'list') {
-                    results.push(child);
-                    continue;
-                }
-                collectListNodes(child, results);
-            }
-        }
 
         function isTransparentWrapper(name) {
             return name === 'good' || name === 'bad' || name === 'reward' || name === 'else';
         }
 
-        function collectRewardNodes(node, results, skipRewards) {
-            const shouldSkip = Boolean(skipRewards || conditionalKeywords.has(node.name));
+        function collectOutcomeGroups(node) {
+            return node.children.flatMap(child => {
+                if (child.name === 'reward') return [child];
+                if (['random_pool', 'random_pool_consider_luck', 'list'].includes(child.name)) return [child];
+                return isTransparentWrapper(child.name) ? collectOutcomeGroups(child) : [];
+            });
+        }
+
+        function collectOutcomePrompts(node) {
+            const prompts = node.lines.filter(line => getLineToken(line) === 'prompt')
+                .map(extractTextKeyFromLine);
             for (const child of node.children) {
-                if (child.name === 'reward' && !shouldSkip) {
-                    results.push(child);
+                if (child.name !== 'reward' && isTransparentWrapper(child.name)) {
+                    prompts.push(...collectOutcomePrompts(child));
                 }
-                collectRewardNodes(child, results, shouldSkip);
             }
+            return prompts;
         }
 
         function getRarityLabel(rarity) {
@@ -2994,41 +3007,23 @@
                 return node;
             }
             for (const child of node.children || []) {
-                const found = findFirstConditionalNode(child);
-                if (found) {
-                    return found;
+                if (conditionalKeywords.has(child.name) || isTransparentWrapper(child.name)) {
+                    const found = findFirstConditionalNode(child);
+                    if (found) return found;
                 }
             }
             return null;
         }
 
-        function replaceFirstConditionalNode(node, choice) {
-            if (!node) {
-                return { tree: node, replaced: false };
-            }
-            const cloned = {
+        function selectConditionalBranch(node, conditional, choice) {
+            return {
                 name: node.name,
-                lines: [...(node.lines || [])],
-                children: [],
+                lines: node.lines,
+                children: node.children.flatMap(child => {
+                    if (child !== conditional) return [selectConditionalBranch(child, conditional, choice)];
+                    return child.children.filter(entry => entry.name === choice);
+                }),
             };
-            let replaced = false;
-            for (const child of node.children || []) {
-                if (!replaced && conditionalKeywords.has(child.name)) {
-                    replaced = true;
-                    const selectedName = choice === 'reward' ? 'reward' : 'else';
-                    const selected = (child.children || []).find(
-                        (entry) => entry && entry.name === selectedName
-                    );
-                    if (selected) {
-                        cloned.children.push(cloneNode(selected));
-                    }
-                    continue;
-                }
-                const result = replaceFirstConditionalNode(child, choice);
-                replaced = replaced || result.replaced;
-                cloned.children.push(result.tree);
-            }
-            return { tree: cloned, replaced };
         }
 
         function nodeToRawText(node, indent) {
@@ -3067,7 +3062,7 @@
                 return false;
             }
             for (const line of node.lines || []) {
-                if (!shouldSkipLine(line)) {
+                if (getLineToken(line) === 'prompt' || !shouldSkipLine(line)) {
                     return true;
                 }
             }
@@ -3095,7 +3090,7 @@
             const rarityBlocks = [];
             const otherLines = [];
             for (const line of node.lines || []) {
-                if (!shouldSkipLine(line)) {
+                if (getLineToken(line) === 'prompt' || !shouldSkipLine(line)) {
                     otherLines.push(line);
                 }
             }
@@ -3105,30 +3100,16 @@
                 }
             }
             if (otherLines.length) {
-                rarityBlocks.push({ rarity: 'other', body: otherLines.join('; ') });
+                rarityBlocks.push({ rarity: 'other', node: { name: 'entry', lines: otherLines, children: [] } });
             }
             return rarityBlocks;
         }
 
         function parseOutcomeTree(tree) {
             if (!tree) {
-                return { details: [], rewards: [], rewardPresentation: '' };
+                return { details: [], groups: [] };
             }
-            const rewardNodes = [];
-            collectRewardNodes(tree, rewardNodes, false);
-            const details = collectDetailsFromNode(tree);
-            let rewards = rewardNodes.map((node) => buildRewardGroupFromNode(node));
-            if (rewards.length === 0) {
-                const listNodes = [];
-                collectListNodes(tree, listNodes);
-                if (listNodes.length) {
-                    rewards = listNodes.map((node) => [{ rarity: 'other', node }]);
-                }
-            }
-            const rewardPresentation = rewardNodes.length
-                ? 'boxed'
-                : (rewards.length ? 'inline' : '');
-            return { details, rewards, rewardPresentation };
+            return { details: collectDetailsFromNode(tree), groups: collectOutcomeGroups(tree) };
         }
 
         function renderStructuralNode(node, promptTextMap) {
@@ -3151,13 +3132,6 @@
             `;
         }
 
-        function parseOutcomeCode(code) {
-            if (!code) {
-                return { details: [], rewards: [], rewardPresentation: '' };
-            }
-            const tree = buildBlockTree(code);
-            return parseOutcomeTree(tree);
-        }
 
         function renderDetailsList(details, promptTextMap) {
             if (!details || details.length === 0) {
@@ -3169,7 +3143,7 @@
                 }
                 const key = (entry.key || '').trim();
                 const value = entry.value ? parseRichText(entry.value) : '';
-                if (getKeywordTitle(key)) {
+                if (getKeywordTitle(key) || /^(event|event_now|event_now_same_cat|next_event|next_event_from_set)$/.test(key)) {
                     const line = value ? `${key} ${entry.value}` : key;
                     return renderKeywordLine(line, promptTextMap);
                 }
@@ -3526,15 +3500,13 @@
             }
             const search = document.getElementById('searchInput').value.toLowerCase();
             const showHiddenToggle = document.getElementById('showHiddenToggle');
-            const hashActive = hashPromoteActive && hashPromoteKey;
-            if (hashActive && showHiddenToggle && !showHiddenToggle.checked) {
-                showHiddenToggle.checked = true;
-            }
             const showHidden = showHiddenToggle?.checked;
             const typeFilter = document.getElementById('typeFilter');
             const selectedType = typeFilter ? typeFilter.value : '';
+            const targetKey = hashPromoteActive ? normalizeHashKey(hashPromoteKey) : '';
 
             filteredEvents = allEvents.filter(eventData => {
+                if (targetKey && normalizeHashKey(eventData.event_key) === targetKey) return true;
                 if (!showHidden && !hasLocalizedTitle(eventData)) {
                     return false;
                 }
@@ -3543,12 +3515,14 @@
                 }
                 const title = (getEventTitle(eventData) || '').toLowerCase();
                 const prompt = (getEventPrompt(eventData) || '').toLowerCase();
-                const choice = (eventData.cat_choice || '').toLowerCase();
+                const choice = formatCatChoice(eventData.cat_choice).toLowerCase();
                 const key = (eventData.event_key || '').toLowerCase();
+                const optionLabels = (eventData.options || []).map(getOptionLabel).join(' ').toLowerCase();
 
                 return title.includes(search)
                     || prompt.includes(search)
                     || choice.includes(search)
+                    || optionLabels.includes(search)
                     || key.includes(search);
             });
 
@@ -3587,6 +3561,14 @@
                 renderCurrentStep();
                 return;
             }
+            if (eventTrail.length) {
+                const previous = eventTrail.pop();
+                currentEvent = previous.event;
+                stepStack = previous.steps;
+                renderEventPanelHeader(currentEvent);
+                renderCurrentStep();
+                return;
+            }
             closeEventPanel();
         }
 
@@ -3601,6 +3583,7 @@
                     outcome,
                     resolved,
                     resultTree: tree,
+                    conditionalNode,
                     requirementsText: getRequirementsRawText(conditionalNode),
                 });
                 return;
@@ -3629,7 +3612,16 @@
             return false;
         }
 
-        function openEventPanel(eventData) {
+        const eventTrail = [];
+        let eventPanelOpener;
+
+        function openEventPanel(eventData, followUp = false) {
+            if (followUp) {
+                eventTrail.push({ event: currentEvent, steps: stepStack });
+            } else {
+                eventTrail.length = 0;
+                eventPanelOpener = document.activeElement;
+            }
             currentEvent = eventData;
             stepStack = [];
             const prompt = getEventPrompt(eventData);
@@ -3647,23 +3639,33 @@
                 pushStep({ type: 'options', prompt, options: eventData.options || [], mainCode: eventData.main_code || '' });
             }
 
+            renderEventPanelHeader(eventData);
             const panel = document.getElementById('eventPanel');
+            panel.classList.add('open');
+            panel.setAttribute('aria-hidden', 'false');
+            document.body.classList.add('event-panel-active');
+            document.getElementById('eventPanelClose').focus({ preventScroll: true });
+        }
+
+        function renderEventPanelHeader(eventData) {
             const title = getEventTitle(eventData) || t('panelTitleFallback');
             document.getElementById('eventPanelTitle').textContent = title;
             const keyMeta = eventData.event_key
                 ? ` · ${t('eventKeyLabel')}: ${eventData.event_key}`
                 : '';
             document.getElementById('eventPanelMeta').textContent = `${t('choiceHeader')}: ${formatCatChoice(eventData.cat_choice)}${keyMeta}`;
-            panel.classList.add('open');
-            panel.setAttribute('aria-hidden', 'false');
         }
 
         function closeEventPanel() {
             const panel = document.getElementById('eventPanel');
             panel.classList.remove('open');
             panel.setAttribute('aria-hidden', 'true');
+            document.body.classList.remove('event-panel-active');
             currentEvent = null;
             stepStack = [];
+            eventTrail.length = 0;
+            eventPanelOpener?.focus({ preventScroll: true });
+            eventPanelOpener = null;
         }
 
         function renderCurrentStep() {
@@ -3679,15 +3681,17 @@
             if (step.type === 'options') {
                 body.innerHTML = renderOptionsStep(step);
             } else if (step.type === 'result-choice') {
-                body.innerHTML = renderResultChoiceStep(step, true);
-            } else if (step.type === 'examine') {
-                body.innerHTML = renderResultChoiceStep(step, true);
+                body.innerHTML = renderResultChoiceStep(step);
             } else if (step.type === 'conditional-choice') {
                 body.innerHTML = renderConditionalChoiceStep(step);
             } else if (step.type === 'result') {
                 body.innerHTML = renderResultStep(step);
             }
 
+            body.scrollTop = 0;
+            if (body.contains(document.activeElement) || document.activeElement === document.body) {
+                body.focus({ preventScroll: true });
+            }
             backButton.textContent = t('backButton');
             backButton.disabled = false;
             finishButton.textContent = t('finishButton');
@@ -3696,6 +3700,8 @@
 
         function renderOptionsStep(step) {
             const promptHtml = parseRichText(step.prompt || '');
+            const tree = buildBlockTree(step.mainCode);
+            const optionsNode = tree.children.find(node => node.name === 'options');
             const optionsHtml = (step.options || []).map((option, index) => {
                 const label = getOptionLabel(option);
                 const iconHtml = buildStatIconHtml(option.stat);
@@ -3709,7 +3715,10 @@
                 const labelHtml = iconHtml
                     ? `${iconHtml} ${escapeHtml(labelText)}`
                     : escapeHtml(labelText);
-                return `<button class="event-option-button" data-action="option" data-index="${index}">${labelHtml}</button>`;
+                const optionNode = optionsNode?.children.find(node => node.name === option.name);
+                const requirements = getRequirementsRawText(optionNode);
+                return `<div><button class="event-option-button" data-action="option" data-index="${index}">${labelHtml}</button>
+                    ${renderEventRequirements(t('optionRequirements'), requirements)}</div>`;
             }).join('');
             const setupModifiers = collectSetupConditionalModifiers(step.mainCode, {});
             const setupModifiersHtml = renderSetupConditionalModifiers(setupModifiers);
@@ -3722,6 +3731,7 @@
                 <div class="event-step-layout">
                     <div class="event-step-content">
                         <div class="event-step-prompt">${promptHtml}</div>
+                        ${renderEventRequirements(t('eventRequirements'), currentEvent.requirements)}
                         ${setupModifiersHtml}
                         ${detailsHtml}
                     </div>
@@ -3732,10 +3742,17 @@
             `;
         }
 
-        function renderResultChoiceStep(step, showStat) {
+        function renderEventRequirements(label, requirements) {
+            return requirements
+                ? `<details class="event-requirements"><summary>${escapeHtml(label)}</summary><div class="event-raw-block">${escapeHtml(requirements)}</div></details>`
+                : '';
+        }
+
+        function renderResultChoiceStep(step) {
             const promptHtml = parseRichText(step.prompt || '');
-            const stat = showStat ? (step.option?.stat || '') : '';
+            const stat = step.option?.stat || '';
             const coinRequirement = stat === 'coins' ? formatCoinRequirement(step.option) : '';
+            const isPayment = stat === 'coins';
             const statValue = stat && stat !== 'none'
                 ? (coinRequirement || stat)
                 : '';
@@ -3745,18 +3762,23 @@
             const statHintHtml = statValue
                 ? `<div class="event-step-subtitle">${escapeHtml(t('statLabel'))} ${statIconHtml}${statIconHtml ? ' ' : ''}${escapeHtml(statValue)}</div>`
                 : '';
+            const {stat_min: minimum, stat_max: maximum} = step.option;
+            const statRange = !isPayment && minimum != null && maximum != null
+                ? `<div class="event-step-subtitle">${escapeHtml(t('statRangeLabel'))} · ${escapeHtml(String(minimum))}–${escapeHtml(String(maximum))}</div>`
+                : '';
 
             return `
                 <div class="event-step-layout">
                     <div class="event-step-content">
                         <div class="event-step-prompt">${promptHtml}</div>
-                        <div class="event-step-subtitle">${escapeHtml(t('selectOutcomePrompt'))}</div>
+                        <div class="event-step-subtitle">${escapeHtml(t(isPayment ? 'coinCheckPrompt' : 'selectOutcomePrompt'))}</div>
                         ${statHintHtml}
+                        ${statRange}
                     </div>
                     <div class="event-step-actions">
                         <div class="event-result-grid">
-                            <button class="event-result-button" data-action="result" data-outcome="good">${escapeHtml(t('goodResult'))}</button>
-                            <button class="event-result-button" data-action="result" data-outcome="bad">${escapeHtml(t('badResult'))}</button>
+                            <button class="event-result-button" data-action="result" data-outcome="good">${escapeHtml(t(isPayment ? 'payResult' : 'goodResult'))}</button>
+                            <button class="event-result-button" data-action="result" data-outcome="bad">${escapeHtml(t(isPayment ? 'cannotPayResult' : 'badResult'))}</button>
                         </div>
                     </div>
                 </div>
@@ -3787,23 +3809,19 @@
         }
 
         function renderResultStep(step) {
-            const promptText = step.prompt || '';
-            const promptHtml = parseRichText(promptText);
-            const resultText = step.resultText || '';
             const resolved = step.resolved || step.option || {};
             const promptTextMap = resolved.prompt_texts || {};
-            const parsed = step.resultTree
-                ? parseOutcomeTree(step.resultTree)
-                : parseOutcomeCode(resultText);
+            const tree = step.resultTree || buildBlockTree(step.resultText);
+            const prompt = collectOutcomePrompts(tree).map(key => getPromptText(key, promptTextMap))
+                .filter(Boolean).join('\n\n') || step.prompt;
+            const parsed = parseOutcomeTree(tree);
             const detailsHtml = renderDetailsList(parsed.details, promptTextMap);
-            const showHeader = parsed.rewardPresentation === 'boxed';
-            const rewardsHtml = parsed.rewardPresentation
-                ? renderRewardGroups(parsed.rewards, promptTextMap, showHeader)
-                : renderRewardGroups(parsed.rewards, promptTextMap, true);
+            const rewardsHtml = parsed.groups.map(node => renderRewardContent(node, promptTextMap)).join('');
             const hasContent = detailsHtml || rewardsHtml;
             return `
-                <div class="event-step-prompt">${promptHtml}</div>
+                ${prompt ? `<div class="event-step-prompt">${parseRichText(prompt)}</div>` : ''}
                 ${hasContent ? `${detailsHtml}${rewardsHtml}` : ''}
+                ${!hasContent && !prompt ? `<p>${escapeHtml(t('noResultData'))}</p>` : ''}
             `;
         }
 
@@ -3878,6 +3896,16 @@
             const action = actionButton.getAttribute('data-action');
             const step = stepStack[stepStack.length - 1];
 
+            if (action === 'follow-up') {
+                if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                const next = eventsByKey.get(actionButton.dataset.key);
+                if (next) {
+                    event.preventDefault();
+                    openEventPanel(next, true);
+                }
+                return;
+            }
+
             if (action === 'option' && step && step.type === 'options') {
                 const index = Number(actionButton.getAttribute('data-index'));
                 const option = (step.options || [])[index];
@@ -3888,11 +3916,6 @@
                 const hasGood = resolved.good_code && resolved.good_code.length > 0;
                 const hasBad = resolved.bad_code && resolved.bad_code.length > 0;
 
-                if (option.name === 'examine') {
-                    pushStep({ type: 'examine', prompt: step.prompt, option, resolved });
-                    return;
-                }
-
                 if (hasGood && hasBad) {
                     pushStep({ type: 'result-choice', prompt: step.prompt, option, resolved });
                     return;
@@ -3900,9 +3923,8 @@
 
                 const outcome = hasBad && !hasGood ? 'bad' : 'good';
                 const resultText = outcome === 'bad' ? resolved.bad_code : resolved.good_code;
-                const outcomePrompt = getOutcomePrompt(resolved, outcome) || step.prompt;
                 pushOutcomeOrConditional({
-                    prompt: outcomePrompt,
+                    prompt: '',
                     option,
                     outcome,
                     resultText,
@@ -3910,13 +3932,12 @@
                 });
             }
 
-            if (action === 'result' && step && (step.type === 'result-choice' || step.type === 'examine')) {
+            if (action === 'result' && step && step.type === 'result-choice') {
                 const outcome = actionButton.getAttribute('data-outcome');
                 const resolved = step.resolved || step.option || {};
                 const resultText = outcome === 'bad' ? resolved.bad_code : resolved.good_code;
-                const outcomePrompt = getOutcomePrompt(resolved, outcome) || step.prompt;
                 pushOutcomeOrConditional({
-                    prompt: outcomePrompt,
+                    prompt: '',
                     option: step.option,
                     outcome,
                     resultText,
@@ -3928,29 +3949,8 @@
                 const choice = actionButton.getAttribute('data-choice') === 'reward'
                     ? 'reward'
                     : 'else';
-                const replaced = replaceFirstConditionalNode(step.resultTree, choice);
-                const nextTree = replaced.tree;
-                const nextConditional = findFirstConditionalNode(nextTree);
-                if (nextConditional) {
-                    pushStep({
-                        type: 'conditional-choice',
-                        prompt: step.prompt,
-                        option: step.option,
-                        outcome: step.outcome,
-                        resolved: step.resolved,
-                        resultTree: nextTree,
-                        requirementsText: getRequirementsRawText(nextConditional),
-                    });
-                } else {
-                    pushStep({
-                        type: 'result',
-                        prompt: step.prompt,
-                        option: step.option,
-                        outcome: step.outcome,
-                        resolved: step.resolved,
-                        resultTree: nextTree,
-                    });
-                }
+                const resultTree = selectConditionalBranch(step.resultTree, step.conditionalNode, choice);
+                pushOutcomeOrConditional({ ...step, resultTree });
             }
         });
         document.getElementById('eventPanelBack').addEventListener('click', popStep);
@@ -3961,7 +3961,24 @@
                 closeEventPanel();
             }
         });
+        document.addEventListener('keydown', event => {
+            if (!currentEvent) return;
+            if (event.key === 'Escape') {
+                closeEventPanel();
+                return;
+            }
+            if (event.key !== 'Tab') return;
+            const panel = document.getElementById('eventPanel');
+            const focusable = [...panel.querySelectorAll('button, a[href], summary')].filter(node => node.getClientRects().length);
+            const first = focusable[0];
+            const last = focusable.at(-1);
+            if (!panel.contains(document.activeElement) || (event.shiftKey ? document.activeElement === first : document.activeElement === last)) {
+                event.preventDefault();
+                (event.shiftKey ? last : first)?.focus();
+            }
+        });
         window.addEventListener('hashchange', () => {
+            if (currentEvent) closeEventPanel();
             updateHashPromotion('event');
             currentPage = 1;
             filterEvents(true);
@@ -3975,10 +3992,12 @@
         });
 
         async function initPage() {
-            await loadKeywordMetadata();
-            await loadLookupData();
-            await loadEventTextCsv();
-            const refsData = await fetchJsonWithFallback('refs_index.json', 'refs index').catch(() => null);
+            const [, , , refsData] = await Promise.all([
+                loadKeywordMetadata(),
+                loadLookupData(),
+                loadEventTextCsv(),
+                fetchJsonWithFallback('refs_index.json', 'refs index').catch(() => null),
+            ]);
             if (refsData) {
                 buildRefIndex(refsData);
             } else {

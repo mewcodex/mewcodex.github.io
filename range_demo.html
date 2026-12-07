@@ -429,16 +429,24 @@
             }
 
             .grid {
-                grid-template-columns: repeat(19, min(34px, calc(85vw / 19)));
+                width: 100%;
+                grid-template-columns: repeat(19, minmax(0, 1fr));
+                gap: 2px;
+                padding: 6px;
             }
 
             .cell {
-                width: min(34px, calc(85vw / 19));
-                height: min(34px, calc(85vw / 19));
+                width: 100%;
+                height: auto;
+                min-width: 0;
+                aspect-ratio: 1;
+                border-radius: 3px;
+                font-size: clamp(6px, 1.8vw, 11px);
             }
         }
     </style>
     <link rel="stylesheet" href="game-fonts.css?v=2">
+    <link rel="stylesheet" href="mobile.css?v=1">
 </head>
 
 <body>
