@@ -111,6 +111,21 @@
 
 #catalog .cat-filters :is(input, select) { width: 100%; font-size: 16px; }
 
+.cat-claw-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 42px;
+    cursor: pointer;
+}
+
+.cat-claw-toggle input {
+    width: 16px;
+    height: 16px;
+    min-height: 0;
+    accent-color: #735f47;
+}
+
 .cat-part-detail {
     min-height: 1.7em;
     margin: 8px 0;

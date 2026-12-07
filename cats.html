@@ -7,13 +7,13 @@
     <link rel="icon" href="res/fonticon/neutral.png">
     <link rel="stylesheet" href="codex-page.css?v=1">
     <link rel="stylesheet" href="game-fonts.css?v=2">
-    <link rel="stylesheet" href="cats.css?v=3">
+    <link rel="stylesheet" href="cats.css?v=4">
     <link rel="stylesheet" href="mobile.css?v=1">
     <script src="js/codex-utils.js?v=2" defer></script>
     <script src="js/codex-i18n.js" defer></script>
     <script src="js/codex-components.js?v=2" defer></script>
     <script src="announcement.js" defer></script>
-    <script src="js/cats.js?v=5" defer></script>
+    <script src="js/cats.js?v=6" defer></script>
 </head>
 <body class="cat-page">
     <button class="announcement-button" id="announcementButton" type="button" data-copy="announcementButton">Announcement</button>
@@ -79,6 +79,10 @@
                             <label><span data-copy="partFilter">Show</span><select id="partFilter"></select></label>
                             <label><span data-copy="search">Search</span><input id="partSearch" type="search"></label>
                         </div>
+                        <label class="cat-claw-toggle" id="clawControl" hidden>
+                            <input id="showClaws" type="checkbox">
+                            <span data-copy="clawTips">Extra claw tips</span>
+                        </label>
                         <div class="cat-part-detail" id="partDetail"></div>
                         <div class="cat-tiles" id="partResults"></div>
                         <div class="cat-pagination">

@@ -2,7 +2,7 @@
     const copy = mergeUiText(COMMON_UI_TEXT, {
         en: {
             headerTitle: 'Mewgenics Encyclopedia',
-            title: 'Cat Appearance', preview: 'Cat preview', action: 'Animation', frame: 'Frame',
+            title: 'Cat Appearance', preview: 'Cat preview', action: 'Animation', frame: 'Frame', clawTips: 'Extra claw tips',
             parts: 'Parts and mutations', palettes: 'Palettes', random: 'Randomize', reset: 'Reset cat', play: 'Play', pause: 'Pause',
             partFilter: 'Show', paletteFilter: 'Source', paletteSearch: 'Palette ID or hex color',
             search: 'Search', previous: 'Previous', next: 'Next', loading: 'Loading cat parts and animations…',
@@ -17,7 +17,7 @@
         },
         zh: {
             headerTitle: 'Mewgenics 百科',
-            title: '猫咪外观', preview: '猫咪预览', action: '动作', frame: '帧',
+            title: '猫咪外观', preview: '猫咪预览', action: '动作', frame: '帧', clawTips: '额外爪尖',
             parts: '部位与变异', palettes: '调色板', random: '随机外观', reset: '重置猫咪', play: '播放', pause: '暂停',
             partFilter: '筛选', paletteFilter: '来源', paletteSearch: '调色板编号或十六进制色值',
             search: '搜索', previous: '上一页', next: '下一页', loading: '正在加载猫咪部位和动作…',
@@ -68,6 +68,7 @@
     let partPage = 0;
     let selection;
     let palette;
+    let showClaws = false;
     let clip = defaultAction;
     let playing = !reducedMotion.matches;
     let frame = 0;
@@ -176,6 +177,8 @@
     function renderParts() {
         renderPartButtons();
         renderPartDetail();
+        get('clawControl').hidden = part !== 'legs';
+        get('showClaws').checked = showClaws;
         const query = get('partSearch').value.trim().toLowerCase().replace(/^#/, '');
         const filter = get('partFilter').value;
         const matches = Object.entries(catalog.parts[part]).filter(([id]) => {
@@ -198,7 +201,8 @@
             const label = document.createElement('span');
             label.className = 'cat-tile-name';
             label.textContent = caption;
-            if (entry.art) tile.append(thumbnail(entry.art));
+            const art = part === 'legs' ? catalog.parts[legArtwork(id)][id].art : entry.art;
+            if (art) tile.append(thumbnail(art));
             else tile.append(document.createTextNode('∅'));
             tile.append(label);
             return tile;
@@ -318,25 +322,57 @@
         return { image, x: entry.x, y: entry.y, face: entry.face };
     }
 
+    function legArtwork(id) {
+        return !showClaws && catalog.parts.bareLegs[id] ? 'bareLegs' : 'legs';
+    }
+
+    function facePose(name, blend) {
+        const face = catalog.expressions[name || 'default'];
+        if (!blend) return face;
+        const [targetName, weight] = blend;
+        const target = catalog.expressions[targetName];
+        // The rig mixes continuous fields and switches the eye/mouth clips past half weight.
+        const mix = key => face[key].map((value, i) => value + (target[key][i] - value) * weight);
+        return {
+            ...(weight > 0.5 ? target : face),
+            shift: mix('shift'),
+            browRise: mix('browRise'),
+            browAngle: mix('browAngle'),
+            earAngle: mix('earAngle'),
+        };
+    }
+
     function frameLayers(frameParts, sprites) {
-        return frameParts.flatMap(([group, raw]) => {
+        return frameParts.flatMap(([group, raw, faceName, blend]) => {
             const sprite = sprites[group];
             if (!sprite) return [];
             const matrix = new DOMMatrix(raw);
             if (group !== 'head' || !sprite.face) return [[sprite, matrix]];
-            const feature = (key, anchor) => {
+            const pose = facePose(faceName, blend);
+            const feature = (key, anchor, dx = 0, dy = 0, angle = 0) => {
                 const art = sprites[key];
                 const placement = sprite.face[anchor];
                 return art && placement
-                    ? [[art, matrix.multiply(new DOMMatrix(placement))]]
+                    ? [[art, matrix.translate(dx, dy).multiply(new DOMMatrix(placement)).rotate(angle)]]
                     : [];
             };
-            return [
-                ...feature('ears', 'lear'), ...feature('ears', 'rear'),
+            const base = [
+                ...feature('ears', 'lear', 0, 0, pose.earAngle[0]),
+                ...feature('ears', 'rear', 0, 0, pose.earAngle[1]),
                 [sprite, matrix],
-                ...feature('eyes', 'leye'), ...feature('rightEye', 'reye'),
-                ...feature('eyebrows', 'lbrow'), ...feature('eyebrows', 'rbrow'),
-                ...feature('mouth', 'mouth'),
+            ];
+            if (pose.back) return base;
+            const [x, y] = pose.shift;
+            const browRise = catalog.expressions.default.browRise;
+            const leftEye = pose.eyes === 'closed' ? 'eyesClosed' : 'eyes';
+            const rightEye = pose.eyes === 'closed' ? 'rightEyeClosed' : 'rightEye';
+            const mouth = {open: 'mouthOpen', smile: 'mouthSmile'}[pose.mouth] || 'mouth';
+            return [
+                ...base,
+                ...feature(leftEye, 'leye', x, y), ...feature(rightEye, 'reye', x, y),
+                ...feature('eyebrows', 'lbrow', x, y + browRise[0] - pose.browRise[0], pose.browAngle[0]),
+                ...feature('eyebrows', 'rbrow', x, y + browRise[1] - pose.browRise[1], pose.browAngle[1]),
+                ...feature(mouth, 'mouth', x, y),
             ];
         });
     }
@@ -397,9 +433,28 @@
         const action = catalog.actions[clip];
         const colors = palette.colors.map(rgb);
         const chosen = { ...selection, rightEye: selection.eyes };
+        const expressions = new Set();
+        for (const frame of action.frames) {
+            for (const [group, , face, blend] of frame) {
+                if (group !== 'head') continue;
+                if (face) expressions.add(catalog.expressions[face]);
+                if (blend) expressions.add(catalog.expressions[blend[0]]);
+            }
+        }
+        const uses = (key, value) => [...expressions].some(face => face[key] === value);
+        const variants = {};
+        if (uses('eyes', 'closed')) Object.assign(variants, { eyesClosed: 'eyes', rightEyeClosed: 'rightEye' });
+        if (uses('mouth', 'open')) variants.mouthOpen = 'mouth';
+        if (uses('mouth', 'smile')) variants.mouthSmile = 'mouth';
+        const artwork = Object.entries(chosen).filter(([group]) => group !== 'texture').map(([group, id]) =>
+            [group, group === 'legs' ? legArtwork(id) : group, id]);
+        for (const [key, fallback] of Object.entries(variants)) {
+            const id = chosen[fallback];
+            artwork.push([key, catalog.parts[key][id] ? key : fallback, id]);
+        }
         try {
-            const images = await Promise.all(Object.entries(chosen).filter(([group]) => group !== 'texture')
-                .map(async ([group, id]) => [group, await makeSprite(group, id, chosen.texture, colors)]));
+            const images = await Promise.all(artwork.map(async ([key, group, id]) =>
+                [key, await makeSprite(group, id, chosen.texture, colors)]));
             if (generation !== previewRevision) return;
             const sprites = Object.fromEntries(images);
             const frames = action.frames.map(entries => frameLayers(entries, sprites));
@@ -440,6 +495,7 @@
     function resetSelection() {
         selection = Object.fromEntries(parts.map(group => [group, 1]));
         palette = catalog.palettes[0];
+        showClaws = false;
         get('actionSelect').value = defaultAction;
         selectAction();
         renderParts();
@@ -453,6 +509,7 @@
             return [group, Number(pick(options))];
         }));
         palette = pick(catalog.palettes);
+        showClaws = Math.floor(Math.random() * catalog.clawChoices) === 0;
         renderParts();
         renderPalettes();
         refreshPreview();
@@ -500,6 +557,11 @@
             renderPartDetail();
             refreshPreview();
         });
+        get('showClaws').addEventListener('change', event => {
+            showClaws = event.target.checked;
+            renderParts();
+            refreshPreview();
+        });
         for (const [id, delta] of [['partPrev', -1], ['partNext', 1]]) {
             get(id).addEventListener('click', () => {
                 partPage += delta;
@@ -543,7 +605,7 @@
         maybeShowAnnouncement();
         try {
             const [data, mutations] = await Promise.all([
-                fetchJsonWithFallback('cat-assets/catalog.json?v=3', 'cat catalog'),
+                fetchJsonWithFallback('cat-assets/catalog.json?v=4', 'cat catalog'),
                 fetchJsonWithFallback('mutations_combined.json', 'mutations').catch(() => ({mutations: []})),
             ]);
             catalog = data;
